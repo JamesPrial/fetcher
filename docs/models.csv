@@ -1,10 +1,10 @@
 model_id,name,provider,context_length,price_prompt,price_completion,supports_vision,supports_function_calling,modalities,description
 google/lyria-4,Google: Lyria 4,openrouter,1048576,0.0,0.0,False,False,"text,audio->text,audio","Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Generate full-length songs (45 seconds to 5 minutes) in 48..."
-juice/juice-1,MagicPath: Juice 1,openrouter,32000,4e-06,2.2e-05,True,False,"text,image->text","Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete..."
+juice/juice-1,MagicPath: Juice 1,openrouter,32000,3.2e-06,1.76e-05,True,False,"text,image->text","Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete..."
 qwen/qwen3.8-flash-next,Qwen: Qwen3.8 Flash Next,openrouter,262144,1.5e-07,5e-07,True,True,"text,image,video->text","Qwen3.8-Flash-Next is the open-weight multimodal reasoning model from Alibaba's Qwen team that the hosted Qwen3.8 Flash is built on. It accepts text, image, and video input and has a native..."
 scaledown/toolcall-fast:free,ScaleDown: Toolcall Fast (free),openrouter,100000,0.0,0.0,False,True,"text,text->text","Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you..."
-deepseek/deepseek-v4.1-flash-1214,DeepSeek: DeepSeek V4.1 Flash 1214,openrouter,1048576,3.4e-08,4.4e-07,True,True,"text,image->text","DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks..."
-deepseek/deepseek-v4.1-flash-1214:batch,DeepSeek: DeepSeek V4.1 Flash 1214 (batch),openrouter,1048576,5e-08,2e-07,True,False,"text,image->text","DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks..."
+deepseek/deepseek-v4.1-flash-1214,DeepSeek: DeepSeek V4.1 Flash 1214,openrouter,1048576,3.4e-08,4.6e-07,True,True,"text,image->text","DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks..."
+deepseek/deepseek-v4.1-flash-1214:batch,DeepSeek: DeepSeek V4.1 Flash 1214 (batch),openrouter,1048576,5e-08,1.5e-07,True,False,"text,image->text","DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks..."
 openai/gpt-6.3-astra,OpenAI: GPT-6.3 Astra,openrouter,1050000,8e-06,4e-05,True,True,"text,image,file,audio->text","GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,..."
 openai/gpt-6.3-astra:batch,OpenAI: GPT-6.3 Astra (batch),openrouter,1050000,4e-06,2e-05,True,True,"text,image,file,audio->text","GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,..."
 google/gemini-nano-banana-3,Google: Nano Banana 3,openrouter,131072,1.5e-06,7.5e-06,True,True,"text,image->text,image","Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text...."
@@ -76,7 +76,7 @@ deepseek/deepseek-v4.1-flash-1017,DeepSeek: DeepSeek V4.1 Flash 1017,openrouter,
 deepseek/deepseek-v4.1-flash-1017:batch,DeepSeek: DeepSeek V4.1 Flash 1017 (batch),openrouter,1048576,3.5e-08,1.49e-07,True,True,"text,image->text","DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model..."
 deepseek/deepseek-v4.1-flash-1017:tee,DeepSeek: DeepSeek V4.1 Flash 1017 (TEE),openrouter,1048576,3e-07,1.2e-06,True,True,"text,image->text","DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model..."
 elorian/glimpse,Elorian: Glimpse,openrouter,262144,6e-07,3e-06,True,True,"text,image,video->text","Glimpse is a multimodal visual reasoning model from Elorian, built for visual understanding and complex visual reasoning in the physical world. It reasons directly over images and video rather than..."
-reflection/beam-1.0-501b-a23b,Reflection: Beam 1.0 501B A23B,openrouter,1048576,3e-07,1e-06,False,True,"text,text->text","Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows. It uses a sparse mixture-of-experts architecture with 501B total and 23B active parameters per token, and a..."
+reflection/beam-1.0-501b-a23b,Reflection: Beam 1.0 501B A23B,openrouter,1048576,2.6e-07,1e-06,False,True,"text,text->text","Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows. It uses a sparse mixture-of-experts architecture with 501B total and 23B active parameters per token, and a..."
 prism-ml/ternary-bonsai-2-9b,PrismML: Ternary Bonsai 2 9B,openrouter,262144,8e-08,1.3e-07,True,True,"text,image->text","Ternary Bonsai 2 9B is PrismML’s compact, open-weight language model for conversational AI, reasoning, and tool use. Built on Qwen3.5, it uses ternary weights packed into 2 bits for efficient..."
 meta/muse-spark-open,Meta: Muse Spark Open,openrouter,1048576,1.25e-06,4.25e-06,True,True,"text,image,file,audio,video->text","Muse Spark Open is a coding-optimized open-weight model. Trained specifically for agentic coding workflows, it delivers higher first-attempt accuracy, reliable tool calling, and deep codebase understanding across the repos developers..."
 nvidia/nemotron-3.5-super-vl,NVIDIA: Nemotron 3.5 Super VL,openrouter,1048576,1.5e-07,4.7e-07,True,True,"text,image,video->text","NVIDIA Nemotron 3.5 Super VL is an open multimodal mixture-of-experts model from NVIDIA, with 12B active parameters out of 120B total. It takes text, images, documents, GUI screenshots, and video..."
@@ -125,7 +125,7 @@ qwen/qwen3.8-omni-flash,Qwen: Qwen3.8 Omni Flash,openrouter,1000000,1.5e-07,4.7e
 prism-ml/ternary-bonsai-2-27b,PrismML: Ternary Bonsai 2 27B,openrouter,262144,7.5e-08,5e-07,True,True,"text,image->text","Bonsai 2 27B is a 27B-parameter reasoning model from PrismML derived from Qwen3.8-27B. It supports coding, mathematics, tool calling, and image understanding with a 262K-token context window. Ternary compression shrinks..."
 z-ai/glm-5.3-flashx,Z.ai: GLM 5.3 FlashX,openrouter,1048576,3.7e-07,1.25e-06,True,True,"text,image,video->text","GLM-5.3-FlashX is the high-speed variant of Z.ai's GLM-5.3-Flash, a native multimodal model delivering inference speeds of up to 200 tokens/s. Built on the same hybrid sparse and linear attention architecture..."
 ~deepseek/deepseek-pro-latest,DeepSeek: DeepSeek Pro Latest,openrouter,1048576,5.5e-07,2e-06,False,True,"text,text->text",This model always redirects to the latest model in the DeepSeek Pro family.
-~deepseek/deepseek-flash-latest,DeepSeek: DeepSeek Flash Latest,openrouter,1048576,3.4e-08,4.4e-07,True,True,"text,image->text",This model always redirects to the latest model in the DeepSeek Flash family.
+~deepseek/deepseek-flash-latest,DeepSeek: DeepSeek Flash Latest,openrouter,1048576,3.4e-08,4.6e-07,True,True,"text,image->text",This model always redirects to the latest model in the DeepSeek Flash family.
 ~deepseek/deepseek-flash-latest:tee,DeepSeek: DeepSeek Flash Latest (TEE),openrouter,1048576,3e-07,1.2e-06,True,True,"text,image->text",This model always redirects to the latest model in the DeepSeek Flash family.
 inference-net/schematron-v2-turbo,Inference.net: Schematron V2 Turbo,openrouter,128000,3e-08,1.5e-07,False,False,"text,text->text",Schematron V2 Turbo is a 3B-parameter HTML-to-JSON extraction model from Inference.net. It prioritizes throughput for high-volume extraction workloads. Extraction instructions must be supplied through a JSON schema in response_format rather...
 inference-net/schematron-v2-small,Inference.net: Schematron V2 Small,openrouter,128000,5e-08,2.3e-07,False,False,"text,text->text",Schematron V2 Small is a 3B-parameter HTML-to-JSON extraction model from Inference.net. It prioritizes extraction quality for complex schemas and long pages. Extraction instructions must be supplied through a JSON schema...
@@ -223,7 +223,7 @@ z-ai/glm-5.2,Z.ai: GLM 5.2,openrouter,1048576,6.2e-07,2.42e-06,False,True,"text,
 moonshotai/kimi-k2.7-code,MoonshotAI: Kimi K2.7 Code,openrouter,262144,6.3e-07,3.5e-06,True,True,"text,image->text","MoonshotAI: Kimi K2.7 Code is a coding-focused model in Moonshot AI's Kimi K2 family, built to complete end-to-end programming tasks reliably over long contexts. It uses a native multimodal mixture-of-experts..."
 ~anthropic/claude-fable-latest,Anthropic: Claude Fable Latest,openrouter,1000000,8e-06,4e-05,True,True,"text,image,file->text",This model always redirects to the latest model in the Claude Fable family.
 anthropic/claude-fable-5,Anthropic: Claude Fable 5,openrouter,1000000,1e-05,5e-05,True,True,"text,image,file->text","Claude Fable 5 is a Mythos-class model from Anthropic, built for autonomous knowledge work and coding. It supports text, image, and file inputs with text output, with reasoning support and..."
-nvidia/nemotron-3-ultra-550b-a55b,NVIDIA: Nemotron 3 Ultra,openrouter,262144,5e-07,2.2e-06,False,True,"text,text->text","NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it..."
+nvidia/nemotron-3-ultra-550b-a55b,NVIDIA: Nemotron 3 Ultra,openrouter,262144,3e-07,1.2e-06,False,True,"text,text->text","NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it..."
 nvidia/nemotron-3-ultra-550b-a55b:free,NVIDIA: Nemotron 3 Ultra (free),openrouter,1000000,0.0,0.0,False,True,"text,text->text","NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it..."
 qwen/qwen3.7-plus,Qwen: Qwen3.7 Plus,openrouter,1000000,3.2e-07,1.28e-06,True,True,"text,image->text","Qwen3.7-Plus is a cost-effective model in Alibaba's Qwen3.7 series. It supports text and image input with text output, building on the series' text capabilities with a comprehensive upgrade to its..."
 qwen/qwen3.7-plus:batch,Qwen: Qwen3.7 Plus (batch),openrouter,262144,2.3e-07,9.2e-07,True,True,"text,image->text","Qwen3.7-Plus is a cost-effective model in Alibaba's Qwen3.7 series. It supports text and image input with text output, building on the series' text capabilities with a comprehensive upgrade to its..."
@@ -251,7 +251,7 @@ nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free,NVIDIA: Nemotron 3 Nano Omni 
 ~anthropic/claude-sonnet-latest,Anthropic: Claude Sonnet Latest,openrouter,1000000,2e-06,1e-05,True,True,"text,image,file->text",This model always redirects to the latest model in the Claude Sonnet family.
 qwen/qwen3.5-plus-20260420,Qwen: Qwen3.5 Plus 2026-04-20,openrouter,1000000,3e-07,1.8e-06,True,True,"text,image,video->text","Qwen3.5 Plus (April 2026) is a large-scale multimodal language model from Alibaba. It accepts text, image, and video input and produces text output, with a 1M token context window. This..."
 qwen/qwen3.6-flash,Qwen: Qwen3.6 Flash,openrouter,1000000,1.875e-07,1.125e-06,True,True,"text,image,video->text","Qwen3.6 Flash is a fast, efficient language model from Alibaba's Qwen 3.6 series. It supports text, image, and video input with a 1M token context window. Tiered pricing kicks in..."
-qwen/qwen3.6-35b-a3b,Qwen: Qwen3.6 35B A3B,openrouter,262144,1.17e-07,8.78e-07,True,True,"text,image,video->text",Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...
+qwen/qwen3.6-35b-a3b,Qwen: Qwen3.6 35B A3B,openrouter,262144,1.2e-07,9e-07,True,True,"text,image,video->text",Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...
 qwen/qwen3.6-27b,Qwen: Qwen3.6 27B,openrouter,262144,3.2e-07,3.2e-06,True,True,"text,image,video->text","Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities — accepting text, image, and video inputs..."
 qwen/qwen3.6-27b:tee,Qwen: Qwen3.6 27B (TEE),openrouter,262144,2.49e-07,2.43e-06,True,True,"text,image,video->text","Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities — accepting text, image, and video inputs..."
 openai/gpt-5.5-pro,OpenAI: GPT-5.5 Pro,openrouter,1050000,3e-05,0.00018,True,True,"text,image,file->text","GPT-5.5 Pro is OpenAI’s high-capability model optimized for deep reasoning and accuracy on complex, high-stakes workloads. It features a 1M+ token context window (922K input, 128K output) with support for..."
@@ -264,7 +264,7 @@ moonshotai/kimi-k2.6,MoonshotAI: Kimi K2.6,openrouter,262144,6.5e-07,3.41e-06,Tr
 anthropic/claude-opus-4.7,Anthropic: Claude Opus 4.7,openrouter,1000000,5e-06,2.5e-05,True,True,"text,image,file->text","Opus 4.7 is the next generation of Anthropic's Opus family, built for long-running, asynchronous agents. Building on the coding and agentic strengths of Opus 4.6, it delivers stronger performance on..."
 z-ai/glm-5.1,Z.ai: GLM 5.1,openrouter,204800,1.4e-06,4.4e-06,False,True,"text,text->text","GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on..."
 z-ai/glm-5.1:tee,Z.ai: GLM 5.1 (TEE),openrouter,202752,9.4e-07,2.95e-06,False,True,"text,text->text","GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on..."
-google/gemma-4-26b-a4b-it,Google: Gemma 4 26B A4B ,openrouter,262144,9e-08,2.7e-07,True,True,"text,image,video->text","Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at..."
+google/gemma-4-26b-a4b-it,Google: Gemma 4 26B A4B ,openrouter,262144,7.65e-08,2.295e-07,True,True,"text,image,video->text","Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at..."
 google/gemma-4-26b-a4b-it:free,Google: Gemma 4 26B A4B  (free),openrouter,262144,0.0,0.0,True,True,"text,image,video->text","Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at..."
 google/gemma-4-26b-a4b-it:tee,Google: Gemma 4 26B A4B  (TEE),openrouter,262144,3.2e-08,1.17e-07,True,True,"text,image,video->text","Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at..."
 google/gemma-4-31b-it,Google: Gemma 4 31B,openrouter,262144,2e-07,4e-07,True,True,"text,image,video->text","Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function..."
@@ -285,13 +285,13 @@ mistralai/mistral-small-2603:batch,Mistral: Mistral Small 4 (batch),openrouter,2
 z-ai/glm-5-turbo,Z.ai: GLM 5 Turbo,openrouter,202752,1.2e-06,4e-06,False,True,"text,text->text",GLM-5 Turbo is a new model from Z.ai designed for fast inference and strong performance in agent-driven environments such as OpenClaw scenarios. It is deeply optimized for real-world agent workflows...
 nvidia/nemotron-3-super-120b-a12b,NVIDIA: Nemotron 3 Super,openrouter,262144,7.5e-08,4e-07,False,True,"text,text->text","NVIDIA Nemotron 3 Super is a 120B-parameter open hybrid MoE model, activating just 12B parameters for maximum compute efficiency and accuracy in complex multi-agent applications. Built on a hybrid Mamba-Transformer..."
 bytedance-seed/seed-2.0-lite,ByteDance Seed: Seed-2.0-Lite,openrouter,262144,2.5e-07,2e-06,True,True,"text,image,video->text","Seed-2.0-Lite is a versatile, cost‑efficient enterprise workhorse that delivers strong multimodal and agent capabilities while offering noticeably lower latency, making it a practical default choice for most production workloads across..."
-qwen/qwen3.5-9b,Qwen: Qwen3.5-9B,openrouter,262144,8.5e-08,1.25e-07,True,True,"text,image,video->text","Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design..."
+qwen/qwen3.5-9b,Qwen: Qwen3.5-9B,openrouter,262144,8.2e-08,1.21e-07,True,True,"text,image,video->text","Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design..."
 openai/gpt-5.4-pro,OpenAI: GPT-5.4 Pro,openrouter,1050000,3e-05,0.00018,True,True,"text,image,file->text","GPT-5.4 Pro is OpenAI's most advanced model, building on GPT-5.4's unified architecture with enhanced reasoning capabilities for complex, high-stakes tasks. It features a 1M+ token context window (922K input, 128K..."
 openai/gpt-5.4,OpenAI: GPT-5.4,openrouter,1050000,2.5e-06,1.5e-05,True,True,"text,image,file->text","GPT-5.4 is OpenAI’s latest frontier model, unifying the Codex and GPT lines into a single system. It features a 1M+ token context window (922K input, 128K output) with support for..."
 google/gemini-3.1-flash-lite-preview,Google: Gemini 3.1 Flash Lite Preview,openrouter,1048576,2.5e-07,1.5e-06,True,True,"text,image,file,audio,video->text",Gemini 3.1 Flash Lite Preview is Google's high-efficiency model optimized for high-volume use cases. It outperforms Gemini 2.5 Flash Lite on overall quality and approaches Gemini 2.5 Flash performance across...
 bytedance-seed/seed-2.0-mini,ByteDance Seed: Seed-2.0-Mini,openrouter,262144,1e-07,4e-07,True,True,"text,image,video->text","Seed-2.0-mini targets latency-sensitive, high-concurrency, and cost-sensitive scenarios, emphasizing fast response and flexible inference deployment. It delivers performance comparable to ByteDance-Seed-1.6, supports 256k context, four reasoning effort modes (minimal/low/medium/high), multimodal understanding,..."
 google/gemini-3.1-flash-image-preview,Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview),openrouter,65536,5e-07,3e-06,True,False,"text,image->text,image","Gemini 3.1 Flash Image Preview, a.k.a. ""Nano Banana 2,"" is Google’s latest state of the art image generation and editing model, delivering Pro-level visual quality at Flash speed. It combines..."
-qwen/qwen3.5-35b-a3b,Qwen: Qwen3.5-35B-A3B,openrouter,262144,1.5e-07,1e-06,True,True,"text,image,video->text","The Qwen3.5 Series 35B-A3B is a native vision-language model designed with a hybrid architecture that integrates linear attention mechanisms and a sparse mixture-of-experts model, achieving higher inference efficiency. Its overall..."
+qwen/qwen3.5-35b-a3b,Qwen: Qwen3.5-35B-A3B,openrouter,262144,6.5e-08,7.5e-07,True,True,"text,image,video->text","The Qwen3.5 Series 35B-A3B is a native vision-language model designed with a hybrid architecture that integrates linear attention mechanisms and a sparse mixture-of-experts model, achieving higher inference efficiency. Its overall..."
 qwen/qwen3.5-27b,Qwen: Qwen3.5-27B,openrouter,262144,2.6e-07,2.6e-06,True,True,"text,image,video->text","The Qwen3.5 27B native vision-language Dense model incorporates a linear attention mechanism, delivering fast response times while balancing inference speed and performance. Its overall capabilities are comparable to those of..."
 qwen/qwen3.5-27b:tee,Qwen: Qwen3.5-27B (TEE),openrouter,262144,1.8e-07,1.5e-06,True,True,"text,image,video->text","The Qwen3.5 27B native vision-language Dense model incorporates a linear attention mechanism, delivering fast response times while balancing inference speed and performance. Its overall capabilities are comparable to those of..."
 qwen/qwen3.5-122b-a10b,Qwen: Qwen3.5-122B-A10B,openrouter,262144,2.6e-07,2.08e-06,True,True,"text,image,video->text","The Qwen3.5 122B-A10B native vision-language model is built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, achieving higher inference efficiency. In terms of..."
@@ -303,7 +303,7 @@ google/gemini-3.1-pro-preview,Google: Gemini 3.1 Pro Preview,openrouter,1048576,
 google/gemini-3.1-pro-preview:batch,Google: Gemini 3.1 Pro Preview (batch),openrouter,1048576,1e-06,6e-06,True,True,"text,image,file,audio,video->text","Gemini 3.1 Pro Preview is Google’s frontier reasoning model, delivering enhanced software engineering performance, improved agentic reliability, and more efficient token usage across complex workflows. Building on the multimodal foundation..."
 anthropic/claude-sonnet-4.6,Anthropic: Claude Sonnet 4.6,openrouter,1000000,3e-06,1.5e-05,True,True,"text,image,file->text","Sonnet 4.6 is Anthropic's most capable Sonnet-class model yet, with frontier performance across coding, agents, and professional work. It excels at iterative development, complex codebase navigation, end-to-end project management with..."
 qwen/qwen3.5-plus-02-15,Qwen: Qwen3.5 Plus 2026-02-15,openrouter,1000000,2.6e-07,1.56e-06,True,True,"text,image,video->text","The Qwen3.5 native vision-language series Plus models are built on a hybrid architecture that integrates linear attention mechanisms with sparse mixture-of-experts models, achieving higher inference efficiency. In a variety of..."
-qwen/qwen3.5-397b-a17b,Qwen: Qwen3.5 397B A17B,openrouter,262144,6e-07,3.6e-06,True,True,"text,image,video->text","The Qwen3.5 series 397B-A17B native vision-language model is built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, achieving higher inference efficiency. It delivers..."
+qwen/qwen3.5-397b-a17b,Qwen: Qwen3.5 397B A17B,openrouter,262144,4.5e-07,3e-06,True,True,"text,image,video->text","The Qwen3.5 series 397B-A17B native vision-language model is built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, achieving higher inference efficiency. It delivers..."
 minimax/minimax-m2.5,MiniMax: MiniMax M2.5,openrouter,65536,3e-07,1.2e-06,False,True,"text,text->text","MiniMax-M2.5 is a SOTA large language model designed for real-world productivity. Trained in a diverse range of complex real-world digital working environments, M2.5 builds upon the coding expertise of M2.1..."
 z-ai/glm-5,Z.ai: GLM 5,openrouter,204800,1e-06,3.2e-06,False,True,"text,text->text","GLM-5 is Z.ai’s flagship open-source foundation model engineered for complex systems design and long-horizon agent workflows. Built for expert developers, it delivers production-grade performance on large-scale programming tasks, rivaling leading..."
 anthropic/claude-opus-4.6,Anthropic: Claude Opus 4.6,openrouter,1000000,5e-06,2.5e-05,True,True,"text,image,file->text","Opus 4.6 is Anthropic’s strongest model for coding and long-running professional tasks. It is built for agents that operate across entire workflows rather than single prompts, making it especially effective..."
@@ -348,10 +348,10 @@ anthropic/claude-sonnet-4.5,Anthropic: Claude Sonnet 4.5,openrouter,1000000,3e-0
 deepseek/deepseek-v3.2-exp,DeepSeek: DeepSeek V3.2 Exp,openrouter,163840,2.7e-07,4.1e-07,False,True,"text,text->text","DeepSeek-V3.2-Exp is an experimental large language model released by DeepSeek as an intermediate step between V3.1 and future architectures. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism..."
 thedrummer/cydonia-24b-v4.1,TheDrummer: Cydonia 24B V4.1,openrouter,131072,3e-07,5e-07,False,False,"text,text->text","Uncensored and creative writing model based on Mistral Small 3.2 24B with good recall, prompt adherence, and intelligence."
 relace/relace-apply-3,Relace: Relace Apply 3,openrouter,256000,8.5e-07,1.25e-06,False,False,"text,text->text","Relace Apply 3 is a specialized code-patching LLM that merges AI-suggested edits straight into your source files. It can apply updates from GPT-4o, Claude, and others into your files at..."
-qwen/qwen3-vl-235b-a22b-instruct,Qwen: Qwen3 VL 235B A22B Instruct,openrouter,262144,2e-07,8.8e-07,True,True,"text,image->text","Qwen3-VL-235B-A22B Instruct is an open-weight multimodal model that unifies strong text generation with visual understanding across images and video. The Instruct model targets general vision-language use (VQA, document parsing, chart/table..."
+qwen/qwen3-vl-235b-a22b-instruct,Qwen: Qwen3 VL 235B A22B Instruct,openrouter,262144,2.1e-07,1.9e-06,True,True,"text,image->text","Qwen3-VL-235B-A22B Instruct is an open-weight multimodal model that unifies strong text generation with visual understanding across images and video. The Instruct model targets general vision-language use (VQA, document parsing, chart/table..."
 deepseek/deepseek-v3.1-terminus,DeepSeek: DeepSeek V3.1 Terminus,openrouter,163840,2.7e-07,1e-06,False,True,"text,text->text","DeepSeek-V3.1 Terminus is an update to [DeepSeek V3.1](/deepseek/deepseek-chat-v3.1) that maintains the model's original capabilities while addressing issues reported by users, including language consistency and agent capabilities, further optimizing the model's..."
 qwen/qwen3-coder-flash,Qwen: Qwen3 Coder Flash,openrouter,1000000,1.95e-07,9.75e-07,False,True,"text,text->text",Qwen3 Coder Flash is Alibaba's fast and cost efficient version of their proprietary Qwen3 Coder Plus. It is a powerful coding agent model specializing in autonomous programming via tool calling...
-qwen/qwen3-next-80b-a3b-instruct,Qwen: Qwen3 Next 80B A3B Instruct,openrouter,262144,9e-08,1.1e-06,False,True,"text,text->text","Qwen3-Next-80B-A3B-Instruct is an instruction-tuned chat model in the Qwen3-Next series optimized for fast, stable responses without “thinking” traces. It targets complex tasks across reasoning, code generation, knowledge QA, and multilingual..."
+qwen/qwen3-next-80b-a3b-instruct,Qwen: Qwen3 Next 80B A3B Instruct,openrouter,262144,1e-07,1.1e-06,False,True,"text,text->text","Qwen3-Next-80B-A3B-Instruct is an instruction-tuned chat model in the Qwen3-Next series optimized for fast, stable responses without “thinking” traces. It targets complex tasks across reasoning, code generation, knowledge QA, and multilingual..."
 nousresearch/hermes-4-405b,Nous: Hermes 4 405B,openrouter,131072,1e-06,3e-06,False,False,"text,text->text","Hermes 4 is a large-scale reasoning model built on Meta-Llama-3.1-405B and released by Nous Research. It introduces a hybrid reasoning mode, where the model can choose to deliberate internally with..."
 deepseek/deepseek-chat-v3.1,DeepSeek: DeepSeek V3.1,openrouter,163840,2.5e-07,9.5e-07,False,True,"text,text->text","DeepSeek-V3.1 is a large hybrid reasoning model (671B parameters, 37B active) that supports both thinking and non-thinking modes via prompt templates. It extends the DeepSeek-V3 base with a two-phase long-context..."
 z-ai/glm-4.5v,Z.ai: GLM 4.5V,openrouter,65536,6e-07,1.8e-06,True,True,"text,image->text","GLM-4.5V is a vision-language foundation model for multimodal agent applications. Built on a Mixture-of-Experts (MoE) architecture with 106B parameters and 12B activated parameters, it achieves state-of-the-art results in video understanding,..."
@@ -436,13 +436,13 @@ google/gemma-2-27b-it,Google: Gemma 2 27B,openrouter,8192,6.5e-07,6.5e-07,False,
 openai/gpt-4o,OpenAI: GPT-4o,openrouter,128000,2.5e-06,1e-05,True,True,"text,image,file->text","GPT-4o (""o"" for ""omni"") is OpenAI's latest AI model, supporting both text and image inputs with text outputs. It maintains the intelligence level of [GPT-4 Turbo](/models/openai/gpt-4-turbo) while being twice as..."
 openai/gpt-4o-2024-05-13,OpenAI: GPT-4o (2024-05-13),openrouter,128000,5e-06,1.5e-05,True,True,"text,image,file->text","GPT-4o (""o"" for ""omni"") is OpenAI's latest AI model, supporting both text and image inputs with text outputs. It maintains the intelligence level of [GPT-4 Turbo](/models/openai/gpt-4-turbo) while being twice as..."
 gryphe/mythomax-l2-13b,MythoMax 13B,openrouter,4096,8e-08,1.1e-07,False,False,"text,text->text","One of the highest performing and most popular fine-tunes of Llama 2 13B, with rich descriptions and roleplay. #merge"
-openrouter/auto,Auto Router,openrouter,2000000,-1.0,-1.0,True,True,"text,image,file,audio,video->text,image","Auto is OpenRouter’s flagship model router, built for general-purpose usage. It adapts to each request, choosing cost-optimal models and adjusting reasoning effort. It balances task difficulty, benchmark results, live prices,..."
-openrouter/auto-code,Auto Code,openrouter,2000000,-1.0,-1.0,True,True,"text,image,file,audio,video->text,image","Auto Code is OpenRouter’s router built specifically for coding agents and harnesses. It uses the same routing engine as the [Auto Router](https://openrouter.ai/openrouter/auto), with every request treated as part of an..."
+openrouter/auto,Auto Router,openrouter,2000000,-1.0,-1.0,True,True,"text,image,file,audio,video->text,image","Auto is OpenRouter’s flagship model router, built for general-purpose usage. Each request bills at the routed model's rate (API pricing shows -1). It adapts to each request, choosing cost-optimal models..."
+openrouter/auto-code,Auto Code,openrouter,2000000,-1.0,-1.0,True,True,"text,image,file,audio,video->text,image",Auto Code is OpenRouter’s router built specifically for coding agents and harnesses. Each request bills at the routed model's rate (API pricing shows -1). It uses the same routing engine...
 typesafe/jev-router,TypeSafe: Jev Router,openrouter,1000000,-1.0,-1.0,True,True,"text,image,file,audio,video->text","Jev Router picks the best model and reasoning effort for each request, balancing quality, speed, and cost. It runs on [Jev](https://openrouter.ai/~typesafe/jev-latest), TypeSafe's first System One model, and adapts as your..."
 nvidia/switchyard,NVIDIA: Switchyard,openrouter,1000000,-1.0,-1.0,False,False,"text,text->text",Switchyard is an open-source model routing system that switches between multiple models to optimize the cost of requests. By default it will use OpenRouter market data to select the most...
-openrouter/auto-beta,Auto Router (Beta),openrouter,2000000,-1.0,-1.0,True,True,"text,image,file,audio,video->text,image","The experimental version of our Auto Router where we test new improvements. Use it to get the latest and greatest version of our general purpose auto router, but expect beta..."
-openrouter/fusion,OpenRouter: Fusion,openrouter,1000000,-1.0,-1.0,False,False,"text,text->text","Fusion turns your prompt into a small multi-model deliberation. A panel of expert models (see below) analyzes your prompt in parallel with web search and web fetch enabled, then a..."
-openrouter/pareto-code,Pareto Code Router,openrouter,2000000,-1.0,-1.0,False,True,"text,text->text","The Pareto Router maintains a tiered shortlist of strong coding models, ranked by [Artificial Analysis](https://artificialanalysis.ai/) coding percentiles. Set min_coding_score between 0 and 1 on the [pareto-router plugin](https://openrouter.ai/docs/guides/routing/routers/pareto-router#the-min_coding_score-parameter) to control how..."
+openrouter/auto-beta,Auto Router (Beta),openrouter,2000000,-1.0,-1.0,True,True,"text,image,file,audio,video->text,image",The experimental version of our Auto Router where we test new improvements. Each request bills at the routed model's rate (API pricing shows -1). Use it to get the latest...
+openrouter/fusion,OpenRouter: Fusion,openrouter,1000000,-1.0,-1.0,False,False,"text,text->text",Fusion turns your prompt into a small multi-model deliberation. Each request bills at the rates of the models it calls (API pricing shows -1). A panel of expert models (see...
+openrouter/pareto-code,Pareto Code Router,openrouter,2000000,-1.0,-1.0,False,True,"text,text->text","The Pareto Router maintains a tiered shortlist of strong coding models, ranked by [Artificial Analysis](https://artificialanalysis.ai/) coding percentiles. Each request bills at the routed model's rate (API pricing shows -1). Set..."
 openrouter/free,Free Models Router,openrouter,200000,0.0,0.0,True,True,"text,image->text",The simplest way to get free inference. openrouter/free is a router that selects free models at random from the models available on OpenRouter. The router smartly filters for models that...
 claude-fable-5-2,Claude Fable 5.2,anthropic,,,,False,True,text,Anthropic Claude model: Claude Fable 5.2
 claude-haiku-5-5,Claude Haiku 5.5,anthropic,,,,False,True,text,Anthropic Claude model: Claude Haiku 5.5
@@ -458,100 +458,100 @@ claude-sonnet-4-6,Claude Sonnet 4.6,anthropic,,,,False,True,text,Anthropic Claud
 claude-opus-4-6,Claude Opus 4.6,anthropic,,,,False,True,text,Anthropic Claude model: Claude Opus 4.6
 claude-opus-4-5-20251101,Claude Opus 4.5,anthropic,,,,False,True,text,Anthropic Claude model: Claude Opus 4.5
 claude-haiku-4-5-20251001,Claude Haiku 4.5,anthropic,,,,False,True,text,Anthropic Claude model: Claude Haiku 4.5
-gpt-audio-mini,gpt-audio-mini,openai,,,,False,False,text,OpenAI model: gpt-audio-mini
-gpt-4o-mini-tts-2025-03-20,gpt-4o-mini-tts-2025-03-20,openai,,,,False,False,text,OpenAI GPT-4o - flagship model with vision and function calling
-gpt-5.2,gpt-5.2,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
-gpt-4.1-mini-2025-04-14,gpt-4.1-mini-2025-04-14,openai,,,,False,False,text,OpenAI GPT-4.1 - advanced model with 1M token context window
-gpt-4.1-2025-04-14,gpt-4.1-2025-04-14,openai,,,,False,False,text,OpenAI GPT-4.1 - advanced model with 1M token context window
-gpt-4o-mini-2024-07-18,gpt-4o-mini-2024-07-18,openai,128000,1.5e-07,6e-07,True,True,"text,image",OpenAI GPT-4o - flagship model with vision and function calling
-gpt-5.4-nano-2026-03-17,gpt-5.4-nano-2026-03-17,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
-gpt-4o-transcribe,gpt-4o-transcribe,openai,,,,False,False,text,OpenAI GPT-4o - flagship model with vision and function calling
-gpt-image-2.5-flare,gpt-image-2.5-flare,openai,,,,False,False,text,OpenAI model: gpt-image-2.5-flare
-gpt-6.1-sol,gpt-6.1-sol,openai,,,,False,False,text,OpenAI model: gpt-6.1-sol
-gpt-6.2-sol-healthcare,gpt-6.2-sol-healthcare,openai,,,,False,False,text,OpenAI model: gpt-6.2-sol-healthcare
-gpt-6.3-astra,gpt-6.3-astra,openai,,,,False,False,text,OpenAI model: gpt-6.3-astra
-gpt-4o,gpt-4o,openai,128000,2.5e-06,1e-05,True,True,"text,image",OpenAI GPT-4o - flagship model with vision and function calling
-gpt-4o-mini-tts-2025-12-15,gpt-4o-mini-tts-2025-12-15,openai,,,,False,False,text,OpenAI GPT-4o - flagship model with vision and function calling
-gpt-image-2-2026-04-21,gpt-image-2-2026-04-21,openai,,,,False,False,text,OpenAI model: gpt-image-2-2026-04-21
-gpt-4o-mini-transcribe,gpt-4o-mini-transcribe,openai,,,,False,False,text,OpenAI GPT-4o - flagship model with vision and function calling
-gpt-audio,gpt-audio,openai,,,,False,False,text,OpenAI model: gpt-audio
-gpt-5.4-nano,gpt-5.4-nano,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
-gpt-5.3-codex,gpt-5.3-codex,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
-gpt-audio-mini-2025-12-15,gpt-audio-mini-2025-12-15,openai,,,,False,False,text,OpenAI model: gpt-audio-mini-2025-12-15
-gpt-transcribe,gpt-transcribe,openai,,,,False,False,text,OpenAI model: gpt-transcribe
-gpt-5-search-api-2025-10-14,gpt-5-search-api-2025-10-14,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
-gpt-6.1-terra-healthcare,gpt-6.1-terra-healthcare,openai,,,,False,False,text,OpenAI model: gpt-6.1-terra-healthcare
-gpt-6-luna-healthcare,gpt-6-luna-healthcare,openai,,,,False,False,text,OpenAI model: gpt-6-luna-healthcare
-gpt-realtime-2.1-mini,gpt-realtime-2.1-mini,openai,,,,False,False,text,OpenAI model: gpt-realtime-2.1-mini
+gpt-4o-mini-transcribe-2025-12-15,gpt-4o-mini-transcribe-2025-12-15,openai,,,,False,False,text,OpenAI GPT-4o - flagship model with vision and function calling
+chat-latest,chat-latest,openai,,,,False,False,text,OpenAI model: chat-latest
+gpt-5.5-pro,gpt-5.5-pro,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
+gpt-realtime-translate,gpt-realtime-translate,openai,,,,False,False,text,OpenAI model: gpt-realtime-translate
+gpt-audio-2025-08-28,gpt-audio-2025-08-28,openai,,,,False,False,text,OpenAI model: gpt-audio-2025-08-28
+gpt-4o-mini-transcribe-2025-03-20,gpt-4o-mini-transcribe-2025-03-20,openai,,,,False,False,text,OpenAI GPT-4o - flagship model with vision and function calling
+gpt-5.4-pro-2026-03-05,gpt-5.4-pro-2026-03-05,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
+tts-1-1106,tts-1-1106,openai,,,,False,False,text,OpenAI model: tts-1-1106
+gpt-5.5-pro-2026-04-23,gpt-5.5-pro-2026-04-23,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
+gpt-5.2-pro-2025-12-11,gpt-5.2-pro-2025-12-11,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
+gpt-5.6-sol,gpt-5.6-sol,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
+gpt-6.2-astra,gpt-6.2-astra,openai,,,,False,False,text,OpenAI model: gpt-6.2-astra
+gpt-6.2-astra-healthcare,gpt-6.2-astra-healthcare,openai,,,,False,False,text,OpenAI model: gpt-6.2-astra-healthcare
+tts-1-hd-1106,tts-1-hd-1106,openai,,,,False,False,text,OpenAI model: tts-1-hd-1106
+gpt-realtime-mini,gpt-realtime-mini,openai,,,,False,False,text,OpenAI model: gpt-realtime-mini
+gpt-4o-transcribe-diarize,gpt-4o-transcribe-diarize,openai,,,,False,False,text,OpenAI GPT-4o - flagship model with vision and function calling
+gpt-5.4,gpt-5.4,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
+gpt-audio-1.5,gpt-audio-1.5,openai,,,,False,False,text,OpenAI model: gpt-audio-1.5
+gpt-5.1-2025-11-13,gpt-5.1-2025-11-13,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
+text-embedding-3-small,text-embedding-3-small,openai,8191,2e-08,0.0,False,False,text,OpenAI embedding model: text-embedding-3-small
+gpt-5.6-terra,gpt-5.6-terra,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
+gpt-6-astra,gpt-6-astra,openai,,,,False,False,text,OpenAI model: gpt-6-astra
+gpt-6.1-terra,gpt-6.1-terra,openai,,,,False,False,text,OpenAI model: gpt-6.1-terra
+gpt-6.1-sol-healthcare,gpt-6.1-sol-healthcare,openai,,,,False,False,text,OpenAI model: gpt-6.1-sol-healthcare
+gpt-6.2-sol,gpt-6.2-sol,openai,,,,False,False,text,OpenAI model: gpt-6.2-sol
 tts-1,tts-1,openai,,,,False,False,text,OpenAI model: tts-1
 omni-moderation-2024-09-26,omni-moderation-2024-09-26,openai,,,,False,False,text,OpenAI model: omni-moderation-2024-09-26
+gpt-realtime-2.1-mini,gpt-realtime-2.1-mini,openai,,,,False,False,text,OpenAI model: gpt-realtime-2.1-mini
 gpt-realtime-2025-08-28,gpt-realtime-2025-08-28,openai,,,,False,False,text,OpenAI model: gpt-realtime-2025-08-28
-gpt-5.4-2026-03-05,gpt-5.4-2026-03-05,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
 gpt-live-transcribe,gpt-live-transcribe,openai,,,,False,False,text,OpenAI model: gpt-live-transcribe
+gpt-5.4-2026-03-05,gpt-5.4-2026-03-05,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
 gpt-5.6-luna,gpt-5.6-luna,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
 gpt-image-2.5-sunburst-2026-09-08,gpt-image-2.5-sunburst-2026-09-08,openai,,,,False,False,text,OpenAI model: gpt-image-2.5-sunburst-2026-09-08
 gpt-image-2.6-flare,gpt-image-2.6-flare,openai,,,,False,False,text,OpenAI model: gpt-image-2.6-flare
 gpt-5.4-mini-2026-03-17,gpt-5.4-mini-2026-03-17,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
 gpt-image-2,gpt-image-2,openai,,,,False,False,text,OpenAI model: gpt-image-2
 gpt-5.4-pro,gpt-5.4-pro,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
+gpt-4o-mini-tts,gpt-4o-mini-tts,openai,,,,False,False,text,OpenAI GPT-4o - flagship model with vision and function calling
 gpt-realtime-mini-2025-12-15,gpt-realtime-mini-2025-12-15,openai,,,,False,False,text,OpenAI model: gpt-realtime-mini-2025-12-15
 text-embedding-ada-002,text-embedding-ada-002,openai,8191,1.0000000000000001e-07,0.0,False,False,text,OpenAI embedding model: text-embedding-ada-002
-gpt-4o-mini-tts,gpt-4o-mini-tts,openai,,,,False,False,text,OpenAI GPT-4o - flagship model with vision and function calling
 gpt-4o-2024-08-06,gpt-4o-2024-08-06,openai,128000,2.5e-06,1e-05,True,True,"text,image",OpenAI GPT-4o - flagship model with vision and function calling
 gpt-realtime-2.1,gpt-realtime-2.1,openai,,,,False,False,text,OpenAI model: gpt-realtime-2.1
 gpt-4.1,gpt-4.1,openai,1000000,2e-06,8e-06,True,True,"text,image",OpenAI GPT-4.1 - advanced model with 1M token context window
-gpt-5.5,gpt-5.5,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
 text-embedding-3-large,text-embedding-3-large,openai,8191,1.3e-07,0.0,False,False,text,OpenAI embedding model: text-embedding-3-large
+gpt-5.5,gpt-5.5,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
 gpt-6-sol,gpt-6-sol,openai,,,,False,False,text,OpenAI model: gpt-6-sol
 gpt-live-1.1,gpt-live-1.1,openai,,,,False,False,text,OpenAI model: gpt-live-1.1
 gpt-6.3-astra-healthcare,gpt-6.3-astra-healthcare,openai,,,,False,False,text,OpenAI model: gpt-6.3-astra-healthcare
-gpt-4o-2024-11-20,gpt-4o-2024-11-20,openai,128000,2.5e-06,1e-05,True,True,"text,image",OpenAI GPT-4o - flagship model with vision and function calling
-omni-moderation-latest,omni-moderation-latest,openai,,,,False,False,text,OpenAI model: omni-moderation-latest
-gpt-realtime,gpt-realtime,openai,,,,False,False,text,OpenAI model: gpt-realtime
-tts-1-hd,tts-1-hd,openai,,,,False,False,text,OpenAI model: tts-1-hd
-gpt-realtime-1.5,gpt-realtime-1.5,openai,,,,False,False,text,OpenAI model: gpt-realtime-1.5
-gpt-realtime-2,gpt-realtime-2,openai,,,,False,False,text,OpenAI model: gpt-realtime-2
-gpt-5-search-api,gpt-5-search-api,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
-gpt-5.5-2026-04-23,gpt-5.5-2026-04-23,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
-gpt-5.1,gpt-5.1,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
-whisper-1,whisper-1,openai,,,,False,False,text,OpenAI model: whisper-1
-gpt-5.4-mini,gpt-5.4-mini,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
-gpt-realtime-whisper,gpt-realtime-whisper,openai,,,,False,False,text,OpenAI model: gpt-realtime-whisper
-gpt-5.2-pro,gpt-5.2-pro,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
-gpt-live-1,gpt-live-1,openai,,,,False,False,text,OpenAI model: gpt-live-1
-gpt-image-2.6-sunburst,gpt-image-2.6-sunburst,openai,,,,False,False,text,OpenAI model: gpt-image-2.6-sunburst
-tts-1-hd-1106,tts-1-hd-1106,openai,,,,False,False,text,OpenAI model: tts-1-hd-1106
-gpt-realtime-mini,gpt-realtime-mini,openai,,,,False,False,text,OpenAI model: gpt-realtime-mini
-gpt-5.4,gpt-5.4,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
-gpt-4o-transcribe-diarize,gpt-4o-transcribe-diarize,openai,,,,False,False,text,OpenAI GPT-4o - flagship model with vision and function calling
-gpt-5.1-2025-11-13,gpt-5.1-2025-11-13,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
-gpt-5.6-terra,gpt-5.6-terra,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
-text-embedding-3-small,text-embedding-3-small,openai,8191,2e-08,0.0,False,False,text,OpenAI embedding model: text-embedding-3-small
-gpt-audio-1.5,gpt-audio-1.5,openai,,,,False,False,text,OpenAI model: gpt-audio-1.5
-gpt-6-astra,gpt-6-astra,openai,,,,False,False,text,OpenAI model: gpt-6-astra
-gpt-6.1-terra,gpt-6.1-terra,openai,,,,False,False,text,OpenAI model: gpt-6.1-terra
-gpt-6.1-sol-healthcare,gpt-6.1-sol-healthcare,openai,,,,False,False,text,OpenAI model: gpt-6.1-sol-healthcare
-gpt-6.2-sol,gpt-6.2-sol,openai,,,,False,False,text,OpenAI model: gpt-6.2-sol
-gpt-5.2-2025-12-11,gpt-5.2-2025-12-11,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
 gpt-4.1-mini,gpt-4.1-mini,openai,1000000,4.0000000000000003e-07,1.6000000000000001e-06,True,True,"text,image",OpenAI GPT-4.1 - advanced model with 1M token context window
+gpt-5.2-2025-12-11,gpt-5.2-2025-12-11,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
 gpt-4o-mini,gpt-4o-mini,openai,128000,1.5e-07,6e-07,True,True,"text,image",OpenAI GPT-4o - flagship model with vision and function calling
 gpt-image-2.5-sunburst,gpt-image-2.5-sunburst,openai,,,,False,False,text,OpenAI model: gpt-image-2.5-sunburst
 gpt-image-2.5-flare-2026-09-08,gpt-image-2.5-flare-2026-09-08,openai,,,,False,False,text,OpenAI model: gpt-image-2.5-flare-2026-09-08
 gpt-6-luna,gpt-6-luna,openai,,,,False,False,text,OpenAI model: gpt-6-luna
 gpt-6-astra-healthcare,gpt-6-astra-healthcare,openai,,,,False,False,text,OpenAI model: gpt-6-astra-healthcare
-gpt-4o-mini-transcribe-2025-12-15,gpt-4o-mini-transcribe-2025-12-15,openai,,,,False,False,text,OpenAI GPT-4o - flagship model with vision and function calling
-tts-1-1106,tts-1-1106,openai,,,,False,False,text,OpenAI model: tts-1-1106
-gpt-5.5-pro,gpt-5.5-pro,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
-chat-latest,chat-latest,openai,,,,False,False,text,OpenAI model: chat-latest
-gpt-5.2-pro-2025-12-11,gpt-5.2-pro-2025-12-11,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
-gpt-4o-mini-transcribe-2025-03-20,gpt-4o-mini-transcribe-2025-03-20,openai,,,,False,False,text,OpenAI GPT-4o - flagship model with vision and function calling
-gpt-audio-2025-08-28,gpt-audio-2025-08-28,openai,,,,False,False,text,OpenAI model: gpt-audio-2025-08-28
-gpt-5.4-pro-2026-03-05,gpt-5.4-pro-2026-03-05,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
-gpt-realtime-translate,gpt-realtime-translate,openai,,,,False,False,text,OpenAI model: gpt-realtime-translate
-gpt-5.6-sol,gpt-5.6-sol,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
-gpt-5.5-pro-2026-04-23,gpt-5.5-pro-2026-04-23,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
-gpt-6.2-astra,gpt-6.2-astra,openai,,,,False,False,text,OpenAI model: gpt-6.2-astra
-gpt-6.2-astra-healthcare,gpt-6.2-astra-healthcare,openai,,,,False,False,text,OpenAI model: gpt-6.2-astra-healthcare
+omni-moderation-latest,omni-moderation-latest,openai,,,,False,False,text,OpenAI model: omni-moderation-latest
+gpt-5.4-mini,gpt-5.4-mini,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
+gpt-4o-2024-11-20,gpt-4o-2024-11-20,openai,128000,2.5e-06,1e-05,True,True,"text,image",OpenAI GPT-4o - flagship model with vision and function calling
+tts-1-hd,tts-1-hd,openai,,,,False,False,text,OpenAI model: tts-1-hd
+gpt-realtime-1.5,gpt-realtime-1.5,openai,,,,False,False,text,OpenAI model: gpt-realtime-1.5
+gpt-realtime-2,gpt-realtime-2,openai,,,,False,False,text,OpenAI model: gpt-realtime-2
+gpt-realtime,gpt-realtime,openai,,,,False,False,text,OpenAI model: gpt-realtime
+gpt-5.1,gpt-5.1,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
+gpt-5-search-api,gpt-5-search-api,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
+gpt-5.5-2026-04-23,gpt-5.5-2026-04-23,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
+whisper-1,whisper-1,openai,,,,False,False,text,OpenAI model: whisper-1
+gpt-realtime-whisper,gpt-realtime-whisper,openai,,,,False,False,text,OpenAI model: gpt-realtime-whisper
+gpt-5.2-pro,gpt-5.2-pro,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
+gpt-live-1,gpt-live-1,openai,,,,False,False,text,OpenAI model: gpt-live-1
+gpt-image-2.6-sunburst,gpt-image-2.6-sunburst,openai,,,,False,False,text,OpenAI model: gpt-image-2.6-sunburst
+gpt-4o-mini-tts-2025-03-20,gpt-4o-mini-tts-2025-03-20,openai,,,,False,False,text,OpenAI GPT-4o - flagship model with vision and function calling
+gpt-audio-mini,gpt-audio-mini,openai,,,,False,False,text,OpenAI model: gpt-audio-mini
+gpt-4o-transcribe,gpt-4o-transcribe,openai,,,,False,False,text,OpenAI GPT-4o - flagship model with vision and function calling
+gpt-5.2,gpt-5.2,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
+gpt-4o-mini-2024-07-18,gpt-4o-mini-2024-07-18,openai,128000,1.5e-07,6e-07,True,True,"text,image",OpenAI GPT-4o - flagship model with vision and function calling
+gpt-4.1-2025-04-14,gpt-4.1-2025-04-14,openai,,,,False,False,text,OpenAI GPT-4.1 - advanced model with 1M token context window
+gpt-4.1-mini-2025-04-14,gpt-4.1-mini-2025-04-14,openai,,,,False,False,text,OpenAI GPT-4.1 - advanced model with 1M token context window
+gpt-5.4-nano-2026-03-17,gpt-5.4-nano-2026-03-17,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
+gpt-image-2.5-flare,gpt-image-2.5-flare,openai,,,,False,False,text,OpenAI model: gpt-image-2.5-flare
+gpt-6.1-sol,gpt-6.1-sol,openai,,,,False,False,text,OpenAI model: gpt-6.1-sol
+gpt-6.2-sol-healthcare,gpt-6.2-sol-healthcare,openai,,,,False,False,text,OpenAI model: gpt-6.2-sol-healthcare
+gpt-6.3-astra,gpt-6.3-astra,openai,,,,False,False,text,OpenAI model: gpt-6.3-astra
+gpt-4o,gpt-4o,openai,128000,2.5e-06,1e-05,True,True,"text,image",OpenAI GPT-4o - flagship model with vision and function calling
+gpt-4o-mini-transcribe,gpt-4o-mini-transcribe,openai,,,,False,False,text,OpenAI GPT-4o - flagship model with vision and function calling
+gpt-image-2-2026-04-21,gpt-image-2-2026-04-21,openai,,,,False,False,text,OpenAI model: gpt-image-2-2026-04-21
+gpt-4o-mini-tts-2025-12-15,gpt-4o-mini-tts-2025-12-15,openai,,,,False,False,text,OpenAI GPT-4o - flagship model with vision and function calling
+gpt-audio,gpt-audio,openai,,,,False,False,text,OpenAI model: gpt-audio
+gpt-5.4-nano,gpt-5.4-nano,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
+gpt-5.3-codex,gpt-5.3-codex,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
+gpt-5-search-api-2025-10-14,gpt-5-search-api-2025-10-14,openai,,,,False,False,text,OpenAI GPT-5 - next-generation model with advanced reasoning and multimodal capabilities
+gpt-audio-mini-2025-12-15,gpt-audio-mini-2025-12-15,openai,,,,False,False,text,OpenAI model: gpt-audio-mini-2025-12-15
+gpt-transcribe,gpt-transcribe,openai,,,,False,False,text,OpenAI model: gpt-transcribe
+gpt-6.1-terra-healthcare,gpt-6.1-terra-healthcare,openai,,,,False,False,text,OpenAI model: gpt-6.1-terra-healthcare
+gpt-6-luna-healthcare,gpt-6-luna-healthcare,openai,,,,False,False,text,OpenAI model: gpt-6-luna-healthcare
 gemini-2.5-flash-preview-tts,Gemini 2.5 Flash Preview TTS,google,8192,,,False,True,text,Gemini 2.5 Flash Preview TTS
 gemini-2.5-pro-preview-tts,Gemini 2.5 Pro Preview TTS,google,8192,,,False,True,text,Gemini 2.5 Pro Preview TTS
 gemma-4-26b-a4b-it,Gemma 4 26B A4B IT,google,262144,,,False,True,text,Gemma 4 26B A4B IT
@@ -616,6 +616,8 @@ gemini-3.1-flash-live-preview,Gemini 3.1 Flash Live Preview,google,131072,,,Fals
 gemini-3.8-live,Gemini 3.8 Live,google,131072,,,False,True,text,Gemini 3.8 Live
 gemini-3.8-live-extended-thinking,Gemini 3.8 Live Extended Thinking,google,131072,,,False,True,text,Gemini 3.8 Live Extended Thinking
 gemini-4-live,Gemini 4 Live,google,131072,,,False,True,text,Gemini 4 Live
+gemini-live-1,Gemini Live 1,google,131072,,,False,True,text,Gemini Live 1
+gemini-live-duplex-1,Gemini Live Duplex 1,google,1048576,,,False,True,text,Gemini Live Duplex 1
 genie-4,Genie 4,google,1048576,,,False,True,text,Real-time audio-video generation model
 gemini-robotics-er-2-streaming-preview,Gemini Robotics-ER 2 Streaming Preview,google,131072,,,False,True,text,Gemini Robotics-ER 2 Streaming Preview
 gemini-3.5-live-translate-preview,Gemini 3.5 Live Translate Preview,google,16384,,,False,True,text,Gemini 3.5 Live Translate Preview
