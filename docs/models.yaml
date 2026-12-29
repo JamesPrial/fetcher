@@ -22,7 +22,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.695366+00:00
+  updated_at: 2026-12-29 05:02:54.230722+00:00
 - model_id: tencent/hy4.1-flash
   name: 'Tencent: Hy4.1 flash'
   provider: openrouter
@@ -45,7 +45,7 @@ models:
     - image->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.695392+00:00
+  updated_at: 2026-12-29 05:02:54.230754+00:00
 - model_id: tencent/hy4.1-flash:tee
   name: 'Tencent: Hy4.1 flash (TEE)'
   provider: openrouter
@@ -68,7 +68,7 @@ models:
     - image->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.695419+00:00
+  updated_at: 2026-12-29 05:02:54.230771+00:00
 - model_id: anthropic/claude-opus-5.6
   name: 'Anthropic: Claude Opus 5.6'
   provider: openrouter
@@ -92,7 +92,7 @@ models:
     - file->text
   metadata:
     architecture: Claude
-  updated_at: 2026-12-28 03:33:22.695431+00:00
+  updated_at: 2026-12-29 05:02:54.230783+00:00
 - model_id: anthropic/claude-opus-5.6:batch
   name: 'Anthropic: Claude Opus 5.6 (batch)'
   provider: openrouter
@@ -116,7 +116,7 @@ models:
     - file->text
   metadata:
     architecture: Claude
-  updated_at: 2026-12-28 03:33:22.695442+00:00
+  updated_at: 2026-12-29 05:02:54.230795+00:00
 - model_id: anthropic/claude-sonnet-5.6
   name: 'Anthropic: Claude Sonnet 5.6'
   provider: openrouter
@@ -140,7 +140,7 @@ models:
     - file->text
   metadata:
     architecture: Claude
-  updated_at: 2026-12-28 03:33:22.695449+00:00
+  updated_at: 2026-12-29 05:02:54.230804+00:00
 - model_id: anthropic/claude-sonnet-5.6:batch
   name: 'Anthropic: Claude Sonnet 5.6 (batch)'
   provider: openrouter
@@ -164,7 +164,7 @@ models:
     - file->text
   metadata:
     architecture: Claude
-  updated_at: 2026-12-28 03:33:22.695456+00:00
+  updated_at: 2026-12-29 05:02:54.230813+00:00
 - model_id: subquadratic/subq-savant-1.5
   name: 'Subquadratic: SubQ Savant 1.5'
   provider: openrouter
@@ -188,7 +188,7 @@ models:
     - file->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.695471+00:00
+  updated_at: 2026-12-29 05:02:54.230832+00:00
 - model_id: prime-intellect/intellect-4
   name: 'Prime Intellect: INTELLECT-4'
   provider: openrouter
@@ -211,7 +211,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.695481+00:00
+  updated_at: 2026-12-29 05:02:54.230846+00:00
 - model_id: prime-intellect/intellect-4:free
   name: 'Prime Intellect: INTELLECT-4 (free)'
   provider: openrouter
@@ -234,7 +234,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.695489+00:00
+  updated_at: 2026-12-29 05:02:54.230856+00:00
 - model_id: meta/muse-glimmer-1.5
   name: 'Meta: Muse Glimmer 1.5'
   provider: openrouter
@@ -243,7 +243,7 @@ models:
     on a single consumer GPU. Compared with...
   context_length: 1048576
   pricing:
-    prompt: 2.9e-07
+    prompt: 3.0e-07
     completion: 1.2e-06
     image: null
     request: null
@@ -258,7 +258,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.695498+00:00
+  updated_at: 2026-12-29 05:02:54.230867+00:00
 - model_id: meta/muse-glimmer-1.5:tee
   name: 'Meta: Muse Glimmer 1.5 (TEE)'
   provider: openrouter
@@ -282,7 +282,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.695509+00:00
+  updated_at: 2026-12-29 05:02:54.230902+00:00
 - model_id: ~google/gemini-helium-latest
   name: 'Google: Gemini Helium Latest'
   provider: openrouter
@@ -307,7 +307,7 @@ models:
     - video->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.695517+00:00
+  updated_at: 2026-12-29 05:02:54.230991+00:00
 - model_id: google/gemini-helium
   name: 'Google: Gemini Helium'
   provider: openrouter
@@ -333,7 +333,7 @@ models:
     - video->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.695524+00:00
+  updated_at: 2026-12-29 05:02:54.231013+00:00
 - model_id: google/gemini-helium:batch
   name: 'Google: Gemini Helium (batch)'
   provider: openrouter
@@ -359,7 +359,7 @@ models:
     - video->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.695532+00:00
+  updated_at: 2026-12-29 05:02:54.231031+00:00
 - model_id: mistralai/mistral-5-flash
   name: 'Mistral: Mistral 5 Flash'
   provider: openrouter
@@ -382,7 +382,7 @@ models:
     - image->text
   metadata:
     architecture: Mistral
-  updated_at: 2026-12-28 03:33:22.695540+00:00
+  updated_at: 2026-12-29 05:02:54.231041+00:00
 - model_id: mistralai/mistral-5-nano
   name: 'Mistral: Mistral 5 Nano'
   provider: openrouter
@@ -405,7 +405,7 @@ models:
     - image->text
   metadata:
     architecture: Mistral
-  updated_at: 2026-12-28 03:33:22.695549+00:00
+  updated_at: 2026-12-29 05:02:54.231049+00:00
 - model_id: nex-agi/nex-ic
   name: 'Nex AGI: Nex-IC'
   provider: openrouter
@@ -428,7 +428,7 @@ models:
     - image->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.695584+00:00
+  updated_at: 2026-12-29 05:02:54.231056+00:00
 - model_id: google/lyria-4
   name: 'Google: Lyria 4'
   provider: openrouter
@@ -452,7 +452,7 @@ models:
     - audio
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.695597+00:00
+  updated_at: 2026-12-29 05:02:54.231064+00:00
 - model_id: juice/juice-1
   name: 'MagicPath: Juice 1'
   provider: openrouter
@@ -475,7 +475,7 @@ models:
     - image->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.695604+00:00
+  updated_at: 2026-12-29 05:02:54.231073+00:00
 - model_id: scaledown/toolcall-fast
   name: 'ScaleDown: Toolcall Fast'
   provider: openrouter
@@ -498,7 +498,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.695613+00:00
+  updated_at: 2026-12-29 05:02:54.231081+00:00
 - model_id: deepseek/deepseek-v4.1-flash-1214
   name: 'DeepSeek: DeepSeek V4.1 Flash 1214'
   provider: openrouter
@@ -521,7 +521,7 @@ models:
     - image->text
   metadata:
     architecture: DeepSeek
-  updated_at: 2026-12-28 03:33:22.695621+00:00
+  updated_at: 2026-12-29 05:02:54.231087+00:00
 - model_id: deepseek/deepseek-v4.1-flash-1214:batch
   name: 'DeepSeek: DeepSeek V4.1 Flash 1214 (batch)'
   provider: openrouter
@@ -544,7 +544,7 @@ models:
     - image->text
   metadata:
     architecture: DeepSeek
-  updated_at: 2026-12-28 03:33:22.695631+00:00
+  updated_at: 2026-12-29 05:02:54.231142+00:00
 - model_id: deepseek/deepseek-v4.1-flash-1214:tee
   name: 'DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)'
   provider: openrouter
@@ -567,7 +567,7 @@ models:
     - image->text
   metadata:
     architecture: DeepSeek
-  updated_at: 2026-12-28 03:33:22.695637+00:00
+  updated_at: 2026-12-29 05:02:54.231151+00:00
 - model_id: openai/gpt-6.3-astra
   name: 'OpenAI: GPT-6.3 Astra'
   provider: openrouter
@@ -592,7 +592,7 @@ models:
     - audio->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.695644+00:00
+  updated_at: 2026-12-29 05:02:54.231158+00:00
 - model_id: openai/gpt-6.3-astra:batch
   name: 'OpenAI: GPT-6.3 Astra (batch)'
   provider: openrouter
@@ -617,7 +617,7 @@ models:
     - audio->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.695651+00:00
+  updated_at: 2026-12-29 05:02:54.231164+00:00
 - model_id: google/gemini-nano-banana-3
   name: 'Google: Nano Banana 3'
   provider: openrouter
@@ -641,7 +641,7 @@ models:
     - image
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.695659+00:00
+  updated_at: 2026-12-29 05:02:54.231170+00:00
 - model_id: google/gemini-nano-banana-3:batch
   name: 'Google: Nano Banana 3 (batch)'
   provider: openrouter
@@ -665,7 +665,7 @@ models:
     - image
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.695667+00:00
+  updated_at: 2026-12-29 05:02:54.231179+00:00
 - model_id: meta/muse-ember-1.1
   name: 'Meta: Muse Ember 1.1'
   provider: openrouter
@@ -691,7 +691,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.695677+00:00
+  updated_at: 2026-12-29 05:02:54.231189+00:00
 - model_id: qwen/qwen4-35b-a3b
   name: 'Qwen: Qwen4 35B A3B'
   provider: openrouter
@@ -715,7 +715,7 @@ models:
     - video->text
   metadata:
     architecture: Qwen
-  updated_at: 2026-12-28 03:33:22.695683+00:00
+  updated_at: 2026-12-29 05:02:54.231197+00:00
 - model_id: qwen/qwen4-35b-a3b:batch
   name: 'Qwen: Qwen4 35B A3B (batch)'
   provider: openrouter
@@ -739,7 +739,7 @@ models:
     - video->text
   metadata:
     architecture: Qwen
-  updated_at: 2026-12-28 03:33:22.695691+00:00
+  updated_at: 2026-12-29 05:02:54.231204+00:00
 - model_id: qwen/qwen4-35b-a3b:tee
   name: 'Qwen: Qwen4 35B A3B (TEE)'
   provider: openrouter
@@ -763,7 +763,7 @@ models:
     - video->text
   metadata:
     architecture: Qwen
-  updated_at: 2026-12-28 03:33:22.695697+00:00
+  updated_at: 2026-12-29 05:02:54.231212+00:00
 - model_id: minimax/minimax-m4
   name: 'MiniMax: MiniMax M4'
   provider: openrouter
@@ -787,7 +787,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.695703+00:00
+  updated_at: 2026-12-29 05:02:54.231218+00:00
 - model_id: ~recursive/flint-latest:free
   name: 'Recursive: Flint Latest (free)'
   provider: openrouter
@@ -808,7 +808,7 @@ models:
     - text->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.695710+00:00
+  updated_at: 2026-12-29 05:02:54.231225+00:00
 - model_id: recursive/flint-v1.1:free
   name: 'Recursive: Flint 1.1 (free)'
   provider: openrouter
@@ -831,7 +831,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.695720+00:00
+  updated_at: 2026-12-29 05:02:54.231233+00:00
 - model_id: z-ai/glm-5.4
   name: 'Z.ai: GLM 5.4'
   provider: openrouter
@@ -855,7 +855,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.695728+00:00
+  updated_at: 2026-12-29 05:02:54.231239+00:00
 - model_id: amazon/ergo-1.0
   name: Amazon Ergo
   provider: openrouter
@@ -878,7 +878,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.695734+00:00
+  updated_at: 2026-12-29 05:02:54.231245+00:00
 - model_id: amazon/ergo-1.0:batch
   name: Amazon Ergo (batch)
   provider: openrouter
@@ -901,7 +901,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.695742+00:00
+  updated_at: 2026-12-29 05:02:54.231251+00:00
 - model_id: amazon/ergo-1.0:tee
   name: Amazon Ergo (TEE)
   provider: openrouter
@@ -924,7 +924,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.695750+00:00
+  updated_at: 2026-12-29 05:02:54.231258+00:00
 - model_id: scaledown/toolcall:free
   name: 'ScaleDown: Toolcall (free)'
   provider: openrouter
@@ -947,7 +947,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.695760+00:00
+  updated_at: 2026-12-29 05:02:54.231264+00:00
 - model_id: ~google/gemini-carbon-latest
   name: 'Google: Gemini Carbon Latest'
   provider: openrouter
@@ -972,7 +972,7 @@ models:
     - video->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.695771+00:00
+  updated_at: 2026-12-29 05:02:54.231274+00:00
 - model_id: ~google/gemini-neon-latest
   name: 'Google: Gemini Neon Latest'
   provider: openrouter
@@ -997,7 +997,7 @@ models:
     - video->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.695778+00:00
+  updated_at: 2026-12-29 05:02:54.231281+00:00
 - model_id: ~moonshotai/kimi-pro-latest
   name: 'MoonshotAI: Kimi Pro Latest'
   provider: openrouter
@@ -1019,7 +1019,7 @@ models:
     - video->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.695786+00:00
+  updated_at: 2026-12-29 05:02:54.231289+00:00
 - model_id: ~moonshotai/kimi-pro-latest:tee
   name: 'MoonshotAI: Kimi Pro Latest (TEE)'
   provider: openrouter
@@ -1041,7 +1041,7 @@ models:
     - video->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.695794+00:00
+  updated_at: 2026-12-29 05:02:54.231295+00:00
 - model_id: stepfun/step-5
   name: 'StepFun: Step 5'
   provider: openrouter
@@ -1065,7 +1065,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.695802+00:00
+  updated_at: 2026-12-29 05:02:54.231301+00:00
 - model_id: inclusionai/lingsante-3.1-air-vl
   name: 'inclusionAI: LingSante 3.1 Air VL'
   provider: openrouter
@@ -1088,7 +1088,7 @@ models:
     - image->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.695810+00:00
+  updated_at: 2026-12-29 05:02:54.231308+00:00
 - model_id: inclusionai/ling-3.2-air
   name: 'inclusionAI: Ling 3.2 Air'
   provider: openrouter
@@ -1112,7 +1112,7 @@ models:
     - image->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.695818+00:00
+  updated_at: 2026-12-29 05:02:54.231320+00:00
 - model_id: upstage/solar-mini-4-5
   name: 'Upstage: Solar Mini 4.5'
   provider: openrouter
@@ -1135,7 +1135,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.695823+00:00
+  updated_at: 2026-12-29 05:02:54.231325+00:00
 - model_id: xiaomi/mimo-v2.6-flash-mopd
   name: 'Xiaomi: MiMo-V2.6-Flash-MOPD'
   provider: openrouter
@@ -1160,7 +1160,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.695830+00:00
+  updated_at: 2026-12-29 05:02:54.231333+00:00
 - model_id: thinkingmachines/inkling-2-mini
   name: 'Thinking Machines: Inkling 2 Mini'
   provider: openrouter
@@ -1183,7 +1183,7 @@ models:
     - image->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.695839+00:00
+  updated_at: 2026-12-29 05:02:54.231339+00:00
 - model_id: thinkingmachines/inkling-2-mini:tee
   name: 'Thinking Machines: Inkling 2 Mini (TEE)'
   provider: openrouter
@@ -1206,7 +1206,7 @@ models:
     - image->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.695845+00:00
+  updated_at: 2026-12-29 05:02:54.231347+00:00
 - model_id: radixark/daisyrose-27b
   name: 'RadixArk: DaisyRose 27B'
   provider: openrouter
@@ -1230,7 +1230,7 @@ models:
     - image->text
   metadata:
     architecture: Qwen
-  updated_at: 2026-12-28 03:33:22.695851+00:00
+  updated_at: 2026-12-29 05:02:54.231353+00:00
 - model_id: mistralai/pixtral-large-2502
   name: 'Mistral: Pixtral Large 2502'
   provider: openrouter
@@ -1253,7 +1253,7 @@ models:
     - image->text
   metadata:
     architecture: Mistral
-  updated_at: 2026-12-28 03:33:22.695861+00:00
+  updated_at: 2026-12-29 05:02:54.231361+00:00
 - model_id: google/gemini-4-neon
   name: 'Google: Gemini 4 Neon'
   provider: openrouter
@@ -1279,7 +1279,7 @@ models:
     - video->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.695869+00:00
+  updated_at: 2026-12-29 05:02:54.231369+00:00
 - model_id: google/gemini-4-neon:batch
   name: 'Google: Gemini 4 Neon (batch)'
   provider: openrouter
@@ -1305,7 +1305,7 @@ models:
     - video->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.695877+00:00
+  updated_at: 2026-12-29 05:02:54.231376+00:00
 - model_id: openai/gpt-6.2-astra-pro
   name: 'OpenAI: GPT-6.2 Astra Pro'
   provider: openrouter
@@ -1329,7 +1329,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.695883+00:00
+  updated_at: 2026-12-29 05:02:54.231382+00:00
 - model_id: openai/gpt-6.2-astra-pro:batch
   name: 'OpenAI: GPT-6.2 Astra Pro (batch)'
   provider: openrouter
@@ -1353,7 +1353,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.695889+00:00
+  updated_at: 2026-12-29 05:02:54.231389+00:00
 - model_id: openai/gpt-6.2-astra
   name: 'OpenAI: GPT-6.2 Astra'
   provider: openrouter
@@ -1377,7 +1377,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.695897+00:00
+  updated_at: 2026-12-29 05:02:54.231396+00:00
 - model_id: openai/gpt-6.2-astra:batch
   name: 'OpenAI: GPT-6.2 Astra (batch)'
   provider: openrouter
@@ -1401,7 +1401,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.695906+00:00
+  updated_at: 2026-12-29 05:02:54.231404+00:00
 - model_id: openai/gpt-6.2-sol-pro
   name: 'OpenAI: GPT-6.2 Sol Pro'
   provider: openrouter
@@ -1425,7 +1425,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.695912+00:00
+  updated_at: 2026-12-29 05:02:54.231410+00:00
 - model_id: openai/gpt-6.2-sol-pro:batch
   name: 'OpenAI: GPT-6.2 Sol Pro (batch)'
   provider: openrouter
@@ -1449,7 +1449,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.695925+00:00
+  updated_at: 2026-12-29 05:02:54.231416+00:00
 - model_id: openai/gpt-6.2-sol
   name: 'OpenAI: GPT-6.2 Sol'
   provider: openrouter
@@ -1473,7 +1473,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.695931+00:00
+  updated_at: 2026-12-29 05:02:54.231425+00:00
 - model_id: openai/gpt-6.2-sol:batch
   name: 'OpenAI: GPT-6.2 Sol (batch)'
   provider: openrouter
@@ -1497,7 +1497,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.695937+00:00
+  updated_at: 2026-12-29 05:02:54.231432+00:00
 - model_id: tencent/hy4-flash
   name: 'Tencent: Hy4 flash'
   provider: openrouter
@@ -1520,7 +1520,7 @@ models:
     - image->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.695943+00:00
+  updated_at: 2026-12-29 05:02:54.231439+00:00
 - model_id: qwen/qwen4-max
   name: 'Qwen: Qwen4 Max'
   provider: openrouter
@@ -1544,7 +1544,7 @@ models:
     - video->text
   metadata:
     architecture: Qwen
-  updated_at: 2026-12-28 03:33:22.695954+00:00
+  updated_at: 2026-12-29 05:02:54.231447+00:00
 - model_id: inclusionai/ling-3.2-flash
   name: 'inclusionAI: Ling 3.2 Flash'
   provider: openrouter
@@ -1567,7 +1567,7 @@ models:
     - image->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.695960+00:00
+  updated_at: 2026-12-29 05:02:54.231456+00:00
 - model_id: google/gemini-4-hydrogen
   name: 'Google: Gemini 4 Hydrogen'
   provider: openrouter
@@ -1593,7 +1593,7 @@ models:
     - video->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.695967+00:00
+  updated_at: 2026-12-29 05:02:54.231463+00:00
 - model_id: google/gemini-4-hydrogen:batch
   name: 'Google: Gemini 4 Hydrogen (batch)'
   provider: openrouter
@@ -1619,7 +1619,7 @@ models:
     - video->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.695975+00:00
+  updated_at: 2026-12-29 05:02:54.231470+00:00
 - model_id: baidu/ernie-5.5-flash-preview
   name: 'Baidu: ERNIE-5.5-Flash-Preview'
   provider: openrouter
@@ -1642,7 +1642,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.695981+00:00
+  updated_at: 2026-12-29 05:02:54.231476+00:00
 - model_id: baidu/ernie-light-dt-1.0-intl
   name: 'Baidu: ERNIE-Light-DT-1.0'
   provider: openrouter
@@ -1665,7 +1665,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.695989+00:00
+  updated_at: 2026-12-29 05:02:54.231483+00:00
 - model_id: google/gemini-4-carbon
   name: 'Google: Gemini 4 Carbon'
   provider: openrouter
@@ -1691,7 +1691,7 @@ models:
     - video->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.695998+00:00
+  updated_at: 2026-12-29 05:02:54.231490+00:00
 - model_id: google/gemini-4-carbon:batch
   name: 'Google: Gemini 4 Carbon (batch)'
   provider: openrouter
@@ -1717,7 +1717,7 @@ models:
     - video->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.696006+00:00
+  updated_at: 2026-12-29 05:02:54.231496+00:00
 - model_id: thinkingmachines/inkling-2-small
   name: 'Thinking Machines: Inkling 2 Small'
   provider: openrouter
@@ -1740,7 +1740,7 @@ models:
     - image->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696012+00:00
+  updated_at: 2026-12-29 05:02:54.231505+00:00
 - model_id: thinkingmachines/inkling-2-small:tee
   name: 'Thinking Machines: Inkling 2 Small (TEE)'
   provider: openrouter
@@ -1763,7 +1763,7 @@ models:
     - image->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696020+00:00
+  updated_at: 2026-12-29 05:02:54.231512+00:00
 - model_id: anthropic/claude-fable-5.2
   name: 'Anthropic: Claude Fable 5.2'
   provider: openrouter
@@ -1787,7 +1787,7 @@ models:
     - file->text
   metadata:
     architecture: Claude
-  updated_at: 2026-12-28 03:33:22.696026+00:00
+  updated_at: 2026-12-29 05:02:54.231519+00:00
 - model_id: anthropic/claude-fable-5.2:batch
   name: 'Anthropic: Claude Fable 5.2 (batch)'
   provider: openrouter
@@ -1811,7 +1811,7 @@ models:
     - file->text
   metadata:
     architecture: Claude
-  updated_at: 2026-12-28 03:33:22.696033+00:00
+  updated_at: 2026-12-29 05:02:54.231525+00:00
 - model_id: meta/muse-ember
   name: 'Meta: Muse Ember'
   provider: openrouter
@@ -1837,7 +1837,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696044+00:00
+  updated_at: 2026-12-29 05:02:54.231532+00:00
 - model_id: liquid/lfm-3-1.7b
   name: 'LiquidAI: LFM3-1.7B'
   provider: openrouter
@@ -1860,7 +1860,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696051+00:00
+  updated_at: 2026-12-29 05:02:54.231540+00:00
 - model_id: liquid/lfm-3-1.7b:free
   name: 'LiquidAI: LFM3-1.7B (free)'
   provider: openrouter
@@ -1883,7 +1883,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696057+00:00
+  updated_at: 2026-12-29 05:02:54.231546+00:00
 - model_id: google/gemini-omni-1.2-flash
   name: 'Google: Gemini Omni 1.2 Flash'
   provider: openrouter
@@ -1908,7 +1908,7 @@ models:
     - video
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.696068+00:00
+  updated_at: 2026-12-29 05:02:54.231553+00:00
 - model_id: kt/midm-k-3.0-pro
   name: 'KT: Mi:dm K 3.0 Pro'
   provider: openrouter
@@ -1931,7 +1931,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696104+00:00
+  updated_at: 2026-12-29 05:02:54.231560+00:00
 - model_id: google/gemini-omni-1.1-flash
   name: 'Google: Gemini Omni 1.1 Flash'
   provider: openrouter
@@ -1956,7 +1956,7 @@ models:
     - video
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.696112+00:00
+  updated_at: 2026-12-29 05:02:54.231568+00:00
 - model_id: ricursiveai/ripple-65b-preview
   name: 'Ricursive: Ripple 65B Preview'
   provider: openrouter
@@ -1978,7 +1978,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696120+00:00
+  updated_at: 2026-12-29 05:02:54.231577+00:00
 - model_id: tencent/hy4
   name: 'Tencent: Hy4'
   provider: openrouter
@@ -2001,7 +2001,7 @@ models:
     - image->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696126+00:00
+  updated_at: 2026-12-29 05:02:54.231583+00:00
 - model_id: motif-technologies/motif-3
   name: 'Motif Technologies: Motif 3'
   provider: openrouter
@@ -2024,7 +2024,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696136+00:00
+  updated_at: 2026-12-29 05:02:54.231589+00:00
 - model_id: z-ai/glm-5.3-flashx-legal
   name: 'Z.ai: GLM 5.3 FlashX Legal'
   provider: openrouter
@@ -2049,7 +2049,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696142+00:00
+  updated_at: 2026-12-29 05:02:54.231625+00:00
 - model_id: particle-ai/particle-1
   name: 'Particle AI: Particle-1'
   provider: openrouter
@@ -2072,7 +2072,7 @@ models:
     - image->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696148+00:00
+  updated_at: 2026-12-29 05:02:54.231632+00:00
 - model_id: particle-ai/particle-1:free
   name: 'Particle AI: Particle-1 (free)'
   provider: openrouter
@@ -2095,7 +2095,7 @@ models:
     - image->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696153+00:00
+  updated_at: 2026-12-29 05:02:54.231638+00:00
 - model_id: openai/gpt-6.1-terra-pro
   name: 'OpenAI: GPT-6.1 Terra Pro'
   provider: openrouter
@@ -2119,7 +2119,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.696165+00:00
+  updated_at: 2026-12-29 05:02:54.231645+00:00
 - model_id: openai/gpt-6.1-terra-pro:batch
   name: 'OpenAI: GPT-6.1 Terra Pro (batch)'
   provider: openrouter
@@ -2143,7 +2143,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.696171+00:00
+  updated_at: 2026-12-29 05:02:54.231653+00:00
 - model_id: openai/gpt-6.1-terra
   name: 'OpenAI: GPT-6.1 Terra'
   provider: openrouter
@@ -2167,7 +2167,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.696177+00:00
+  updated_at: 2026-12-29 05:02:54.231659+00:00
 - model_id: openai/gpt-6.1-terra:batch
   name: 'OpenAI: GPT-6.1 Terra (batch)'
   provider: openrouter
@@ -2191,7 +2191,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.696183+00:00
+  updated_at: 2026-12-29 05:02:54.231665+00:00
 - model_id: moonshotai/kimi-k3.1-pro
   name: 'MoonshotAI: Kimi K3.1 Pro'
   provider: openrouter
@@ -2215,7 +2215,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696193+00:00
+  updated_at: 2026-12-29 05:02:54.231672+00:00
 - model_id: moonshotai/kimi-k3.1-pro:batch
   name: 'MoonshotAI: Kimi K3.1 Pro (batch)'
   provider: openrouter
@@ -2239,7 +2239,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696201+00:00
+  updated_at: 2026-12-29 05:02:54.231680+00:00
 - model_id: moonshotai/kimi-k3.1-pro:tee
   name: 'MoonshotAI: Kimi K3.1 Pro (TEE)'
   provider: openrouter
@@ -2263,7 +2263,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696211+00:00
+  updated_at: 2026-12-29 05:02:54.231687+00:00
 - model_id: minimax/minimax-m3.1-flash
   name: 'MiniMax: MiniMax M3.1 Flash'
   provider: openrouter
@@ -2287,7 +2287,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696217+00:00
+  updated_at: 2026-12-29 05:02:54.231694+00:00
 - model_id: deepseek/deepseek-v4.1-flash-1017
   name: 'DeepSeek: DeepSeek V4.1 Flash 1017'
   provider: openrouter
@@ -2296,8 +2296,8 @@ models:
     Flash is a sparse mixture-of-experts model...
   context_length: 1048576
   pricing:
-    prompt: 9.8e-08
-    completion: 2.94e-07
+    prompt: 4.0e-08
+    completion: 3.0e-07
     image: null
     request: null
     currency: USD
@@ -2310,7 +2310,7 @@ models:
     - image->text
   metadata:
     architecture: DeepSeek
-  updated_at: 2026-12-28 03:33:22.696225+00:00
+  updated_at: 2026-12-29 05:02:54.231703+00:00
 - model_id: deepseek/deepseek-v4.1-flash-1017:batch
   name: 'DeepSeek: DeepSeek V4.1 Flash 1017 (batch)'
   provider: openrouter
@@ -2333,7 +2333,7 @@ models:
     - image->text
   metadata:
     architecture: DeepSeek
-  updated_at: 2026-12-28 03:33:22.696231+00:00
+  updated_at: 2026-12-29 05:02:54.231709+00:00
 - model_id: deepseek/deepseek-v4.1-flash-1017:tee
   name: 'DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)'
   provider: openrouter
@@ -2356,7 +2356,7 @@ models:
     - image->text
   metadata:
     architecture: DeepSeek
-  updated_at: 2026-12-28 03:33:22.696237+00:00
+  updated_at: 2026-12-29 05:02:54.231716+00:00
 - model_id: elorian/glimpse
   name: 'Elorian: Glimpse'
   provider: openrouter
@@ -2380,7 +2380,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696245+00:00
+  updated_at: 2026-12-29 05:02:54.231722+00:00
 - model_id: reflection/beam-1.0-501b-a23b
   name: 'Reflection: Beam 1.0 501B A23B'
   provider: openrouter
@@ -2403,7 +2403,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696255+00:00
+  updated_at: 2026-12-29 05:02:54.231730+00:00
 - model_id: prism-ml/ternary-bonsai-2-9b
   name: 'PrismML: Ternary Bonsai 2 9B'
   provider: openrouter
@@ -2426,7 +2426,7 @@ models:
     - image->text
   metadata:
     architecture: Qwen
-  updated_at: 2026-12-28 03:33:22.696263+00:00
+  updated_at: 2026-12-29 05:02:54.231736+00:00
 - model_id: meta/muse-spark-open
   name: 'Meta: Muse Spark Open'
   provider: openrouter
@@ -2452,7 +2452,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696272+00:00
+  updated_at: 2026-12-29 05:02:54.231742+00:00
 - model_id: nvidia/nemotron-3.5-super-vl
   name: 'NVIDIA: Nemotron 3.5 Super VL'
   provider: openrouter
@@ -2476,7 +2476,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696278+00:00
+  updated_at: 2026-12-29 05:02:54.231751+00:00
 - model_id: nvidia/nemotron-3.5-super-vl:free
   name: 'NVIDIA: Nemotron 3.5 Super VL (free)'
   provider: openrouter
@@ -2500,7 +2500,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696286+00:00
+  updated_at: 2026-12-29 05:02:54.231758+00:00
 - model_id: liquid/lfm-2.5-24b-a2b
   name: 'LiquidAI: LFM2.5-24B-A2B'
   provider: openrouter
@@ -2523,7 +2523,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696293+00:00
+  updated_at: 2026-12-29 05:02:54.231764+00:00
 - model_id: google/gemini-4-argon
   name: 'Google: Gemini 4 Argon'
   provider: openrouter
@@ -2549,7 +2549,7 @@ models:
     - video->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.696302+00:00
+  updated_at: 2026-12-29 05:02:54.231773+00:00
 - model_id: google/gemini-4-argon:batch
   name: 'Google: Gemini 4 Argon (batch)'
   provider: openrouter
@@ -2575,7 +2575,7 @@ models:
     - video->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.696310+00:00
+  updated_at: 2026-12-29 05:02:54.231779+00:00
 - model_id: scaledown/summarize
   name: 'ScaleDown: Summarize'
   provider: openrouter
@@ -2599,7 +2599,7 @@ models:
     - file->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696316+00:00
+  updated_at: 2026-12-29 05:02:54.231786+00:00
 - model_id: scaledown/extract
   name: 'ScaleDown: Extract'
   provider: openrouter
@@ -2623,7 +2623,7 @@ models:
     - file->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696324+00:00
+  updated_at: 2026-12-29 05:02:54.231792+00:00
 - model_id: meta/muse-wonder
   name: 'Meta: Muse Wonder'
   provider: openrouter
@@ -2649,7 +2649,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696331+00:00
+  updated_at: 2026-12-29 05:02:54.231798+00:00
 - model_id: anthropic/claude-haiku-5.5
   name: 'Anthropic: Claude Haiku 5.5'
   provider: openrouter
@@ -2673,7 +2673,7 @@ models:
     - file->text
   metadata:
     architecture: Claude
-  updated_at: 2026-12-28 03:33:22.696339+00:00
+  updated_at: 2026-12-29 05:02:54.231804+00:00
 - model_id: anthropic/claude-haiku-5.5:batch
   name: 'Anthropic: Claude Haiku 5.5 (batch)'
   provider: openrouter
@@ -2697,7 +2697,7 @@ models:
     - file->text
   metadata:
     architecture: Claude
-  updated_at: 2026-12-28 03:33:22.696347+00:00
+  updated_at: 2026-12-29 05:02:54.231813+00:00
 - model_id: google/gemini-nano-banana-2.1
   name: 'Google: Nano Banana 2.1'
   provider: openrouter
@@ -2721,7 +2721,7 @@ models:
     - image
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.696355+00:00
+  updated_at: 2026-12-29 05:02:54.231821+00:00
 - model_id: google/gemini-nano-banana-2.1:batch
   name: 'Google: Nano Banana 2.1 (batch)'
   provider: openrouter
@@ -2745,7 +2745,7 @@ models:
     - image
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.696361+00:00
+  updated_at: 2026-12-29 05:02:54.231829+00:00
 - model_id: mistralai/mistral-large-4-0
   name: 'Mistral: Mistral Large 4'
   provider: openrouter
@@ -2768,7 +2768,7 @@ models:
     - image->text
   metadata:
     architecture: Mistral
-  updated_at: 2026-12-28 03:33:22.696369+00:00
+  updated_at: 2026-12-29 05:02:54.231835+00:00
 - model_id: inclusionai/ling-3.1-flash
   name: 'inclusionAI: Ling 3.1 Flash'
   provider: openrouter
@@ -2776,8 +2776,8 @@ models:
     inclusionAI, with 25B active parameters out of 560B total.
   context_length: 1048576
   pricing:
-    prompt: 7.5e-08
-    completion: 2.25e-07
+    prompt: 4.0e-07
+    completion: 1.2e-06
     image: null
     request: null
     currency: USD
@@ -2790,7 +2790,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696376+00:00
+  updated_at: 2026-12-29 05:02:54.231843+00:00
 - model_id: openai/gpt-6.1-sol-pro
   name: 'OpenAI: GPT-6.1 Sol Pro'
   provider: openrouter
@@ -2814,7 +2814,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.696384+00:00
+  updated_at: 2026-12-29 05:02:54.231849+00:00
 - model_id: openai/gpt-6.1-sol-pro:batch
   name: 'OpenAI: GPT-6.1 Sol Pro (batch)'
   provider: openrouter
@@ -2838,7 +2838,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.696406+00:00
+  updated_at: 2026-12-29 05:02:54.231856+00:00
 - model_id: openai/gpt-6.1-sol
   name: 'OpenAI: GPT-6.1 Sol'
   provider: openrouter
@@ -2862,7 +2862,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.696415+00:00
+  updated_at: 2026-12-29 05:02:54.231862+00:00
 - model_id: openai/gpt-6.1-sol:batch
   name: 'OpenAI: GPT-6.1 Sol (batch)'
   provider: openrouter
@@ -2886,7 +2886,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.696421+00:00
+  updated_at: 2026-12-29 05:02:54.231869+00:00
 - model_id: anthropic/claude-sonnet-5.5
   name: 'Anthropic: Claude Sonnet 5.5'
   provider: openrouter
@@ -2910,7 +2910,7 @@ models:
     - file->text
   metadata:
     architecture: Claude
-  updated_at: 2026-12-28 03:33:22.696427+00:00
+  updated_at: 2026-12-29 05:02:54.231892+00:00
 - model_id: anthropic/claude-sonnet-5.5:batch
   name: 'Anthropic: Claude Sonnet 5.5 (batch)'
   provider: openrouter
@@ -2934,7 +2934,7 @@ models:
     - file->text
   metadata:
     architecture: Claude
-  updated_at: 2026-12-28 03:33:22.696435+00:00
+  updated_at: 2026-12-29 05:02:54.231902+00:00
 - model_id: perceptron/perceptron-mk1.5
   name: 'Perceptron: Perceptron Mk1.5'
   provider: openrouter
@@ -2959,7 +2959,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696445+00:00
+  updated_at: 2026-12-29 05:02:54.231910+00:00
 - model_id: fireworks/ember-1
   name: 'Fireworks: Ember-1'
   provider: openrouter
@@ -2983,7 +2983,7 @@ models:
     - image->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696453+00:00
+  updated_at: 2026-12-29 05:02:54.231922+00:00
 - model_id: z-ai/glm-5.3-prime
   name: 'Z.ai: GLM 5.3 Prime'
   provider: openrouter
@@ -3006,7 +3006,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696461+00:00
+  updated_at: 2026-12-29 05:02:54.231928+00:00
 - model_id: qwen/qwen3.8-max-prime
   name: 'Qwen: Qwen3.8 Max Prime'
   provider: openrouter
@@ -3030,7 +3030,7 @@ models:
     - video->text
   metadata:
     architecture: Qwen
-  updated_at: 2026-12-28 03:33:22.696468+00:00
+  updated_at: 2026-12-29 05:02:54.231936+00:00
 - model_id: aion-labs/aion-3.5-mini
   name: 'AionLabs: Aion 3.5 Mini'
   provider: openrouter
@@ -3053,7 +3053,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696477+00:00
+  updated_at: 2026-12-29 05:02:54.231944+00:00
 - model_id: aion-labs/aion-3.5
   name: 'AionLabs: Aion 3.5'
   provider: openrouter
@@ -3076,7 +3076,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696482+00:00
+  updated_at: 2026-12-29 05:02:54.231951+00:00
 - model_id: cohere/command-a-plus
   name: 'Cohere: Command A+'
   provider: openrouter
@@ -3099,7 +3099,7 @@ models:
     - image->text
   metadata:
     architecture: Cohere
-  updated_at: 2026-12-28 03:33:22.696489+00:00
+  updated_at: 2026-12-29 05:02:54.231956+00:00
 - model_id: openai/gpt-6-luna-pro
   name: 'OpenAI: GPT-6 Luna Pro'
   provider: openrouter
@@ -3123,7 +3123,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.696497+00:00
+  updated_at: 2026-12-29 05:02:54.231967+00:00
 - model_id: openai/gpt-6-luna-pro:batch
   name: 'OpenAI: GPT-6 Luna Pro (batch)'
   provider: openrouter
@@ -3147,7 +3147,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.696505+00:00
+  updated_at: 2026-12-29 05:02:54.231975+00:00
 - model_id: openai/gpt-6-luna
   name: 'OpenAI: GPT-6 Luna'
   provider: openrouter
@@ -3171,7 +3171,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.696511+00:00
+  updated_at: 2026-12-29 05:02:54.231982+00:00
 - model_id: openai/gpt-6-luna:batch
   name: 'OpenAI: GPT-6 Luna (batch)'
   provider: openrouter
@@ -3195,7 +3195,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.696518+00:00
+  updated_at: 2026-12-29 05:02:54.231988+00:00
 - model_id: openai/gpt-6-sol-pro
   name: 'OpenAI: GPT-6 Sol Pro'
   provider: openrouter
@@ -3219,7 +3219,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.696528+00:00
+  updated_at: 2026-12-29 05:02:54.231995+00:00
 - model_id: openai/gpt-6-sol-pro:batch
   name: 'OpenAI: GPT-6 Sol Pro (batch)'
   provider: openrouter
@@ -3243,7 +3243,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.696536+00:00
+  updated_at: 2026-12-29 05:02:54.232004+00:00
 - model_id: openai/gpt-6-sol
   name: 'OpenAI: GPT-6 Sol'
   provider: openrouter
@@ -3267,7 +3267,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.696544+00:00
+  updated_at: 2026-12-29 05:02:54.232011+00:00
 - model_id: openai/gpt-6-sol:batch
   name: 'OpenAI: GPT-6 Sol (batch)'
   provider: openrouter
@@ -3291,7 +3291,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.696550+00:00
+  updated_at: 2026-12-29 05:02:54.232017+00:00
 - model_id: anthropic/claude-opus-5.5
   name: 'Anthropic: Claude Opus 5.5'
   provider: openrouter
@@ -3315,7 +3315,7 @@ models:
     - file->text
   metadata:
     architecture: Claude
-  updated_at: 2026-12-28 03:33:22.696559+00:00
+  updated_at: 2026-12-29 05:02:54.232025+00:00
 - model_id: anthropic/claude-opus-5.5:batch
   name: 'Anthropic: Claude Opus 5.5 (batch)'
   provider: openrouter
@@ -3339,7 +3339,7 @@ models:
     - file->text
   metadata:
     architecture: Claude
-  updated_at: 2026-12-28 03:33:22.696567+00:00
+  updated_at: 2026-12-29 05:02:54.232033+00:00
 - model_id: xiaomi/mimo-v2.6-pro-ultraspeed
   name: 'Xiaomi: MiMo-V2.6-Pro-UltraSpeed'
   provider: openrouter
@@ -3364,7 +3364,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696573+00:00
+  updated_at: 2026-12-29 05:02:54.232040+00:00
 - model_id: xiaomi/mimo-v2.6-flash
   name: 'Xiaomi: MiMo-V2.6-Flash'
   provider: openrouter
@@ -3389,7 +3389,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696581+00:00
+  updated_at: 2026-12-29 05:02:54.232046+00:00
 - model_id: xiaomi/mimo-v2.6-pro
   name: 'Xiaomi: MiMo-V2.6-Pro'
   provider: openrouter
@@ -3414,7 +3414,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696593+00:00
+  updated_at: 2026-12-29 05:02:54.232054+00:00
 - model_id: x-ai/grok-4.7
   name: 'SpaceXSI: Grok 4.7'
   provider: openrouter
@@ -3438,7 +3438,7 @@ models:
     - file->text
   metadata:
     architecture: Grok
-  updated_at: 2026-12-28 03:33:22.696599+00:00
+  updated_at: 2026-12-29 05:02:54.232062+00:00
 - model_id: x-ai/grok-4.7:batch
   name: 'SpaceXSI: Grok 4.7 (batch)'
   provider: openrouter
@@ -3462,7 +3462,7 @@ models:
     - file->text
   metadata:
     architecture: Grok
-  updated_at: 2026-12-28 03:33:22.696633+00:00
+  updated_at: 2026-12-29 05:02:54.232071+00:00
 - model_id: qwen/qwen3.8-omni-flash
   name: 'Qwen: Qwen3.8 Omni Flash'
   provider: openrouter
@@ -3487,7 +3487,7 @@ models:
     - video->text
   metadata:
     architecture: Qwen
-  updated_at: 2026-12-28 03:33:22.696641+00:00
+  updated_at: 2026-12-29 05:02:54.232078+00:00
 - model_id: prism-ml/ternary-bonsai-2-27b
   name: 'PrismML: Ternary Bonsai 2 27B'
   provider: openrouter
@@ -3510,7 +3510,7 @@ models:
     - image->text
   metadata:
     architecture: Qwen
-  updated_at: 2026-12-28 03:33:22.696649+00:00
+  updated_at: 2026-12-29 05:02:54.232087+00:00
 - model_id: z-ai/glm-5.3-flashx
   name: 'Z.ai: GLM 5.3 FlashX'
   provider: openrouter
@@ -3534,7 +3534,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696656+00:00
+  updated_at: 2026-12-29 05:02:54.232096+00:00
 - model_id: ~deepseek/deepseek-pro-latest
   name: 'DeepSeek: DeepSeek Pro Latest'
   provider: openrouter
@@ -3556,7 +3556,7 @@ models:
     - text->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.696663+00:00
+  updated_at: 2026-12-29 05:02:54.232103+00:00
 - model_id: ~deepseek/deepseek-flash-latest
   name: 'DeepSeek: DeepSeek Flash Latest'
   provider: openrouter
@@ -3578,7 +3578,7 @@ models:
     - image->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.696670+00:00
+  updated_at: 2026-12-29 05:02:54.232135+00:00
 - model_id: ~deepseek/deepseek-flash-latest:tee
   name: 'DeepSeek: DeepSeek Flash Latest (TEE)'
   provider: openrouter
@@ -3600,7 +3600,7 @@ models:
     - image->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.696679+00:00
+  updated_at: 2026-12-29 05:02:54.232142+00:00
 - model_id: inference-net/schematron-v2-turbo
   name: 'Inference.net: Schematron V2 Turbo'
   provider: openrouter
@@ -3624,7 +3624,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696685+00:00
+  updated_at: 2026-12-29 05:02:54.232149+00:00
 - model_id: inference-net/schematron-v2-small
   name: 'Inference.net: Schematron V2 Small'
   provider: openrouter
@@ -3647,7 +3647,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696691+00:00
+  updated_at: 2026-12-29 05:02:54.232155+00:00
 - model_id: ~openai/gpt-astra-latest
   name: 'OpenAI: GPT Astra Latest'
   provider: openrouter
@@ -3670,7 +3670,7 @@ models:
     - audio->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.696697+00:00
+  updated_at: 2026-12-29 05:02:54.232161+00:00
 - model_id: ~openai/gpt-sol-latest
   name: 'OpenAI: GPT Sol Latest'
   provider: openrouter
@@ -3692,7 +3692,7 @@ models:
     - file->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.696707+00:00
+  updated_at: 2026-12-29 05:02:54.232169+00:00
 - model_id: ~openai/gpt-terra-latest
   name: 'OpenAI: GPT Terra Latest'
   provider: openrouter
@@ -3714,7 +3714,7 @@ models:
     - file->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.696715+00:00
+  updated_at: 2026-12-29 05:02:54.232176+00:00
 - model_id: ~openai/gpt-luna-latest
   name: 'OpenAI: GPT Luna Latest'
   provider: openrouter
@@ -3736,7 +3736,7 @@ models:
     - file->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.696723+00:00
+  updated_at: 2026-12-29 05:02:54.232186+00:00
 - model_id: sakana/fugu-ultra-v2
   name: 'Sakana: Fugu Ultra v2'
   provider: openrouter
@@ -3760,7 +3760,7 @@ models:
     - file->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696731+00:00
+  updated_at: 2026-12-29 05:02:54.232192+00:00
 - model_id: sakana/fugu-max
   name: 'Sakana: Fugu Max'
   provider: openrouter
@@ -3784,7 +3784,7 @@ models:
     - file->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696743+00:00
+  updated_at: 2026-12-29 05:02:54.232199+00:00
 - model_id: deepseek/deepseek-v4.1-flash
   name: 'DeepSeek: DeepSeek V4.1 Flash'
   provider: openrouter
@@ -3807,7 +3807,7 @@ models:
     - image->text
   metadata:
     architecture: DeepSeek
-  updated_at: 2026-12-28 03:33:22.696749+00:00
+  updated_at: 2026-12-29 05:02:54.232205+00:00
 - model_id: deepseek/deepseek-v4.1-flash:batch
   name: 'DeepSeek: DeepSeek V4.1 Flash (batch)'
   provider: openrouter
@@ -3830,7 +3830,7 @@ models:
     - image->text
   metadata:
     architecture: DeepSeek
-  updated_at: 2026-12-28 03:33:22.696758+00:00
+  updated_at: 2026-12-29 05:02:54.232212+00:00
 - model_id: openai/gpt-6-astra
   name: 'OpenAI: GPT-6 Astra'
   provider: openrouter
@@ -3854,7 +3854,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.696764+00:00
+  updated_at: 2026-12-29 05:02:54.232219+00:00
 - model_id: openai/gpt-6-astra:batch
   name: 'OpenAI: GPT-6 Astra (batch)'
   provider: openrouter
@@ -3878,7 +3878,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.696772+00:00
+  updated_at: 2026-12-29 05:02:54.232226+00:00
 - model_id: openai/gpt-6-astra-pro
   name: 'OpenAI: GPT-6 Astra Pro'
   provider: openrouter
@@ -3902,7 +3902,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.696778+00:00
+  updated_at: 2026-12-29 05:02:54.232235+00:00
 - model_id: openai/gpt-6-astra-pro:batch
   name: 'OpenAI: GPT-6 Astra Pro (batch)'
   provider: openrouter
@@ -3926,7 +3926,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.696783+00:00
+  updated_at: 2026-12-29 05:02:54.232244+00:00
 - model_id: qwen/qwen3.8-max-0902
   name: 'Qwen: Qwen3.8 Max (0902)'
   provider: openrouter
@@ -3950,7 +3950,7 @@ models:
     - video->text
   metadata:
     architecture: Qwen
-  updated_at: 2026-12-28 03:33:22.696789+00:00
+  updated_at: 2026-12-29 05:02:54.232250+00:00
 - model_id: qwen/qwen3.8-max-0902:batch
   name: 'Qwen: Qwen3.8 Max (0902) (batch)'
   provider: openrouter
@@ -3974,7 +3974,7 @@ models:
     - video->text
   metadata:
     architecture: Qwen
-  updated_at: 2026-12-28 03:33:22.696802+00:00
+  updated_at: 2026-12-29 05:02:54.232259+00:00
 - model_id: meta/muse-spark-1.3
   name: 'Meta: Muse Spark 1.3'
   provider: openrouter
@@ -3999,7 +3999,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696809+00:00
+  updated_at: 2026-12-29 05:02:54.232267+00:00
 - model_id: google/gemini-3.8-flash
   name: 'Google: Gemini 3.8 Flash'
   provider: openrouter
@@ -4025,7 +4025,7 @@ models:
     - video->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.696815+00:00
+  updated_at: 2026-12-29 05:02:54.232274+00:00
 - model_id: google/gemini-3.8-flash:batch
   name: 'Google: Gemini 3.8 Flash (batch)'
   provider: openrouter
@@ -4051,7 +4051,7 @@ models:
     - video->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.696824+00:00
+  updated_at: 2026-12-29 05:02:54.232281+00:00
 - model_id: anthropic/claude-fable-5.1
   name: 'Anthropic: Claude Fable 5.1'
   provider: openrouter
@@ -4075,7 +4075,7 @@ models:
     - file->text
   metadata:
     architecture: Claude
-  updated_at: 2026-12-28 03:33:22.696830+00:00
+  updated_at: 2026-12-29 05:02:54.232290+00:00
 - model_id: anthropic/claude-fable-5.1:batch
   name: 'Anthropic: Claude Fable 5.1 (batch)'
   provider: openrouter
@@ -4099,7 +4099,7 @@ models:
     - file->text
   metadata:
     architecture: Claude
-  updated_at: 2026-12-28 03:33:22.696836+00:00
+  updated_at: 2026-12-29 05:02:54.232296+00:00
 - model_id: ibm-granite/granite-4.2-8b
   name: 'IBM: Granite 4.2 8B'
   provider: openrouter
@@ -4122,7 +4122,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696844+00:00
+  updated_at: 2026-12-29 05:02:54.232304+00:00
 - model_id: ~z-ai/glm-flash-latest
   name: 'Z.ai: GLM Flash Latest'
   provider: openrouter
@@ -4144,7 +4144,7 @@ models:
     - video->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.696854+00:00
+  updated_at: 2026-12-29 05:02:54.232311+00:00
 - model_id: ~z-ai/glm-flash-latest:tee
   name: 'Z.ai: GLM Flash Latest (TEE)'
   provider: openrouter
@@ -4166,7 +4166,7 @@ models:
     - video->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.696862+00:00
+  updated_at: 2026-12-29 05:02:54.232318+00:00
 - model_id: qwen/qwen3.8-flash
   name: 'Qwen: Qwen3.8 Flash'
   provider: openrouter
@@ -4190,7 +4190,7 @@ models:
     - video->text
   metadata:
     architecture: Qwen
-  updated_at: 2026-12-28 03:33:22.696868+00:00
+  updated_at: 2026-12-29 05:02:54.232324+00:00
 - model_id: z-ai/glm-5.3-flash
   name: 'Z.ai: GLM 5.3 Flash'
   provider: openrouter
@@ -4214,7 +4214,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696876+00:00
+  updated_at: 2026-12-29 05:02:54.232330+00:00
 - model_id: z-ai/glm-5.3-flash:batch
   name: 'Z.ai: GLM 5.3 Flash (batch)'
   provider: openrouter
@@ -4238,7 +4238,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696885+00:00
+  updated_at: 2026-12-29 05:02:54.232338+00:00
 - model_id: z-ai/glm-5.3-flash:tee
   name: 'Z.ai: GLM 5.3 Flash (TEE)'
   provider: openrouter
@@ -4262,7 +4262,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696893+00:00
+  updated_at: 2026-12-29 05:02:54.232347+00:00
 - model_id: deepseek/deepseek-v4-flash-vision-exp
   name: 'DeepSeek: DeepSeek V4 Flash Vision Exp'
   provider: openrouter
@@ -4286,7 +4286,7 @@ models:
     - image->text
   metadata:
     architecture: DeepSeek
-  updated_at: 2026-12-28 03:33:22.696899+00:00
+  updated_at: 2026-12-29 05:02:54.232355+00:00
 - model_id: tencent/hy-mt2-1.8b
   name: 'Tencent: Hy-MT2-1.8B'
   provider: openrouter
@@ -4310,7 +4310,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696905+00:00
+  updated_at: 2026-12-29 05:02:54.232362+00:00
 - model_id: tencent/hy-mt2-30b-a3b
   name: 'Tencent: Hy-MT2-30B-A3B'
   provider: openrouter
@@ -4334,7 +4334,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696913+00:00
+  updated_at: 2026-12-29 05:02:54.232369+00:00
 - model_id: ~z-ai/glm-latest
   name: 'Z.ai: GLM Latest'
   provider: openrouter
@@ -4356,7 +4356,7 @@ models:
     - video->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.696919+00:00
+  updated_at: 2026-12-29 05:02:54.232377+00:00
 - model_id: ~z-ai/glm-latest:free
   name: 'Z.ai: GLM Latest (free)'
   provider: openrouter
@@ -4377,7 +4377,7 @@ models:
     - text->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.696927+00:00
+  updated_at: 2026-12-29 05:02:54.232384+00:00
 - model_id: ~z-ai/glm-latest:tee
   name: 'Z.ai: GLM Latest (TEE)'
   provider: openrouter
@@ -4398,7 +4398,7 @@ models:
     - text->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.696935+00:00
+  updated_at: 2026-12-29 05:02:54.232391+00:00
 - model_id: tencent/hy-mt2-7b
   name: 'Tencent: Hy-MT2-7B'
   provider: openrouter
@@ -4422,7 +4422,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696943+00:00
+  updated_at: 2026-12-29 05:02:54.232398+00:00
 - model_id: z-ai/glm-5.3
   name: 'Z.ai: GLM 5.3'
   provider: openrouter
@@ -4445,7 +4445,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696949+00:00
+  updated_at: 2026-12-29 05:02:54.232404+00:00
 - model_id: z-ai/glm-5.3:batch
   name: 'Z.ai: GLM 5.3 (batch)'
   provider: openrouter
@@ -4468,7 +4468,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696957+00:00
+  updated_at: 2026-12-29 05:02:54.232410+00:00
 - model_id: z-ai/glm-5.3:free
   name: 'Z.ai: GLM 5.3 (free)'
   provider: openrouter
@@ -4491,7 +4491,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696963+00:00
+  updated_at: 2026-12-29 05:02:54.232419+00:00
 - model_id: z-ai/glm-5.3:tee
   name: 'Z.ai: GLM 5.3 (TEE)'
   provider: openrouter
@@ -4514,7 +4514,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.696970+00:00
+  updated_at: 2026-12-29 05:02:54.232428+00:00
 - model_id: qwen/qwen3.8-27b
   name: 'Qwen: Qwen3.8 27B'
   provider: openrouter
@@ -4538,7 +4538,7 @@ models:
     - video->text
   metadata:
     architecture: Qwen
-  updated_at: 2026-12-28 03:33:22.696982+00:00
+  updated_at: 2026-12-29 05:02:54.232437+00:00
 - model_id: qwen/qwen3.8-27b:batch
   name: 'Qwen: Qwen3.8 27B (batch)'
   provider: openrouter
@@ -4562,7 +4562,7 @@ models:
     - video->text
   metadata:
     architecture: Qwen
-  updated_at: 2026-12-28 03:33:22.696989+00:00
+  updated_at: 2026-12-29 05:02:54.232443+00:00
 - model_id: qwen/qwen3.8-27b:tee
   name: 'Qwen: Qwen3.8 27B (TEE)'
   provider: openrouter
@@ -4586,7 +4586,7 @@ models:
     - video->text
   metadata:
     architecture: Qwen
-  updated_at: 2026-12-28 03:33:22.696997+00:00
+  updated_at: 2026-12-29 05:02:54.232449+00:00
 - model_id: google/gemini-3.7-flash
   name: 'Google: Gemini 3.7 Flash'
   provider: openrouter
@@ -4612,7 +4612,7 @@ models:
     - video->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.697005+00:00
+  updated_at: 2026-12-29 05:02:54.232457+00:00
 - model_id: google/gemini-3.7-flash:batch
   name: 'Google: Gemini 3.7 Flash (batch)'
   provider: openrouter
@@ -4638,7 +4638,7 @@ models:
     - video->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.697011+00:00
+  updated_at: 2026-12-29 05:02:54.232464+00:00
 - model_id: bytedance-seed/seed-2-1-turbo
   name: 'ByteDance Seed: Seed 2.1 Turbo'
   provider: openrouter
@@ -4662,7 +4662,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.697018+00:00
+  updated_at: 2026-12-29 05:02:54.232470+00:00
 - model_id: qwen/qwen3.8-2.4t-a95b
   name: 'Qwen: Qwen3.8 2.4T A95B'
   provider: openrouter
@@ -4685,7 +4685,7 @@ models:
     - text->text
   metadata:
     architecture: Qwen
-  updated_at: 2026-12-28 03:33:22.697027+00:00
+  updated_at: 2026-12-29 05:02:54.232478+00:00
 - model_id: deepseek/deepseek-v4-pro-0813
   name: 'DeepSeek: DeepSeek V4 Pro 0813'
   provider: openrouter
@@ -4707,7 +4707,7 @@ models:
     - text->text
   metadata:
     architecture: DeepSeek
-  updated_at: 2026-12-28 03:33:22.697040+00:00
+  updated_at: 2026-12-29 05:02:54.232488+00:00
 - model_id: x-ai/grok-4.6
   name: 'SpaceXSI: Grok 4.6'
   provider: openrouter
@@ -4730,7 +4730,7 @@ models:
     - file->text
   metadata:
     architecture: Grok
-  updated_at: 2026-12-28 03:33:22.697046+00:00
+  updated_at: 2026-12-29 05:02:54.232496+00:00
 - model_id: x-ai/grok-4.6:batch
   name: 'SpaceXSI: Grok 4.6 (batch)'
   provider: openrouter
@@ -4753,7 +4753,7 @@ models:
     - file->text
   metadata:
     architecture: Grok
-  updated_at: 2026-12-28 03:33:22.697052+00:00
+  updated_at: 2026-12-29 05:02:54.232504+00:00
 - model_id: nvidia/nemotron-3.5-lightning
   name: 'NVIDIA: Nemotron 3.5 Lightning'
   provider: openrouter
@@ -4776,7 +4776,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.697061+00:00
+  updated_at: 2026-12-29 05:02:54.232510+00:00
 - model_id: nvidia/nemotron-3.5-lightning:free
   name: 'NVIDIA: Nemotron 3.5 Lightning (free)'
   provider: openrouter
@@ -4799,7 +4799,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.697067+00:00
+  updated_at: 2026-12-29 05:02:54.232518+00:00
 - model_id: upstage/solar-pro4
   name: 'Upstage: Solar Pro 4'
   provider: openrouter
@@ -4822,7 +4822,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.697075+00:00
+  updated_at: 2026-12-29 05:02:54.232527+00:00
 - model_id: meta/muse-glimmer-30b
   name: 'Meta: Muse Glimmer 30B'
   provider: openrouter
@@ -4845,7 +4845,7 @@ models:
     - image->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.697081+00:00
+  updated_at: 2026-12-29 05:02:54.232532+00:00
 - model_id: meta/muse-glimmer-30b:batch
   name: 'Meta: Muse Glimmer 30B (batch)'
   provider: openrouter
@@ -4868,7 +4868,7 @@ models:
     - image->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.697089+00:00
+  updated_at: 2026-12-29 05:02:54.232539+00:00
 - model_id: meta/muse-spark-1.2
   name: 'Meta: Muse Spark 1.2'
   provider: openrouter
@@ -4893,7 +4893,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.697095+00:00
+  updated_at: 2026-12-29 05:02:54.232548+00:00
 - model_id: ~deepseek/deepseek-v4-flash-latest
   name: 'DeepSeek: DeepSeek V4 Flash Latest'
   provider: openrouter
@@ -4915,7 +4915,7 @@ models:
     - text->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.697102+00:00
+  updated_at: 2026-12-29 05:02:54.232557+00:00
 - model_id: deepseek/deepseek-v4-flash-0731
   name: 'DeepSeek: DeepSeek V4 Flash 0731'
   provider: openrouter
@@ -4938,7 +4938,7 @@ models:
     - text->text
   metadata:
     architecture: DeepSeek
-  updated_at: 2026-12-28 03:33:22.697456+00:00
+  updated_at: 2026-12-29 05:02:54.232562+00:00
 - model_id: deepseek/deepseek-v4-flash-0731:batch
   name: 'DeepSeek: DeepSeek V4 Flash 0731 (batch)'
   provider: openrouter
@@ -4961,7 +4961,7 @@ models:
     - text->text
   metadata:
     architecture: DeepSeek
-  updated_at: 2026-12-28 03:33:22.697471+00:00
+  updated_at: 2026-12-29 05:02:54.232570+00:00
 - model_id: thinkingmachines/inkling-small:batch
   name: 'Thinking Machines: Inkling Small (batch)'
   provider: openrouter
@@ -4985,7 +4985,7 @@ models:
     - audio->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.697477+00:00
+  updated_at: 2026-12-29 05:02:54.232579+00:00
 - model_id: qwen/qwen3.7-flash
   name: 'Qwen: Qwen3.7 Flash'
   provider: openrouter
@@ -5009,7 +5009,7 @@ models:
     - video->text
   metadata:
     architecture: Qwen
-  updated_at: 2026-12-28 03:33:22.697485+00:00
+  updated_at: 2026-12-29 05:02:54.232586+00:00
 - model_id: anthropic/claude-opus-5
   name: 'Anthropic: Claude Opus 5'
   provider: openrouter
@@ -5033,7 +5033,7 @@ models:
     - file->text
   metadata:
     architecture: Claude
-  updated_at: 2026-12-28 03:33:22.697491+00:00
+  updated_at: 2026-12-29 05:02:54.232591+00:00
 - model_id: anthropic/claude-opus-5:batch
   name: 'Anthropic: Claude Opus 5 (batch)'
   provider: openrouter
@@ -5057,7 +5057,7 @@ models:
     - file->text
   metadata:
     architecture: Claude
-  updated_at: 2026-12-28 03:33:22.697499+00:00
+  updated_at: 2026-12-29 05:02:54.232598+00:00
 - model_id: google/gemini-3.6-flash
   name: 'Google: Gemini 3.6 Flash'
   provider: openrouter
@@ -5083,7 +5083,7 @@ models:
     - video->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.697506+00:00
+  updated_at: 2026-12-29 05:02:54.233276+00:00
 - model_id: google/gemini-3.6-flash:batch
   name: 'Google: Gemini 3.6 Flash (batch)'
   provider: openrouter
@@ -5109,7 +5109,7 @@ models:
     - video->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.697514+00:00
+  updated_at: 2026-12-29 05:02:54.233290+00:00
 - model_id: google/gemini-3.5-flash-lite
   name: 'Google: Gemini 3.5 Flash Lite'
   provider: openrouter
@@ -5135,7 +5135,7 @@ models:
     - video->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.697520+00:00
+  updated_at: 2026-12-29 05:02:54.233298+00:00
 - model_id: google/gemini-3.5-flash-lite:batch
   name: 'Google: Gemini 3.5 Flash Lite (batch)'
   provider: openrouter
@@ -5161,7 +5161,7 @@ models:
     - video->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.697531+00:00
+  updated_at: 2026-12-29 05:02:54.233306+00:00
 - model_id: thinkingmachines/inkling
   name: 'Thinking Machines: Inkling'
   provider: openrouter
@@ -5185,7 +5185,7 @@ models:
     - audio->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.697538+00:00
+  updated_at: 2026-12-29 05:02:54.233312+00:00
 - model_id: moonshotai/kimi-k3
   name: 'MoonshotAI: Kimi K3'
   provider: openrouter
@@ -5209,7 +5209,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.697544+00:00
+  updated_at: 2026-12-29 05:02:54.233318+00:00
 - model_id: moonshotai/kimi-k3:batch
   name: 'MoonshotAI: Kimi K3 (batch)'
   provider: openrouter
@@ -5233,7 +5233,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.697552+00:00
+  updated_at: 2026-12-29 05:02:54.233324+00:00
 - model_id: meta/muse-spark-1.1
   name: 'Meta: Muse Spark 1.1'
   provider: openrouter
@@ -5258,7 +5258,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.697562+00:00
+  updated_at: 2026-12-29 05:02:54.233334+00:00
 - model_id: openai/gpt-5.6-luna-pro
   name: 'OpenAI: GPT-5.6 Luna Pro'
   provider: openrouter
@@ -5282,7 +5282,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.697568+00:00
+  updated_at: 2026-12-29 05:02:54.233341+00:00
 - model_id: openai/gpt-5.6-luna-pro:batch
   name: 'OpenAI: GPT-5.6 Luna Pro (batch)'
   provider: openrouter
@@ -5306,7 +5306,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.697574+00:00
+  updated_at: 2026-12-29 05:02:54.233347+00:00
 - model_id: openai/gpt-5.6-luna
   name: 'OpenAI: GPT-5.6 Luna'
   provider: openrouter
@@ -5330,7 +5330,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.697580+00:00
+  updated_at: 2026-12-29 05:02:54.233353+00:00
 - model_id: openai/gpt-5.6-luna:batch
   name: 'OpenAI: GPT-5.6 Luna (batch)'
   provider: openrouter
@@ -5354,7 +5354,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.697590+00:00
+  updated_at: 2026-12-29 05:02:54.233360+00:00
 - model_id: openai/gpt-5.6-terra-pro
   name: 'OpenAI: GPT-5.6 Terra Pro'
   provider: openrouter
@@ -5378,7 +5378,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.697603+00:00
+  updated_at: 2026-12-29 05:02:54.233365+00:00
 - model_id: openai/gpt-5.6-terra-pro:batch
   name: 'OpenAI: GPT-5.6 Terra Pro (batch)'
   provider: openrouter
@@ -5402,7 +5402,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.697611+00:00
+  updated_at: 2026-12-29 05:02:54.233372+00:00
 - model_id: openai/gpt-5.6-terra
   name: 'OpenAI: GPT-5.6 Terra'
   provider: openrouter
@@ -5426,7 +5426,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.697617+00:00
+  updated_at: 2026-12-29 05:02:54.233378+00:00
 - model_id: openai/gpt-5.6-terra:batch
   name: 'OpenAI: GPT-5.6 Terra (batch)'
   provider: openrouter
@@ -5450,7 +5450,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.697625+00:00
+  updated_at: 2026-12-29 05:02:54.233386+00:00
 - model_id: openai/gpt-5.6-sol-pro
   name: 'OpenAI: GPT-5.6 Sol Pro'
   provider: openrouter
@@ -5474,7 +5474,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.697632+00:00
+  updated_at: 2026-12-29 05:02:54.233393+00:00
 - model_id: openai/gpt-5.6-sol-pro:batch
   name: 'OpenAI: GPT-5.6 Sol Pro (batch)'
   provider: openrouter
@@ -5498,7 +5498,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.697639+00:00
+  updated_at: 2026-12-29 05:02:54.233400+00:00
 - model_id: openai/gpt-5.6-sol
   name: 'OpenAI: GPT-5.6 Sol'
   provider: openrouter
@@ -5522,7 +5522,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.697646+00:00
+  updated_at: 2026-12-29 05:02:54.233406+00:00
 - model_id: openai/gpt-5.6-sol:batch
   name: 'OpenAI: GPT-5.6 Sol (batch)'
   provider: openrouter
@@ -5546,7 +5546,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.697654+00:00
+  updated_at: 2026-12-29 05:02:54.233416+00:00
 - model_id: x-ai/grok-4.5
   name: 'SpaceXSI: Grok 4.5'
   provider: openrouter
@@ -5569,7 +5569,7 @@ models:
     - file->text
   metadata:
     architecture: Grok
-  updated_at: 2026-12-28 03:33:22.697662+00:00
+  updated_at: 2026-12-29 05:02:54.233423+00:00
 - model_id: ~x-ai/grok-latest
   name: 'xAI: Grok Latest'
   provider: openrouter
@@ -5591,7 +5591,7 @@ models:
     - file->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.697668+00:00
+  updated_at: 2026-12-29 05:02:54.233429+00:00
 - model_id: aion-labs/aion-3.0-mini
   name: 'AionLabs: Aion-3.0-Mini'
   provider: openrouter
@@ -5614,7 +5614,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.697678+00:00
+  updated_at: 2026-12-29 05:02:54.233435+00:00
 - model_id: aion-labs/aion-3.0
   name: 'AionLabs: Aion-3.0'
   provider: openrouter
@@ -5637,7 +5637,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.697683+00:00
+  updated_at: 2026-12-29 05:02:54.233442+00:00
 - model_id: anthropic/claude-sonnet-5
   name: 'Anthropic: Claude Sonnet 5'
   provider: openrouter
@@ -5661,7 +5661,7 @@ models:
     - file->text
   metadata:
     architecture: Claude
-  updated_at: 2026-12-28 03:33:22.697692+00:00
+  updated_at: 2026-12-29 05:02:54.233447+00:00
 - model_id: google/gemini-3.1-flash-lite-image
   name: 'Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)'
   provider: openrouter
@@ -5685,7 +5685,7 @@ models:
     - image
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.697700+00:00
+  updated_at: 2026-12-29 05:02:54.233457+00:00
 - model_id: google/gemini-3.1-flash-lite-image:batch
   name: 'Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch)'
   provider: openrouter
@@ -5709,7 +5709,7 @@ models:
     - image
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.697711+00:00
+  updated_at: 2026-12-29 05:02:54.233463+00:00
 - model_id: sakana/fugu-ultra
   name: 'Sakana: Fugu Ultra'
   provider: openrouter
@@ -5732,7 +5732,7 @@ models:
     - image->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.697719+00:00
+  updated_at: 2026-12-29 05:02:54.233470+00:00
 - model_id: google/gemini-3.1-flash-image
   name: 'Google: Nano Banana 2 (Gemini 3.1 Flash Image)'
   provider: openrouter
@@ -5756,7 +5756,7 @@ models:
     - image
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.697728+00:00
+  updated_at: 2026-12-29 05:02:54.233479+00:00
 - model_id: google/gemini-3-pro-image
   name: 'Google: Nano Banana Pro (Gemini 3 Pro Image)'
   provider: openrouter
@@ -5780,7 +5780,7 @@ models:
     - image
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.697735+00:00
+  updated_at: 2026-12-29 05:02:54.233485+00:00
 - model_id: z-ai/glm-5.2
   name: 'Z.ai: GLM 5.2'
   provider: openrouter
@@ -5803,7 +5803,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.697743+00:00
+  updated_at: 2026-12-29 05:02:54.233490+00:00
 - model_id: moonshotai/kimi-k2.7-code
   name: 'MoonshotAI: Kimi K2.7 Code'
   provider: openrouter
@@ -5826,7 +5826,7 @@ models:
     - image->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.697750+00:00
+  updated_at: 2026-12-29 05:02:54.233502+00:00
 - model_id: ~anthropic/claude-fable-latest
   name: 'Anthropic: Claude Fable Latest'
   provider: openrouter
@@ -5849,7 +5849,7 @@ models:
     - file->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.697756+00:00
+  updated_at: 2026-12-29 05:02:54.233509+00:00
 - model_id: anthropic/claude-fable-5
   name: 'Anthropic: Claude Fable 5'
   provider: openrouter
@@ -5873,7 +5873,7 @@ models:
     - file->text
   metadata:
     architecture: Claude
-  updated_at: 2026-12-28 03:33:22.697763+00:00
+  updated_at: 2026-12-29 05:02:54.233526+00:00
 - model_id: nvidia/nemotron-3-ultra-550b-a55b
   name: 'NVIDIA: Nemotron 3 Ultra'
   provider: openrouter
@@ -5896,7 +5896,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.697771+00:00
+  updated_at: 2026-12-29 05:02:54.233533+00:00
 - model_id: nvidia/nemotron-3-ultra-550b-a55b:free
   name: 'NVIDIA: Nemotron 3 Ultra (free)'
   provider: openrouter
@@ -5919,7 +5919,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.697777+00:00
+  updated_at: 2026-12-29 05:02:54.233539+00:00
 - model_id: qwen/qwen3.7-plus
   name: 'Qwen: Qwen3.7 Plus'
   provider: openrouter
@@ -5942,7 +5942,7 @@ models:
     - image->text
   metadata:
     architecture: Qwen
-  updated_at: 2026-12-28 03:33:22.697783+00:00
+  updated_at: 2026-12-29 05:02:54.233547+00:00
 - model_id: qwen/qwen3.7-plus:batch
   name: 'Qwen: Qwen3.7 Plus (batch)'
   provider: openrouter
@@ -5965,7 +5965,7 @@ models:
     - image->text
   metadata:
     architecture: Qwen
-  updated_at: 2026-12-28 03:33:22.697794+00:00
+  updated_at: 2026-12-29 05:02:54.233554+00:00
 - model_id: minimax/minimax-m3
   name: 'MiniMax: MiniMax M3'
   provider: openrouter
@@ -5989,7 +5989,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.697802+00:00
+  updated_at: 2026-12-29 05:02:54.233564+00:00
 - model_id: minimax/minimax-m3:batch
   name: 'MiniMax: MiniMax M3 (batch)'
   provider: openrouter
@@ -6013,7 +6013,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.697808+00:00
+  updated_at: 2026-12-29 05:02:54.233569+00:00
 - model_id: stepfun/step-3.7-flash
   name: 'StepFun: Step 3.7 Flash'
   provider: openrouter
@@ -6037,7 +6037,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.697814+00:00
+  updated_at: 2026-12-29 05:02:54.233575+00:00
 - model_id: anthropic/claude-opus-4.8
   name: 'Anthropic: Claude Opus 4.8'
   provider: openrouter
@@ -6061,7 +6061,7 @@ models:
     - file->text
   metadata:
     architecture: Claude
-  updated_at: 2026-12-28 03:33:22.697820+00:00
+  updated_at: 2026-12-29 05:02:54.233582+00:00
 - model_id: qwen/qwen3.7-max
   name: 'Qwen: Qwen3.7 Max'
   provider: openrouter
@@ -6084,7 +6084,7 @@ models:
     - text->text
   metadata:
     architecture: Qwen
-  updated_at: 2026-12-28 03:33:22.697830+00:00
+  updated_at: 2026-12-29 05:02:54.233591+00:00
 - model_id: google/gemini-3.5-flash
   name: 'Google: Gemini 3.5 Flash'
   provider: openrouter
@@ -6110,7 +6110,7 @@ models:
     - video->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.697838+00:00
+  updated_at: 2026-12-29 05:02:54.233599+00:00
 - model_id: google/gemini-3.5-flash:batch
   name: 'Google: Gemini 3.5 Flash (batch)'
   provider: openrouter
@@ -6136,7 +6136,7 @@ models:
     - video->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.697844+00:00
+  updated_at: 2026-12-29 05:02:54.233605+00:00
 - model_id: perceptron/perceptron-mk1
   name: 'Perceptron: Perceptron Mk1'
   provider: openrouter
@@ -6160,7 +6160,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.697855+00:00
+  updated_at: 2026-12-29 05:02:54.233612+00:00
 - model_id: google/gemini-3.1-flash-lite
   name: 'Google: Gemini 3.1 Flash Lite'
   provider: openrouter
@@ -6186,7 +6186,7 @@ models:
     - video->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.697863+00:00
+  updated_at: 2026-12-29 05:02:54.233620+00:00
 - model_id: google/gemini-3.1-flash-lite:batch
   name: 'Google: Gemini 3.1 Flash Lite (batch)'
   provider: openrouter
@@ -6212,7 +6212,7 @@ models:
     - video->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.697869+00:00
+  updated_at: 2026-12-29 05:02:54.233626+00:00
 - model_id: openai/gpt-chat-latest
   name: 'OpenAI: GPT Chat Latest'
   provider: openrouter
@@ -6236,7 +6236,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.697877+00:00
+  updated_at: 2026-12-29 05:02:54.233633+00:00
 - model_id: x-ai/grok-4.3
   name: 'SpaceXSI: Grok 4.3'
   provider: openrouter
@@ -6260,7 +6260,7 @@ models:
     - file->text
   metadata:
     architecture: Grok
-  updated_at: 2026-12-28 03:33:22.697887+00:00
+  updated_at: 2026-12-29 05:02:54.233644+00:00
 - model_id: x-ai/grok-4.3:batch
   name: 'SpaceXSI: Grok 4.3 (batch)'
   provider: openrouter
@@ -6284,7 +6284,7 @@ models:
     - file->text
   metadata:
     architecture: Grok
-  updated_at: 2026-12-28 03:33:22.697893+00:00
+  updated_at: 2026-12-29 05:02:54.233652+00:00
 - model_id: mistralai/mistral-medium-3-5
   name: 'Mistral: Mistral Medium 3.5'
   provider: openrouter
@@ -6308,7 +6308,7 @@ models:
     - file->text
   metadata:
     architecture: Mistral
-  updated_at: 2026-12-28 03:33:22.697899+00:00
+  updated_at: 2026-12-29 05:02:54.233657+00:00
 - model_id: mistralai/mistral-medium-3-5:batch
   name: 'Mistral: Mistral Medium 3.5 (batch)'
   provider: openrouter
@@ -6332,7 +6332,7 @@ models:
     - file->text
   metadata:
     architecture: Mistral
-  updated_at: 2026-12-28 03:33:22.697907+00:00
+  updated_at: 2026-12-29 05:02:54.233664+00:00
 - model_id: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
   name: 'NVIDIA: Nemotron 3 Nano Omni (free)'
   provider: openrouter
@@ -6357,7 +6357,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.697915+00:00
+  updated_at: 2026-12-29 05:02:54.233671+00:00
 - model_id: ~anthropic/claude-haiku-latest
   name: 'Anthropic: Claude Haiku Latest'
   provider: openrouter
@@ -6380,7 +6380,7 @@ models:
     - file->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.697921+00:00
+  updated_at: 2026-12-29 05:02:54.233679+00:00
 - model_id: ~openai/gpt-mini-latest
   name: 'OpenAI: GPT Mini Latest'
   provider: openrouter
@@ -6402,7 +6402,7 @@ models:
     - file->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.697929+00:00
+  updated_at: 2026-12-29 05:02:54.233686+00:00
 - model_id: ~google/gemini-pro-latest
   name: 'Google: Gemini Pro Latest'
   provider: openrouter
@@ -6426,7 +6426,7 @@ models:
     - video->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.697935+00:00
+  updated_at: 2026-12-29 05:02:54.233694+00:00
 - model_id: ~moonshotai/kimi-latest
   name: 'MoonshotAI: Kimi Latest'
   provider: openrouter
@@ -6448,7 +6448,7 @@ models:
     - video->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.697944+00:00
+  updated_at: 2026-12-29 05:02:54.233700+00:00
 - model_id: ~google/gemini-flash-latest
   name: 'Google: Gemini Flash Latest'
   provider: openrouter
@@ -6473,7 +6473,7 @@ models:
     - video->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.697978+00:00
+  updated_at: 2026-12-29 05:02:54.233708+00:00
 - model_id: ~anthropic/claude-sonnet-latest
   name: 'Anthropic: Claude Sonnet Latest'
   provider: openrouter
@@ -6496,7 +6496,7 @@ models:
     - file->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.697986+00:00
+  updated_at: 2026-12-29 05:02:54.233713+00:00
 - model_id: qwen/qwen3.5-plus-20260420
   name: 'Qwen: Qwen3.5 Plus 2026-04-20'
   provider: openrouter
@@ -6520,7 +6520,7 @@ models:
     - video->text
   metadata:
     architecture: Qwen3
-  updated_at: 2026-12-28 03:33:22.697994+00:00
+  updated_at: 2026-12-29 05:02:54.233721+00:00
 - model_id: qwen/qwen3.6-flash
   name: 'Qwen: Qwen3.6 Flash'
   provider: openrouter
@@ -6544,7 +6544,7 @@ models:
     - video->text
   metadata:
     architecture: Qwen3
-  updated_at: 2026-12-28 03:33:22.698005+00:00
+  updated_at: 2026-12-29 05:02:54.233728+00:00
 - model_id: qwen/qwen3.6-35b-a3b
   name: 'Qwen: Qwen3.6 35B A3B'
   provider: openrouter
@@ -6568,7 +6568,7 @@ models:
     - video->text
   metadata:
     architecture: Qwen
-  updated_at: 2026-12-28 03:33:22.698013+00:00
+  updated_at: 2026-12-29 05:02:54.233735+00:00
 - model_id: qwen/qwen3.6-27b
   name: 'Qwen: Qwen3.6 27B'
   provider: openrouter
@@ -6592,7 +6592,7 @@ models:
     - video->text
   metadata:
     architecture: Qwen3
-  updated_at: 2026-12-28 03:33:22.698019+00:00
+  updated_at: 2026-12-29 05:02:54.233766+00:00
 - model_id: qwen/qwen3.6-27b:tee
   name: 'Qwen: Qwen3.6 27B (TEE)'
   provider: openrouter
@@ -6616,7 +6616,7 @@ models:
     - video->text
   metadata:
     architecture: Qwen3
-  updated_at: 2026-12-28 03:33:22.698025+00:00
+  updated_at: 2026-12-29 05:02:54.233772+00:00
 - model_id: openai/gpt-5.5-pro
   name: 'OpenAI: GPT-5.5 Pro'
   provider: openrouter
@@ -6640,7 +6640,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.698033+00:00
+  updated_at: 2026-12-29 05:02:54.233780+00:00
 - model_id: openai/gpt-5.5
   name: 'OpenAI: GPT-5.5'
   provider: openrouter
@@ -6664,7 +6664,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.698038+00:00
+  updated_at: 2026-12-29 05:02:54.233786+00:00
 - model_id: deepseek/deepseek-v4-pro
   name: 'DeepSeek: DeepSeek V4 Pro 0423'
   provider: openrouter
@@ -6687,7 +6687,7 @@ models:
     - text->text
   metadata:
     architecture: DeepSeek
-  updated_at: 2026-12-28 03:33:22.698049+00:00
+  updated_at: 2026-12-29 05:02:54.233795+00:00
 - model_id: deepseek/deepseek-v4-flash
   name: 'DeepSeek: DeepSeek V4 Flash 0423'
   provider: openrouter
@@ -6710,7 +6710,7 @@ models:
     - text->text
   metadata:
     architecture: DeepSeek
-  updated_at: 2026-12-28 03:33:22.698057+00:00
+  updated_at: 2026-12-29 05:02:54.233801+00:00
 - model_id: openai/gpt-5.4-image-2
   name: 'OpenAI: GPT-5.4 Image 2'
   provider: openrouter
@@ -6736,7 +6736,7 @@ models:
     - image
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.698067+00:00
+  updated_at: 2026-12-29 05:02:54.233809+00:00
 - model_id: ~anthropic/claude-opus-latest
   name: 'Anthropic: Claude Opus Latest'
   provider: openrouter
@@ -6759,7 +6759,7 @@ models:
     - file->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.698075+00:00
+  updated_at: 2026-12-29 05:02:54.233818+00:00
 - model_id: moonshotai/kimi-k2.6
   name: 'MoonshotAI: Kimi K2.6'
   provider: openrouter
@@ -6782,7 +6782,7 @@ models:
     - image->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.698081+00:00
+  updated_at: 2026-12-29 05:02:54.233824+00:00
 - model_id: anthropic/claude-opus-4.7
   name: 'Anthropic: Claude Opus 4.7'
   provider: openrouter
@@ -6806,7 +6806,7 @@ models:
     - file->text
   metadata:
     architecture: Claude
-  updated_at: 2026-12-28 03:33:22.698087+00:00
+  updated_at: 2026-12-29 05:02:54.233830+00:00
 - model_id: z-ai/glm-5.1
   name: 'Z.ai: GLM 5.1'
   provider: openrouter
@@ -6830,7 +6830,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.698097+00:00
+  updated_at: 2026-12-29 05:02:54.233841+00:00
 - model_id: z-ai/glm-5.1:tee
   name: 'Z.ai: GLM 5.1 (TEE)'
   provider: openrouter
@@ -6854,7 +6854,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.698102+00:00
+  updated_at: 2026-12-29 05:02:54.233847+00:00
 - model_id: google/gemma-4-26b-a4b-it
   name: 'Google: Gemma 4 26B A4B '
   provider: openrouter
@@ -6863,8 +6863,8 @@ models:
     per token during inference — delivering near-31B quality at...
   context_length: 262144
   pricing:
-    prompt: 5.625e-08
-    completion: 1.6875e-07
+    prompt: 6.375e-08
+    completion: 1.9125e-07
     image: null
     request: null
     currency: USD
@@ -6878,7 +6878,7 @@ models:
     - video->text
   metadata:
     architecture: Gemma
-  updated_at: 2026-12-28 03:33:22.698109+00:00
+  updated_at: 2026-12-29 05:02:54.233853+00:00
 - model_id: google/gemma-4-26b-a4b-it:free
   name: 'Google: Gemma 4 26B A4B  (free)'
   provider: openrouter
@@ -6902,7 +6902,7 @@ models:
     - video->text
   metadata:
     architecture: Gemma
-  updated_at: 2026-12-28 03:33:22.698117+00:00
+  updated_at: 2026-12-29 05:02:54.233859+00:00
 - model_id: google/gemma-4-26b-a4b-it:tee
   name: 'Google: Gemma 4 26B A4B  (TEE)'
   provider: openrouter
@@ -6926,7 +6926,7 @@ models:
     - video->text
   metadata:
     architecture: Gemma
-  updated_at: 2026-12-28 03:33:22.698127+00:00
+  updated_at: 2026-12-29 05:02:54.233868+00:00
 - model_id: google/gemma-4-31b-it
   name: 'Google: Gemma 4 31B'
   provider: openrouter
@@ -6935,8 +6935,8 @@ models:
     window, configurable thinking/reasoning mode, native function...
   context_length: 262144
   pricing:
-    prompt: 7.0e-08
-    completion: 1.17e-07
+    prompt: 8.0e-08
+    completion: 1.33e-07
     image: null
     request: null
     currency: USD
@@ -6950,7 +6950,7 @@ models:
     - video->text
   metadata:
     architecture: Gemma
-  updated_at: 2026-12-28 03:33:22.698133+00:00
+  updated_at: 2026-12-29 05:02:54.233874+00:00
 - model_id: google/gemma-4-31b-it:free
   name: 'Google: Gemma 4 31B (free)'
   provider: openrouter
@@ -6974,7 +6974,7 @@ models:
     - video->text
   metadata:
     architecture: Gemma
-  updated_at: 2026-12-28 03:33:22.698142+00:00
+  updated_at: 2026-12-29 05:02:54.233898+00:00
 - model_id: google/gemma-4-31b-it:tee
   name: 'Google: Gemma 4 31B (TEE)'
   provider: openrouter
@@ -6998,7 +6998,7 @@ models:
     - video->text
   metadata:
     architecture: Gemma
-  updated_at: 2026-12-28 03:33:22.698152+00:00
+  updated_at: 2026-12-29 05:02:54.233905+00:00
 - model_id: qwen/qwen3.6-plus
   name: 'Qwen: Qwen3.6 Plus'
   provider: openrouter
@@ -7022,7 +7022,7 @@ models:
     - video->text
   metadata:
     architecture: Qwen3
-  updated_at: 2026-12-28 03:33:22.698160+00:00
+  updated_at: 2026-12-29 05:02:54.233915+00:00
 - model_id: z-ai/glm-5v-turbo
   name: 'Z.ai: GLM 5V Turbo'
   provider: openrouter
@@ -7046,7 +7046,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.698166+00:00
+  updated_at: 2026-12-29 05:02:54.233921+00:00
 - model_id: x-ai/grok-4.20-multi-agent
   name: 'SpaceXSI: Grok 4.20 Multi-Agent'
   provider: openrouter
@@ -7070,7 +7070,7 @@ models:
     - file->text
   metadata:
     architecture: Grok
-  updated_at: 2026-12-28 03:33:22.698172+00:00
+  updated_at: 2026-12-29 05:02:54.233927+00:00
 - model_id: x-ai/grok-4.20
   name: 'SpaceXSI: Grok 4.20'
   provider: openrouter
@@ -7094,7 +7094,7 @@ models:
     - file->text
   metadata:
     architecture: Grok
-  updated_at: 2026-12-28 03:33:22.698180+00:00
+  updated_at: 2026-12-29 05:02:54.233933+00:00
 - model_id: google/lyria-3-pro-preview
   name: 'Google: Lyria 3 Pro Preview'
   provider: openrouter
@@ -7118,7 +7118,7 @@ models:
     - audio
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.698190+00:00
+  updated_at: 2026-12-29 05:02:54.233942+00:00
 - model_id: google/lyria-3-clip-preview
   name: 'Google: Lyria 3 Clip Preview'
   provider: openrouter
@@ -7142,7 +7142,7 @@ models:
     - audio
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.698196+00:00
+  updated_at: 2026-12-29 05:02:54.233948+00:00
 - model_id: rekaai/reka-edge
   name: Reka Edge
   provider: openrouter
@@ -7166,7 +7166,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.698202+00:00
+  updated_at: 2026-12-29 05:02:54.233956+00:00
 - model_id: minimax/minimax-m2.7
   name: 'MiniMax: MiniMax M2.7'
   provider: openrouter
@@ -7190,7 +7190,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.698209+00:00
+  updated_at: 2026-12-29 05:02:54.233962+00:00
 - model_id: openai/gpt-5.4-nano
   name: 'OpenAI: GPT-5.4 Nano'
   provider: openrouter
@@ -7214,7 +7214,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.698215+00:00
+  updated_at: 2026-12-29 05:02:54.233970+00:00
 - model_id: openai/gpt-5.4-mini
   name: 'OpenAI: GPT-5.4 Mini'
   provider: openrouter
@@ -7238,7 +7238,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.698223+00:00
+  updated_at: 2026-12-29 05:02:54.233976+00:00
 - model_id: mistralai/mistral-small-2603
   name: 'Mistral: Mistral Small 4'
   provider: openrouter
@@ -7261,7 +7261,7 @@ models:
     - image->text
   metadata:
     architecture: Mistral
-  updated_at: 2026-12-28 03:33:22.698231+00:00
+  updated_at: 2026-12-29 05:02:54.233985+00:00
 - model_id: mistralai/mistral-small-2603:batch
   name: 'Mistral: Mistral Small 4 (batch)'
   provider: openrouter
@@ -7284,7 +7284,7 @@ models:
     - image->text
   metadata:
     architecture: Mistral
-  updated_at: 2026-12-28 03:33:22.698239+00:00
+  updated_at: 2026-12-29 05:02:54.233991+00:00
 - model_id: nvidia/nemotron-3-super-120b-a12b
   name: 'NVIDIA: Nemotron 3 Super'
   provider: openrouter
@@ -7307,7 +7307,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.698246+00:00
+  updated_at: 2026-12-29 05:02:54.233999+00:00
 - model_id: bytedance-seed/seed-2.0-lite
   name: 'ByteDance Seed: Seed-2.0-Lite'
   provider: openrouter
@@ -7331,7 +7331,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.698252+00:00
+  updated_at: 2026-12-29 05:02:54.234005+00:00
 - model_id: qwen/qwen3.5-9b
   name: 'Qwen: Qwen3.5-9B'
   provider: openrouter
@@ -7355,7 +7355,7 @@ models:
     - video->text
   metadata:
     architecture: Qwen3
-  updated_at: 2026-12-28 03:33:22.698258+00:00
+  updated_at: 2026-12-29 05:02:54.234010+00:00
 - model_id: openai/gpt-5.4-pro
   name: 'OpenAI: GPT-5.4 Pro'
   provider: openrouter
@@ -7379,7 +7379,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.698268+00:00
+  updated_at: 2026-12-29 05:02:54.234018+00:00
 - model_id: openai/gpt-5.4
   name: 'OpenAI: GPT-5.4'
   provider: openrouter
@@ -7403,33 +7403,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.698276+00:00
-- model_id: google/gemini-3.1-flash-lite-preview
-  name: 'Google: Gemini 3.1 Flash Lite Preview'
-  provider: openrouter
-  description: Gemini 3.1 Flash Lite Preview is Google's high-efficiency model optimized
-    for high-volume use cases. It outperforms Gemini 2.5 Flash Lite on overall quality
-    and approaches Gemini 2.5 Flash performance across...
-  context_length: 1048576
-  pricing:
-    prompt: 2.5e-07
-    completion: 1.5e-06
-    image: 2.5e-07
-    request: null
-    currency: USD
-  capabilities:
-    supports_vision: true
-    supports_function_calling: true
-    supports_streaming: true
-    modalities:
-    - text
-    - image
-    - file
-    - audio
-    - video->text
-  metadata:
-    architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.698282+00:00
+  updated_at: 2026-12-29 05:02:54.234025+00:00
 - model_id: bytedance-seed/seed-2.0-mini
   name: 'ByteDance Seed: Seed-2.0-Mini'
   provider: openrouter
@@ -7454,31 +7428,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.698288+00:00
-- model_id: google/gemini-3.1-flash-image-preview
-  name: 'Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)'
-  provider: openrouter
-  description: Gemini 3.1 Flash Image Preview, a.k.a. "Nano Banana 2," is Google’s
-    latest state of the art image generation and editing model, delivering Pro-level
-    visual quality at Flash speed. It combines...
-  context_length: 65536
-  pricing:
-    prompt: 5.0e-07
-    completion: 3.0e-06
-    image: null
-    request: null
-    currency: USD
-  capabilities:
-    supports_vision: true
-    supports_function_calling: false
-    supports_streaming: true
-    modalities:
-    - text
-    - image->text
-    - image
-  metadata:
-    architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.698298+00:00
+  updated_at: 2026-12-29 05:02:54.234032+00:00
 - model_id: qwen/qwen3.5-35b-a3b
   name: 'Qwen: Qwen3.5-35B-A3B'
   provider: openrouter
@@ -7502,7 +7452,7 @@ models:
     - video->text
   metadata:
     architecture: Qwen3
-  updated_at: 2026-12-28 03:33:22.698308+00:00
+  updated_at: 2026-12-29 05:02:54.234039+00:00
 - model_id: qwen/qwen3.5-27b
   name: 'Qwen: Qwen3.5-27B'
   provider: openrouter
@@ -7526,7 +7476,7 @@ models:
     - video->text
   metadata:
     architecture: Qwen3
-  updated_at: 2026-12-28 03:33:22.698314+00:00
+  updated_at: 2026-12-29 05:02:54.234046+00:00
 - model_id: qwen/qwen3.5-27b:tee
   name: 'Qwen: Qwen3.5-27B (TEE)'
   provider: openrouter
@@ -7550,7 +7500,7 @@ models:
     - video->text
   metadata:
     architecture: Qwen3
-  updated_at: 2026-12-28 03:33:22.698322+00:00
+  updated_at: 2026-12-29 05:02:54.234052+00:00
 - model_id: qwen/qwen3.5-122b-a10b
   name: 'Qwen: Qwen3.5-122B-A10B'
   provider: openrouter
@@ -7574,7 +7524,7 @@ models:
     - video->text
   metadata:
     architecture: Qwen3
-  updated_at: 2026-12-28 03:33:22.698332+00:00
+  updated_at: 2026-12-29 05:02:54.234059+00:00
 - model_id: qwen/qwen3.5-flash-02-23
   name: 'Qwen: Qwen3.5-Flash'
   provider: openrouter
@@ -7598,7 +7548,7 @@ models:
     - video->text
   metadata:
     architecture: Qwen3
-  updated_at: 2026-12-28 03:33:22.698338+00:00
+  updated_at: 2026-12-29 05:02:54.234066+00:00
 - model_id: google/gemini-3.1-pro-preview-customtools
   name: 'Google: Gemini 3.1 Pro Preview Custom Tools'
   provider: openrouter
@@ -7624,7 +7574,7 @@ models:
     - video->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.698344+00:00
+  updated_at: 2026-12-29 05:02:54.234074+00:00
 - model_id: openai/gpt-5.3-codex
   name: 'OpenAI: GPT-5.3-Codex'
   provider: openrouter
@@ -7649,7 +7599,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.698350+00:00
+  updated_at: 2026-12-29 05:02:54.234080+00:00
 - model_id: aion-labs/aion-2.0
   name: 'AionLabs: Aion-2.0'
   provider: openrouter
@@ -7672,7 +7622,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.698358+00:00
+  updated_at: 2026-12-29 05:02:54.234088+00:00
 - model_id: google/gemini-3.1-pro-preview
   name: 'Google: Gemini 3.1 Pro Preview'
   provider: openrouter
@@ -7698,7 +7648,7 @@ models:
     - video->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.698368+00:00
+  updated_at: 2026-12-29 05:02:54.234094+00:00
 - model_id: google/gemini-3.1-pro-preview:batch
   name: 'Google: Gemini 3.1 Pro Preview (batch)'
   provider: openrouter
@@ -7724,7 +7674,7 @@ models:
     - video->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.698374+00:00
+  updated_at: 2026-12-29 05:02:54.234102+00:00
 - model_id: anthropic/claude-sonnet-4.6
   name: 'Anthropic: Claude Sonnet 4.6'
   provider: openrouter
@@ -7749,7 +7699,7 @@ models:
     - file->text
   metadata:
     architecture: Claude
-  updated_at: 2026-12-28 03:33:22.698384+00:00
+  updated_at: 2026-12-29 05:02:54.234109+00:00
 - model_id: qwen/qwen3.5-plus-02-15
   name: 'Qwen: Qwen3.5 Plus 2026-02-15'
   provider: openrouter
@@ -7774,7 +7724,7 @@ models:
     - video->text
   metadata:
     architecture: Qwen3
-  updated_at: 2026-12-28 03:33:22.698390+00:00
+  updated_at: 2026-12-29 05:02:54.234114+00:00
 - model_id: qwen/qwen3.5-397b-a17b
   name: 'Qwen: Qwen3.5 397B A17B'
   provider: openrouter
@@ -7798,7 +7748,7 @@ models:
     - video->text
   metadata:
     architecture: Qwen3
-  updated_at: 2026-12-28 03:33:22.698412+00:00
+  updated_at: 2026-12-29 05:02:54.234120+00:00
 - model_id: minimax/minimax-m2.5
   name: 'MiniMax: MiniMax M2.5'
   provider: openrouter
@@ -7821,7 +7771,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.698419+00:00
+  updated_at: 2026-12-29 05:02:54.234129+00:00
 - model_id: z-ai/glm-5
   name: 'Z.ai: GLM 5'
   provider: openrouter
@@ -7845,7 +7795,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.698430+00:00
+  updated_at: 2026-12-29 05:02:54.234137+00:00
 - model_id: anthropic/claude-opus-4.6
   name: 'Anthropic: Claude Opus 4.6'
   provider: openrouter
@@ -7869,7 +7819,7 @@ models:
     - file->text
   metadata:
     architecture: Claude
-  updated_at: 2026-12-28 03:33:22.698436+00:00
+  updated_at: 2026-12-29 05:02:54.234143+00:00
 - model_id: qwen/qwen3-coder-next
   name: 'Qwen: Qwen3 Coder Next'
   provider: openrouter
@@ -7892,7 +7842,7 @@ models:
     - text->text
   metadata:
     architecture: Qwen
-  updated_at: 2026-12-28 03:33:22.698444+00:00
+  updated_at: 2026-12-29 05:02:54.234150+00:00
 - model_id: qwen/qwen3-coder-next:tee
   name: 'Qwen: Qwen3 Coder Next (TEE)'
   provider: openrouter
@@ -7915,7 +7865,7 @@ models:
     - text->text
   metadata:
     architecture: Qwen
-  updated_at: 2026-12-28 03:33:22.698449+00:00
+  updated_at: 2026-12-29 05:02:54.234157+00:00
 - model_id: moonshotai/kimi-k2.5
   name: 'MoonshotAI: Kimi K2.5'
   provider: openrouter
@@ -7938,7 +7888,7 @@ models:
     - image->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.698457+00:00
+  updated_at: 2026-12-29 05:02:54.234164+00:00
 - model_id: writer/palmyra-x5
   name: 'Writer: Palmyra X5'
   provider: openrouter
@@ -7961,7 +7911,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.698464+00:00
+  updated_at: 2026-12-29 05:02:54.234169+00:00
 - model_id: openai/gpt-audio
   name: 'OpenAI: GPT Audio'
   provider: openrouter
@@ -7985,7 +7935,7 @@ models:
     - audio
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.698472+00:00
+  updated_at: 2026-12-29 05:02:54.234176+00:00
 - model_id: openai/gpt-audio-mini
   name: 'OpenAI: GPT Audio Mini'
   provider: openrouter
@@ -8009,7 +7959,7 @@ models:
     - audio
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.698507+00:00
+  updated_at: 2026-12-29 05:02:54.234183+00:00
 - model_id: z-ai/glm-4.7-flash
   name: 'Z.ai: GLM 4.7 Flash'
   provider: openrouter
@@ -8032,7 +7982,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.698515+00:00
+  updated_at: 2026-12-29 05:02:54.234191+00:00
 - model_id: openai/gpt-5.2-codex
   name: 'OpenAI: GPT-5.2-Codex'
   provider: openrouter
@@ -8055,7 +8005,7 @@ models:
     - image->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.698522+00:00
+  updated_at: 2026-12-29 05:02:54.234197+00:00
 - model_id: z-ai/glm-4.7
   name: 'Z.ai: GLM 4.7'
   provider: openrouter
@@ -8078,7 +8028,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.698528+00:00
+  updated_at: 2026-12-29 05:02:54.234204+00:00
 - model_id: google/gemini-3-flash-preview
   name: 'Google: Gemini 3 Flash Preview'
   provider: openrouter
@@ -8104,7 +8054,7 @@ models:
     - video->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.698537+00:00
+  updated_at: 2026-12-29 05:02:54.234214+00:00
 - model_id: google/gemini-3-flash-preview:batch
   name: 'Google: Gemini 3 Flash Preview (batch)'
   provider: openrouter
@@ -8130,7 +8080,7 @@ models:
     - video->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.698546+00:00
+  updated_at: 2026-12-29 05:02:54.234220+00:00
 - model_id: openai/gpt-5.2-pro
   name: 'OpenAI: GPT-5.2 Pro'
   provider: openrouter
@@ -8154,7 +8104,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.698553+00:00
+  updated_at: 2026-12-29 05:02:54.234226+00:00
 - model_id: openai/gpt-5.2
   name: 'OpenAI: GPT-5.2'
   provider: openrouter
@@ -8178,7 +8128,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.698559+00:00
+  updated_at: 2026-12-29 05:02:54.234259+00:00
 - model_id: relace/relace-search
   name: 'Relace: Relace Search'
   provider: openrouter
@@ -8201,7 +8151,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.698566+00:00
+  updated_at: 2026-12-29 05:02:54.234265+00:00
 - model_id: z-ai/glm-4.6v
   name: 'Z.ai: GLM 4.6V'
   provider: openrouter
@@ -8225,7 +8175,7 @@ models:
     - video->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.698575+00:00
+  updated_at: 2026-12-29 05:02:54.234270+00:00
 - model_id: openai/gpt-5.1-codex-max
   name: 'OpenAI: GPT-5.1-Codex-Max'
   provider: openrouter
@@ -8248,7 +8198,7 @@ models:
     - image->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.698580+00:00
+  updated_at: 2026-12-29 05:02:54.234276+00:00
 - model_id: amazon/nova-2-lite-v1
   name: 'Amazon: Nova 2 Lite'
   provider: openrouter
@@ -8273,7 +8223,7 @@ models:
     - video->text
   metadata:
     architecture: Nova
-  updated_at: 2026-12-28 03:33:22.698590+00:00
+  updated_at: 2026-12-29 05:02:54.234285+00:00
 - model_id: mistralai/ministral-14b-2512
   name: 'Mistral: Ministral 3 14B 2512'
   provider: openrouter
@@ -8296,7 +8246,7 @@ models:
     - image->text
   metadata:
     architecture: Mistral
-  updated_at: 2026-12-28 03:33:22.698598+00:00
+  updated_at: 2026-12-29 05:02:54.234290+00:00
 - model_id: mistralai/ministral-8b-2512
   name: 'Mistral: Ministral 3 8B 2512'
   provider: openrouter
@@ -8318,7 +8268,7 @@ models:
     - image->text
   metadata:
     architecture: Mistral
-  updated_at: 2026-12-28 03:33:22.698606+00:00
+  updated_at: 2026-12-29 05:02:54.234297+00:00
 - model_id: mistralai/ministral-8b-2512:batch
   name: 'Mistral: Ministral 3 8B 2512 (batch)'
   provider: openrouter
@@ -8340,7 +8290,7 @@ models:
     - image->text
   metadata:
     architecture: Mistral
-  updated_at: 2026-12-28 03:33:22.698612+00:00
+  updated_at: 2026-12-29 05:02:54.234304+00:00
 - model_id: mistralai/ministral-3b-2512
   name: 'Mistral: Ministral 3 3B 2512'
   provider: openrouter
@@ -8362,7 +8312,7 @@ models:
     - image->text
   metadata:
     architecture: Mistral
-  updated_at: 2026-12-28 03:33:22.698618+00:00
+  updated_at: 2026-12-29 05:02:54.234311+00:00
 - model_id: mistralai/mistral-large-2512
   name: 'Mistral: Mistral Large 3 2512'
   provider: openrouter
@@ -8386,7 +8336,7 @@ models:
     - file->text
   metadata:
     architecture: Mistral
-  updated_at: 2026-12-28 03:33:22.698624+00:00
+  updated_at: 2026-12-29 05:02:54.234318+00:00
 - model_id: mistralai/mistral-large-2512:batch
   name: 'Mistral: Mistral Large 3 2512 (batch)'
   provider: openrouter
@@ -8410,7 +8360,7 @@ models:
     - file->text
   metadata:
     architecture: Mistral
-  updated_at: 2026-12-28 03:33:22.698636+00:00
+  updated_at: 2026-12-29 05:02:54.234324+00:00
 - model_id: deepseek/deepseek-v3.2
   name: 'DeepSeek: DeepSeek V3.2'
   provider: openrouter
@@ -8434,7 +8384,7 @@ models:
     - text->text
   metadata:
     architecture: DeepSeek
-  updated_at: 2026-12-28 03:33:22.698642+00:00
+  updated_at: 2026-12-29 05:02:54.234331+00:00
 - model_id: deepseek/deepseek-v3.2:tee
   name: 'DeepSeek: DeepSeek V3.2 (TEE)'
   provider: openrouter
@@ -8458,7 +8408,7 @@ models:
     - text->text
   metadata:
     architecture: DeepSeek
-  updated_at: 2026-12-28 03:33:22.698648+00:00
+  updated_at: 2026-12-29 05:02:54.234340+00:00
 - model_id: anthropic/claude-opus-4.5
   name: 'Anthropic: Claude Opus 4.5'
   provider: openrouter
@@ -8483,31 +8433,7 @@ models:
     - file->text
   metadata:
     architecture: Claude
-  updated_at: 2026-12-28 03:33:22.698656+00:00
-- model_id: google/gemini-3-pro-image-preview
-  name: 'Google: Nano Banana Pro (Gemini 3 Pro Image Preview)'
-  provider: openrouter
-  description: Nano Banana Pro is Google’s most advanced image-generation and editing
-    model, built on Gemini 3 Pro. It extends the original Nano Banana with significantly
-    improved multimodal reasoning, real-world grounding, and...
-  context_length: 65536
-  pricing:
-    prompt: 2.0e-06
-    completion: 1.2e-05
-    image: 2.0e-06
-    request: null
-    currency: USD
-  capabilities:
-    supports_vision: true
-    supports_function_calling: false
-    supports_streaming: true
-    modalities:
-    - text
-    - image->text
-    - image
-  metadata:
-    architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.698665+00:00
+  updated_at: 2026-12-29 05:02:54.234348+00:00
 - model_id: openai/gpt-5.1
   name: 'OpenAI: GPT-5.1'
   provider: openrouter
@@ -8531,7 +8457,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.698672+00:00
+  updated_at: 2026-12-29 05:02:54.234353+00:00
 - model_id: openai/gpt-5.1-codex
   name: 'OpenAI: GPT-5.1-Codex'
   provider: openrouter
@@ -8554,7 +8480,7 @@ models:
     - image->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.698682+00:00
+  updated_at: 2026-12-29 05:02:54.234359+00:00
 - model_id: openai/gpt-5.1-codex-mini
   name: 'OpenAI: GPT-5.1-Codex-Mini'
   provider: openrouter
@@ -8575,7 +8501,7 @@ models:
     - image->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.698690+00:00
+  updated_at: 2026-12-29 05:02:54.234366+00:00
 - model_id: perplexity/sonar-pro-search
   name: 'Perplexity: Sonar Pro Search'
   provider: openrouter
@@ -8598,7 +8524,7 @@ models:
     - image->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.698699+00:00
+  updated_at: 2026-12-29 05:02:54.234374+00:00
 - model_id: mistralai/voxtral-small-24b-2507
   name: 'Mistral: Voxtral Small 24B 2507'
   provider: openrouter
@@ -8622,7 +8548,7 @@ models:
     - audio->text
   metadata:
     architecture: Mistral
-  updated_at: 2026-12-28 03:33:22.698705+00:00
+  updated_at: 2026-12-29 05:02:54.234383+00:00
 - model_id: openai/gpt-oss-safeguard-20b
   name: 'OpenAI: gpt-oss-safeguard-20b'
   provider: openrouter
@@ -8646,7 +8572,7 @@ models:
     - text->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.698711+00:00
+  updated_at: 2026-12-29 05:02:54.234389+00:00
 - model_id: anthropic/claude-haiku-4.5
   name: 'Anthropic: Claude Haiku 4.5'
   provider: openrouter
@@ -8670,7 +8596,7 @@ models:
     - file->text
   metadata:
     architecture: Claude
-  updated_at: 2026-12-28 03:33:22.698719+00:00
+  updated_at: 2026-12-29 05:02:54.234396+00:00
 - model_id: qwen/qwen3-vl-8b-instruct
   name: 'Qwen: Qwen3 VL 8B Instruct'
   provider: openrouter
@@ -8694,7 +8620,7 @@ models:
     - image->text
   metadata:
     architecture: Qwen3
-  updated_at: 2026-12-28 03:33:22.698727+00:00
+  updated_at: 2026-12-29 05:02:54.234402+00:00
 - model_id: google/gemini-2.5-flash-image
   name: 'Google: Nano Banana (Gemini 2.5 Flash Image)'
   provider: openrouter
@@ -8718,7 +8644,7 @@ models:
     - image
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.698735+00:00
+  updated_at: 2026-12-29 05:02:54.234410+00:00
 - model_id: qwen/qwen3-vl-30b-a3b-instruct
   name: 'Qwen: Qwen3 VL 30B A3B Instruct'
   provider: openrouter
@@ -8742,7 +8668,7 @@ models:
     - image->text
   metadata:
     architecture: Qwen3
-  updated_at: 2026-12-28 03:33:22.698740+00:00
+  updated_at: 2026-12-29 05:02:54.234416+00:00
 - model_id: qwen/qwen3-vl-30b-a3b-instruct:tee
   name: 'Qwen: Qwen3 VL 30B A3B Instruct (TEE)'
   provider: openrouter
@@ -8766,7 +8692,7 @@ models:
     - image->text
   metadata:
     architecture: Qwen3
-  updated_at: 2026-12-28 03:33:22.698752+00:00
+  updated_at: 2026-12-29 05:02:54.234426+00:00
 - model_id: z-ai/glm-4.6
   name: 'Z.ai: GLM 4.6'
   provider: openrouter
@@ -8789,7 +8715,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.698758+00:00
+  updated_at: 2026-12-29 05:02:54.234431+00:00
 - model_id: anthropic/claude-sonnet-4.5
   name: 'Anthropic: Claude Sonnet 4.5'
   provider: openrouter
@@ -8813,7 +8739,7 @@ models:
     - file->text
   metadata:
     architecture: Claude
-  updated_at: 2026-12-28 03:33:22.698764+00:00
+  updated_at: 2026-12-29 05:02:54.234437+00:00
 - model_id: deepseek/deepseek-v3.2-exp
   name: 'DeepSeek: DeepSeek V3.2 Exp'
   provider: openrouter
@@ -8836,7 +8762,7 @@ models:
     - text->text
   metadata:
     architecture: DeepSeek
-  updated_at: 2026-12-28 03:33:22.698772+00:00
+  updated_at: 2026-12-29 05:02:54.234443+00:00
 - model_id: thedrummer/cydonia-24b-v4.1
   name: 'TheDrummer: Cydonia 24B V4.1'
   provider: openrouter
@@ -8858,7 +8784,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.698780+00:00
+  updated_at: 2026-12-29 05:02:54.234453+00:00
 - model_id: relace/relace-apply-3
   name: 'Relace: Relace Apply 3'
   provider: openrouter
@@ -8881,7 +8807,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.698788+00:00
+  updated_at: 2026-12-29 05:02:54.234460+00:00
 - model_id: qwen/qwen3-vl-235b-a22b-instruct
   name: 'Qwen: Qwen3 VL 235B A22B Instruct'
   provider: openrouter
@@ -8905,7 +8831,7 @@ models:
     - image->text
   metadata:
     architecture: Qwen3
-  updated_at: 2026-12-28 03:33:22.698794+00:00
+  updated_at: 2026-12-29 05:02:54.234467+00:00
 - model_id: deepseek/deepseek-v3.1-terminus
   name: 'DeepSeek: DeepSeek V3.1 Terminus'
   provider: openrouter
@@ -8929,7 +8855,7 @@ models:
     - text->text
   metadata:
     architecture: DeepSeek
-  updated_at: 2026-12-28 03:33:22.698800+00:00
+  updated_at: 2026-12-29 05:02:54.234475+00:00
 - model_id: qwen/qwen3-coder-flash
   name: 'Qwen: Qwen3 Coder Flash'
   provider: openrouter
@@ -8952,7 +8878,7 @@ models:
     - text->text
   metadata:
     architecture: Qwen3
-  updated_at: 2026-12-28 03:33:22.698810+00:00
+  updated_at: 2026-12-29 05:02:54.234482+00:00
 - model_id: qwen/qwen3-next-80b-a3b-instruct
   name: 'Qwen: Qwen3 Next 80B A3B Instruct'
   provider: openrouter
@@ -8976,7 +8902,7 @@ models:
     - text->text
   metadata:
     architecture: Qwen3
-  updated_at: 2026-12-28 03:33:22.698817+00:00
+  updated_at: 2026-12-29 05:02:54.234487+00:00
 - model_id: deepseek/deepseek-chat-v3.1
   name: 'DeepSeek: DeepSeek V3.1'
   provider: openrouter
@@ -8999,7 +8925,7 @@ models:
     - text->text
   metadata:
     architecture: DeepSeek
-  updated_at: 2026-12-28 03:33:22.698827+00:00
+  updated_at: 2026-12-29 05:02:54.234493+00:00
 - model_id: openai/gpt-5
   name: 'OpenAI: GPT-5'
   provider: openrouter
@@ -9023,7 +8949,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.698833+00:00
+  updated_at: 2026-12-29 05:02:54.234500+00:00
 - model_id: openai/gpt-5-mini
   name: 'OpenAI: GPT-5 Mini'
   provider: openrouter
@@ -9047,7 +8973,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.698841+00:00
+  updated_at: 2026-12-29 05:02:54.234507+00:00
 - model_id: openai/gpt-5-nano
   name: 'OpenAI: GPT-5 Nano'
   provider: openrouter
@@ -9071,7 +8997,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.698849+00:00
+  updated_at: 2026-12-29 05:02:54.234513+00:00
 - model_id: openai/gpt-oss-120b
   name: 'OpenAI: gpt-oss-120b'
   provider: openrouter
@@ -9094,7 +9020,7 @@ models:
     - text->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.698854+00:00
+  updated_at: 2026-12-29 05:02:54.234522+00:00
 - model_id: openai/gpt-oss-120b:batch
   name: 'OpenAI: gpt-oss-120b (batch)'
   provider: openrouter
@@ -9117,7 +9043,7 @@ models:
     - text->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.698862+00:00
+  updated_at: 2026-12-29 05:02:54.234529+00:00
 - model_id: openai/gpt-oss-120b:tee
   name: 'OpenAI: gpt-oss-120b (TEE)'
   provider: openrouter
@@ -9140,7 +9066,7 @@ models:
     - text->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.698871+00:00
+  updated_at: 2026-12-29 05:02:54.234535+00:00
 - model_id: openai/gpt-oss-20b
   name: 'OpenAI: gpt-oss-20b'
   provider: openrouter
@@ -9163,7 +9089,7 @@ models:
     - text->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.698878+00:00
+  updated_at: 2026-12-29 05:02:54.234541+00:00
 - model_id: openai/gpt-oss-20b:batch
   name: 'OpenAI: gpt-oss-20b (batch)'
   provider: openrouter
@@ -9186,7 +9112,7 @@ models:
     - text->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.698884+00:00
+  updated_at: 2026-12-29 05:02:54.234549+00:00
 - model_id: anthropic/claude-opus-4.1
   name: 'Anthropic: Claude Opus 4.1'
   provider: openrouter
@@ -9210,7 +9136,7 @@ models:
     - file->text
   metadata:
     architecture: Claude
-  updated_at: 2026-12-28 03:33:22.698892+00:00
+  updated_at: 2026-12-29 05:02:54.234556+00:00
 - model_id: mistralai/codestral-2508
   name: 'Mistral: Codestral 2508'
   provider: openrouter
@@ -9236,7 +9162,7 @@ models:
     - file->text
   metadata:
     architecture: Mistral
-  updated_at: 2026-12-28 03:33:22.698898+00:00
+  updated_at: 2026-12-29 05:02:54.234563+00:00
 - model_id: mistralai/codestral-2508:batch
   name: 'Mistral: Codestral 2508 (batch)'
   provider: openrouter
@@ -9262,7 +9188,7 @@ models:
     - file->text
   metadata:
     architecture: Mistral
-  updated_at: 2026-12-28 03:33:22.698907+00:00
+  updated_at: 2026-12-29 05:02:54.234570+00:00
 - model_id: qwen/qwen3-coder-30b-a3b-instruct
   name: 'Qwen: Qwen3 Coder 30B A3B Instruct'
   provider: openrouter
@@ -9272,8 +9198,8 @@ models:
     the...
   context_length: 262144
   pricing:
-    prompt: 1.5e-07
-    completion: 6.0e-07
+    prompt: 7.0e-08
+    completion: 2.8e-07
     image: null
     request: null
     currency: USD
@@ -9286,7 +9212,7 @@ models:
     - text->text
   metadata:
     architecture: Qwen3
-  updated_at: 2026-12-28 03:33:22.698913+00:00
+  updated_at: 2026-12-29 05:02:54.234576+00:00
 - model_id: qwen/qwen3-30b-a3b-instruct-2507
   name: 'Qwen: Qwen3 30B A3B Instruct 2507'
   provider: openrouter
@@ -9310,7 +9236,7 @@ models:
     - text->text
   metadata:
     architecture: Qwen3
-  updated_at: 2026-12-28 03:33:22.698922+00:00
+  updated_at: 2026-12-29 05:02:54.234582+00:00
 - model_id: qwen/qwen3-30b-a3b-instruct-2507:tee
   name: 'Qwen: Qwen3 30B A3B Instruct 2507 (TEE)'
   provider: openrouter
@@ -9334,7 +9260,7 @@ models:
     - text->text
   metadata:
     architecture: Qwen3
-  updated_at: 2026-12-28 03:33:22.698929+00:00
+  updated_at: 2026-12-29 05:02:54.234589+00:00
 - model_id: z-ai/glm-4.5-air
   name: 'Z.ai: GLM 4.5 Air'
   provider: openrouter
@@ -9357,7 +9283,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.698935+00:00
+  updated_at: 2026-12-29 05:02:54.234596+00:00
 - model_id: qwen/qwen3-coder
   name: 'Qwen: Qwen3 Coder 480B A35B'
   provider: openrouter
@@ -9380,7 +9306,7 @@ models:
     - text->text
   metadata:
     architecture: Qwen3
-  updated_at: 2026-12-28 03:33:22.698941+00:00
+  updated_at: 2026-12-29 05:02:54.234604+00:00
 - model_id: bytedance/ui-tars-1.5-7b
   name: 'ByteDance: UI-TARS 7B '
   provider: openrouter
@@ -9403,7 +9329,7 @@ models:
     - image->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.698955+00:00
+  updated_at: 2026-12-29 05:02:54.234612+00:00
 - model_id: google/gemini-2.5-flash-lite
   name: 'Google: Gemini 2.5 Flash Lite'
   provider: openrouter
@@ -9429,7 +9355,7 @@ models:
     - video->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.698961+00:00
+  updated_at: 2026-12-29 05:02:54.234619+00:00
 - model_id: qwen/qwen3-235b-a22b-2507
   name: 'Qwen: Qwen3 235B A22B Instruct 2507'
   provider: openrouter
@@ -9439,8 +9365,8 @@ models:
     including instruction following,...
   context_length: 262144
   pricing:
-    prompt: 1.4e-07
-    completion: 8.0e-07
+    prompt: 9.0e-08
+    completion: 5.5e-07
     image: null
     request: null
     currency: USD
@@ -9453,7 +9379,7 @@ models:
     - text->text
   metadata:
     architecture: Qwen3
-  updated_at: 2026-12-28 03:33:22.698967+00:00
+  updated_at: 2026-12-29 05:02:54.234625+00:00
 - model_id: cognitivecomputations/dolphin-mistral-24b-venice-edition
   name: 'Venice: Uncensored'
   provider: openrouter
@@ -9477,7 +9403,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.698973+00:00
+  updated_at: 2026-12-29 05:02:54.234632+00:00
 - model_id: tngtech/deepseek-r1t2-chimera
   name: 'TNG: DeepSeek R1T2 Chimera'
   provider: openrouter
@@ -9501,7 +9427,7 @@ models:
     - text->text
   metadata:
     architecture: DeepSeek
-  updated_at: 2026-12-28 03:33:22.699010+00:00
+  updated_at: 2026-12-29 05:02:54.234639+00:00
 - model_id: morph/morph-v3-large
   name: 'Morph: Morph V3 Large'
   provider: openrouter
@@ -9525,7 +9451,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.699018+00:00
+  updated_at: 2026-12-29 05:02:54.234645+00:00
 - model_id: morph/morph-v3-large:batch
   name: 'Morph: Morph V3 Large (batch)'
   provider: openrouter
@@ -9549,7 +9475,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.699026+00:00
+  updated_at: 2026-12-29 05:02:54.234652+00:00
 - model_id: morph/morph-v3-fast
   name: 'Morph: Morph V3 Fast'
   provider: openrouter
@@ -9573,7 +9499,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.699032+00:00
+  updated_at: 2026-12-29 05:02:54.234657+00:00
 - model_id: mistralai/mistral-small-3.2-24b-instruct
   name: 'Mistral: Mistral Small 3.2 24B'
   provider: openrouter
@@ -9597,32 +9523,7 @@ models:
     - image->text
   metadata:
     architecture: Mistral
-  updated_at: 2026-12-28 03:33:22.699040+00:00
-- model_id: google/gemini-2.5-pro-preview
-  name: 'Google: Gemini 2.5 Pro Preview 06-05'
-  provider: openrouter
-  description: Gemini 2.5 Pro is Google’s state-of-the-art AI model designed for advanced
-    reasoning, coding, mathematics, and scientific tasks. It employs “thinking” capabilities,
-    enabling it to reason through responses with enhanced accuracy...
-  context_length: 1048576
-  pricing:
-    prompt: 1.25e-06
-    completion: 1.0e-05
-    image: 1.25e-06
-    request: null
-    currency: USD
-  capabilities:
-    supports_vision: true
-    supports_function_calling: true
-    supports_streaming: true
-    modalities:
-    - text
-    - image
-    - file
-    - audio->text
-  metadata:
-    architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.699048+00:00
+  updated_at: 2026-12-29 05:02:54.234664+00:00
 - model_id: deepseek/deepseek-r1-0528
   name: 'DeepSeek: R1 0528'
   provider: openrouter
@@ -9645,7 +9546,7 @@ models:
     - text->text
   metadata:
     architecture: DeepSeek
-  updated_at: 2026-12-28 03:33:22.699054+00:00
+  updated_at: 2026-12-29 05:02:54.234672+00:00
 - model_id: meta-llama/llama-guard-4-12b
   name: 'Meta: Llama Guard 4 12B'
   provider: openrouter
@@ -9668,7 +9569,7 @@ models:
     - image->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.699060+00:00
+  updated_at: 2026-12-29 05:02:54.234680+00:00
 - model_id: qwen/qwen3-30b-a3b
   name: 'Qwen: Qwen3 30B A3B'
   provider: openrouter
@@ -9691,7 +9592,7 @@ models:
     - text->text
   metadata:
     architecture: Qwen3
-  updated_at: 2026-12-28 03:33:22.699070+00:00
+  updated_at: 2026-12-29 05:02:54.234690+00:00
 - model_id: qwen/qwen3-14b
   name: 'Qwen: Qwen3 14B'
   provider: openrouter
@@ -9714,7 +9615,7 @@ models:
     - text->text
   metadata:
     architecture: Qwen3
-  updated_at: 2026-12-28 03:33:22.699075+00:00
+  updated_at: 2026-12-29 05:02:54.234697+00:00
 - model_id: qwen/qwen3-32b
   name: 'Qwen: Qwen3 32B'
   provider: openrouter
@@ -9737,7 +9638,7 @@ models:
     - text->text
   metadata:
     architecture: Qwen3
-  updated_at: 2026-12-28 03:33:22.699081+00:00
+  updated_at: 2026-12-29 05:02:54.234726+00:00
 - model_id: openai/gpt-4.1
   name: 'OpenAI: GPT-4.1'
   provider: openrouter
@@ -9761,7 +9662,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.699089+00:00
+  updated_at: 2026-12-29 05:02:54.234732+00:00
 - model_id: openai/gpt-4.1-mini
   name: 'OpenAI: GPT-4.1 Mini'
   provider: openrouter
@@ -9785,7 +9686,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.699097+00:00
+  updated_at: 2026-12-29 05:02:54.234740+00:00
 - model_id: openai/gpt-4.1-nano
   name: 'OpenAI: GPT-4.1 Nano'
   provider: openrouter
@@ -9809,7 +9710,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.699107+00:00
+  updated_at: 2026-12-29 05:02:54.234747+00:00
 - model_id: meta-llama/llama-4-maverick
   name: 'Meta: Llama 4 Maverick'
   provider: openrouter
@@ -9832,7 +9733,7 @@ models:
     - image->text
   metadata:
     architecture: Llama4
-  updated_at: 2026-12-28 03:33:22.699115+00:00
+  updated_at: 2026-12-29 05:02:54.234753+00:00
 - model_id: meta-llama/llama-4-scout
   name: 'Meta: Llama 4 Scout'
   provider: openrouter
@@ -9855,7 +9756,7 @@ models:
     - image->text
   metadata:
     architecture: Llama4
-  updated_at: 2026-12-28 03:33:22.699123+00:00
+  updated_at: 2026-12-29 05:02:54.234758+00:00
 - model_id: deepseek/deepseek-chat-v3-0324
   name: 'DeepSeek: DeepSeek V3 0324'
   provider: openrouter
@@ -9878,7 +9779,7 @@ models:
     - text->text
   metadata:
     architecture: DeepSeek
-  updated_at: 2026-12-28 03:33:22.699131+00:00
+  updated_at: 2026-12-29 05:02:54.234768+00:00
 - model_id: mistralai/mistral-small-3.1-24b-instruct
   name: 'Mistral: Mistral Small 3.1 24B'
   provider: openrouter
@@ -9901,7 +9802,7 @@ models:
     - image->text
   metadata:
     architecture: Mistral
-  updated_at: 2026-12-28 03:33:22.699137+00:00
+  updated_at: 2026-12-29 05:02:54.234774+00:00
 - model_id: google/gemma-3-4b-it
   name: 'Google: Gemma 3 4B'
   provider: openrouter
@@ -9924,7 +9825,7 @@ models:
     - image->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.699143+00:00
+  updated_at: 2026-12-29 05:02:54.234781+00:00
 - model_id: google/gemma-3-12b-it
   name: 'Google: Gemma 3 12B'
   provider: openrouter
@@ -9947,7 +9848,7 @@ models:
     - image->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.699150+00:00
+  updated_at: 2026-12-29 05:02:54.234787+00:00
 - model_id: cohere/command-a
   name: 'Cohere: Command A'
   provider: openrouter
@@ -9970,7 +9871,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.699158+00:00
+  updated_at: 2026-12-29 05:02:54.234794+00:00
 - model_id: rekaai/reka-flash-3
   name: Reka Flash 3
   provider: openrouter
@@ -9993,7 +9894,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.699164+00:00
+  updated_at: 2026-12-29 05:02:54.234800+00:00
 - model_id: google/gemma-3-27b-it
   name: 'Google: Gemma 3 27B'
   provider: openrouter
@@ -10016,7 +9917,7 @@ models:
     - image->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.699172+00:00
+  updated_at: 2026-12-29 05:02:54.234806+00:00
 - model_id: thedrummer/skyfall-36b-v2
   name: 'TheDrummer: Skyfall 36B V2'
   provider: openrouter
@@ -10039,7 +9940,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.699180+00:00
+  updated_at: 2026-12-29 05:02:54.234813+00:00
 - model_id: perplexity/sonar-reasoning-pro
   name: 'Perplexity: Sonar Reasoning Pro'
   provider: openrouter
@@ -10063,7 +9964,7 @@ models:
     - image->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.699187+00:00
+  updated_at: 2026-12-29 05:02:54.234821+00:00
 - model_id: perplexity/sonar-pro
   name: 'Perplexity: Sonar Pro'
   provider: openrouter
@@ -10087,7 +9988,7 @@ models:
     - image->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.699193+00:00
+  updated_at: 2026-12-29 05:02:54.234828+00:00
 - model_id: perplexity/sonar-deep-research
   name: 'Perplexity: Sonar Deep Research'
   provider: openrouter
@@ -10110,7 +10011,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.699201+00:00
+  updated_at: 2026-12-29 05:02:54.234835+00:00
 - model_id: aion-labs/aion-rp-llama-3.1-8b
   name: 'AionLabs: Aion-RP 1.0 (8B)'
   provider: openrouter
@@ -10133,7 +10034,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.699209+00:00
+  updated_at: 2026-12-29 05:02:54.234843+00:00
 - model_id: qwen/qwen2.5-vl-72b-instruct
   name: 'Qwen: Qwen2.5 VL 72B Instruct'
   provider: openrouter
@@ -10156,7 +10057,7 @@ models:
     - image->text
   metadata:
     architecture: Qwen
-  updated_at: 2026-12-28 03:33:22.699215+00:00
+  updated_at: 2026-12-29 05:02:54.234850+00:00
 - model_id: qwen/qwen-plus
   name: 'Qwen: Qwen-Plus'
   provider: openrouter
@@ -10178,7 +10079,7 @@ models:
     - text->text
   metadata:
     architecture: Qwen
-  updated_at: 2026-12-28 03:33:22.699221+00:00
+  updated_at: 2026-12-29 05:02:54.234855+00:00
 - model_id: mistralai/mistral-small-24b-instruct-2501
   name: 'Mistral: Mistral Small 3'
   provider: openrouter
@@ -10201,7 +10102,7 @@ models:
     - text->text
   metadata:
     architecture: Mistral
-  updated_at: 2026-12-28 03:33:22.699228+00:00
+  updated_at: 2026-12-29 05:02:54.234862+00:00
 - model_id: perplexity/sonar
   name: 'Perplexity: Sonar'
   provider: openrouter
@@ -10224,7 +10125,7 @@ models:
     - image->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.699236+00:00
+  updated_at: 2026-12-29 05:02:54.234868+00:00
 - model_id: microsoft/phi-4
   name: 'Microsoft: Phi 4'
   provider: openrouter
@@ -10247,7 +10148,7 @@ models:
     - text->text
   metadata:
     architecture: Other
-  updated_at: 2026-12-28 03:33:22.699247+00:00
+  updated_at: 2026-12-29 05:02:54.234875+00:00
 - model_id: deepseek/deepseek-chat
   name: 'DeepSeek: DeepSeek V3'
   provider: openrouter
@@ -10270,7 +10171,7 @@ models:
     - text->text
   metadata:
     architecture: DeepSeek
-  updated_at: 2026-12-28 03:33:22.699253+00:00
+  updated_at: 2026-12-29 05:02:54.234901+00:00
 - model_id: cohere/command-r7b-12-2024
   name: 'Cohere: Command R7B (12-2024)'
   provider: openrouter
@@ -10293,7 +10194,7 @@ models:
     - text->text
   metadata:
     architecture: Cohere
-  updated_at: 2026-12-28 03:33:22.699261+00:00
+  updated_at: 2026-12-29 05:02:54.234907+00:00
 - model_id: meta-llama/llama-3.3-70b-instruct
   name: 'Meta: Llama 3.3 70B Instruct'
   provider: openrouter
@@ -10316,7 +10217,7 @@ models:
     - text->text
   metadata:
     architecture: Llama3
-  updated_at: 2026-12-28 03:33:22.699268+00:00
+  updated_at: 2026-12-29 05:02:54.234912+00:00
 - model_id: amazon/nova-lite-v1
   name: 'Amazon: Nova Lite 1.0'
   provider: openrouter
@@ -10339,7 +10240,7 @@ models:
     - image->text
   metadata:
     architecture: Nova
-  updated_at: 2026-12-28 03:33:22.699274+00:00
+  updated_at: 2026-12-29 05:02:54.234923+00:00
 - model_id: amazon/nova-micro-v1
   name: 'Amazon: Nova Micro 1.0'
   provider: openrouter
@@ -10362,7 +10263,7 @@ models:
     - text->text
   metadata:
     architecture: Nova
-  updated_at: 2026-12-28 03:33:22.699280+00:00
+  updated_at: 2026-12-29 05:02:54.234930+00:00
 - model_id: amazon/nova-pro-v1
   name: 'Amazon: Nova Pro 1.0'
   provider: openrouter
@@ -10385,7 +10286,7 @@ models:
     - image->text
   metadata:
     architecture: Nova
-  updated_at: 2026-12-28 03:33:22.699287+00:00
+  updated_at: 2026-12-29 05:02:54.234936+00:00
 - model_id: openai/gpt-4o-2024-11-20
   name: 'OpenAI: GPT-4o (2024-11-20)'
   provider: openrouter
@@ -10409,7 +10310,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.699295+00:00
+  updated_at: 2026-12-29 05:02:54.234944+00:00
 - model_id: qwen/qwen-2.5-coder-32b-instruct
   name: Qwen2.5 Coder 32B Instruct
   provider: openrouter
@@ -10433,7 +10334,7 @@ models:
     - text->text
   metadata:
     architecture: Qwen
-  updated_at: 2026-12-28 03:33:22.699301+00:00
+  updated_at: 2026-12-29 05:02:54.234950+00:00
 - model_id: thedrummer/unslopnemo-12b
   name: 'TheDrummer: UnslopNemo 12B'
   provider: openrouter
@@ -10455,7 +10356,7 @@ models:
     - text->text
   metadata:
     architecture: Mistral
-  updated_at: 2026-12-28 03:33:22.699309+00:00
+  updated_at: 2026-12-29 05:02:54.234956+00:00
 - model_id: meta-llama/llama-3.2-3b-instruct
   name: 'Meta: Llama 3.2 3B Instruct'
   provider: openrouter
@@ -10479,7 +10380,7 @@ models:
     - text->text
   metadata:
     architecture: Llama3
-  updated_at: 2026-12-28 03:33:22.699315+00:00
+  updated_at: 2026-12-29 05:02:54.234966+00:00
 - model_id: qwen/qwen-2.5-72b-instruct
   name: Qwen2.5 72B Instruct
   provider: openrouter
@@ -10502,7 +10403,7 @@ models:
     - text->text
   metadata:
     architecture: Qwen
-  updated_at: 2026-12-28 03:33:22.699327+00:00
+  updated_at: 2026-12-29 05:02:54.234973+00:00
 - model_id: cohere/command-r-08-2024
   name: 'Cohere: Command R (08-2024)'
   provider: openrouter
@@ -10525,7 +10426,7 @@ models:
     - text->text
   metadata:
     architecture: Cohere
-  updated_at: 2026-12-28 03:33:22.699337+00:00
+  updated_at: 2026-12-29 05:02:54.234979+00:00
 - model_id: cohere/command-r-plus-08-2024
   name: 'Cohere: Command R+ (08-2024)'
   provider: openrouter
@@ -10548,7 +10449,7 @@ models:
     - text->text
   metadata:
     architecture: Cohere
-  updated_at: 2026-12-28 03:33:22.699343+00:00
+  updated_at: 2026-12-29 05:02:54.234984+00:00
 - model_id: sao10k/l3-lunaris-8b
   name: 'Sao10K: Llama 3 8B Lunaris'
   provider: openrouter
@@ -10571,7 +10472,7 @@ models:
     - text->text
   metadata:
     architecture: Llama3
-  updated_at: 2026-12-28 03:33:22.699349+00:00
+  updated_at: 2026-12-29 05:02:54.234992+00:00
 - model_id: openai/gpt-4o-2024-08-06
   name: 'OpenAI: GPT-4o (2024-08-06)'
   provider: openrouter
@@ -10596,7 +10497,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.699359+00:00
+  updated_at: 2026-12-29 05:02:54.234999+00:00
 - model_id: meta-llama/llama-3.1-70b-instruct
   name: 'Meta: Llama 3.1 70B Instruct'
   provider: openrouter
@@ -10619,7 +10520,7 @@ models:
     - text->text
   metadata:
     architecture: Llama3
-  updated_at: 2026-12-28 03:33:22.699364+00:00
+  updated_at: 2026-12-29 05:02:54.235006+00:00
 - model_id: meta-llama/llama-3.1-8b-instruct
   name: 'Meta: Llama 3.1 8B Instruct'
   provider: openrouter
@@ -10642,7 +10543,7 @@ models:
     - text->text
   metadata:
     architecture: Llama3
-  updated_at: 2026-12-28 03:33:22.699370+00:00
+  updated_at: 2026-12-29 05:02:54.235012+00:00
 - model_id: mistralai/mistral-nemo
   name: 'Mistral: Mistral Nemo'
   provider: openrouter
@@ -10665,7 +10566,7 @@ models:
     - text->text
   metadata:
     architecture: Mistral
-  updated_at: 2026-12-28 03:33:22.699379+00:00
+  updated_at: 2026-12-29 05:02:54.235018+00:00
 - model_id: mistralai/mistral-nemo:tee
   name: 'Mistral: Mistral Nemo (TEE)'
   provider: openrouter
@@ -10688,7 +10589,7 @@ models:
     - text->text
   metadata:
     architecture: Mistral
-  updated_at: 2026-12-28 03:33:22.699385+00:00
+  updated_at: 2026-12-29 05:02:54.235025+00:00
 - model_id: openai/gpt-4o-mini
   name: 'OpenAI: GPT-4o-mini'
   provider: openrouter
@@ -10712,7 +10613,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.699393+00:00
+  updated_at: 2026-12-29 05:02:54.235031+00:00
 - model_id: openai/gpt-4o-mini-2024-07-18
   name: 'OpenAI: GPT-4o-mini (2024-07-18)'
   provider: openrouter
@@ -10736,7 +10637,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.699411+00:00
+  updated_at: 2026-12-29 05:02:54.235037+00:00
 - model_id: google/gemma-2-27b-it
   name: 'Google: Gemma 2 27B'
   provider: openrouter
@@ -10759,7 +10660,7 @@ models:
     - text->text
   metadata:
     architecture: Gemini
-  updated_at: 2026-12-28 03:33:22.699420+00:00
+  updated_at: 2026-12-29 05:02:54.235044+00:00
 - model_id: openai/gpt-4o
   name: 'OpenAI: GPT-4o'
   provider: openrouter
@@ -10783,7 +10684,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.699426+00:00
+  updated_at: 2026-12-29 05:02:54.235053+00:00
 - model_id: openai/gpt-4o-2024-05-13
   name: 'OpenAI: GPT-4o (2024-05-13)'
   provider: openrouter
@@ -10807,7 +10708,7 @@ models:
     - file->text
   metadata:
     architecture: GPT
-  updated_at: 2026-12-28 03:33:22.699434+00:00
+  updated_at: 2026-12-29 05:02:54.235060+00:00
 - model_id: gryphe/mythomax-l2-13b
   name: MythoMax 13B
   provider: openrouter
@@ -10829,7 +10730,7 @@ models:
     - text->text
   metadata:
     architecture: Llama2
-  updated_at: 2026-12-28 03:33:22.699440+00:00
+  updated_at: 2026-12-29 05:02:54.235066+00:00
 - model_id: openrouter/auto
   name: Auto Router
   provider: openrouter
@@ -10856,7 +10757,7 @@ models:
     - image
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.699449+00:00
+  updated_at: 2026-12-29 05:02:54.235075+00:00
 - model_id: openrouter/auto-code
   name: Auto Code
   provider: openrouter
@@ -10883,7 +10784,7 @@ models:
     - image
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.699456+00:00
+  updated_at: 2026-12-29 05:02:54.235085+00:00
 - model_id: typesafe/jev-router
   name: 'TypeSafe: Jev Router'
   provider: openrouter
@@ -10909,7 +10810,7 @@ models:
     - video->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.699462+00:00
+  updated_at: 2026-12-29 05:02:54.235092+00:00
 - model_id: nvidia/switchyard
   name: 'NVIDIA: Switchyard'
   provider: openrouter
@@ -10932,7 +10833,7 @@ models:
     - text->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.699468+00:00
+  updated_at: 2026-12-29 05:02:54.235099+00:00
 - model_id: openrouter/auto-beta
   name: Auto Router (Beta)
   provider: openrouter
@@ -10959,7 +10860,7 @@ models:
     - image
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.699480+00:00
+  updated_at: 2026-12-29 05:02:54.235107+00:00
 - model_id: openrouter/fusion
   name: 'OpenRouter: Fusion'
   provider: openrouter
@@ -10982,7 +10883,7 @@ models:
     - text->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.699486+00:00
+  updated_at: 2026-12-29 05:02:54.235114+00:00
 - model_id: openrouter/pareto-code
   name: Pareto Code Router
   provider: openrouter
@@ -11005,7 +10906,7 @@ models:
     - text->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.699522+00:00
+  updated_at: 2026-12-29 05:02:54.235120+00:00
 - model_id: openrouter/free
   name: Free Models Router
   provider: openrouter
@@ -11028,7 +10929,7 @@ models:
     - image->text
   metadata:
     architecture: Router
-  updated_at: 2026-12-28 03:33:22.699529+00:00
+  updated_at: 2026-12-29 05:02:54.235126+00:00
 - model_id: claude-sonnet-5-6
   name: Claude Sonnet 5.6
   provider: anthropic
@@ -11044,7 +10945,7 @@ models:
   metadata:
     type: model
     created_at: '2026-12-21T00:00:00Z'
-  updated_at: 2026-12-28 03:33:22.858876+00:00
+  updated_at: 2026-12-29 05:02:54.403215+00:00
 - model_id: claude-opus-5-6
   name: Claude Opus 5.6
   provider: anthropic
@@ -11060,7 +10961,7 @@ models:
   metadata:
     type: model
     created_at: '2026-12-21T00:00:00Z'
-  updated_at: 2026-12-28 03:33:22.858899+00:00
+  updated_at: 2026-12-29 05:02:54.403235+00:00
 - model_id: claude-fable-5-2
   name: Claude Fable 5.2
   provider: anthropic
@@ -11076,7 +10977,7 @@ models:
   metadata:
     type: model
     created_at: '2026-11-09T18:30:00Z'
-  updated_at: 2026-12-28 03:33:22.858905+00:00
+  updated_at: 2026-12-29 05:02:54.403241+00:00
 - model_id: claude-haiku-5-5
   name: Claude Haiku 5.5
   provider: anthropic
@@ -11092,7 +10993,7 @@ models:
   metadata:
     type: model
     created_at: '2026-10-07T18:00:00Z'
-  updated_at: 2026-12-28 03:33:22.858911+00:00
+  updated_at: 2026-12-29 05:02:54.403245+00:00
 - model_id: claude-sonnet-5-5
   name: Claude Sonnet 5.5
   provider: anthropic
@@ -11108,7 +11009,7 @@ models:
   metadata:
     type: model
     created_at: '2026-09-28T00:00:00Z'
-  updated_at: 2026-12-28 03:33:22.858915+00:00
+  updated_at: 2026-12-29 05:02:54.403250+00:00
 - model_id: claude-opus-5-5
   name: Claude Opus 5.5
   provider: anthropic
@@ -11124,7 +11025,7 @@ models:
   metadata:
     type: model
     created_at: '2026-09-21T16:24:00Z'
-  updated_at: 2026-12-28 03:33:22.858920+00:00
+  updated_at: 2026-12-29 05:02:54.403254+00:00
 - model_id: claude-fable-5-1
   name: Claude Fable 5.1
   provider: anthropic
@@ -11140,7 +11041,7 @@ models:
   metadata:
     type: model
     created_at: '2026-08-28T00:00:00Z'
-  updated_at: 2026-12-28 03:33:22.858924+00:00
+  updated_at: 2026-12-29 05:02:54.403258+00:00
 - model_id: claude-opus-5
   name: Claude Opus 5
   provider: anthropic
@@ -11156,7 +11057,7 @@ models:
   metadata:
     type: model
     created_at: '2026-07-24T00:00:00Z'
-  updated_at: 2026-12-28 03:33:22.858932+00:00
+  updated_at: 2026-12-29 05:02:54.403266+00:00
 - model_id: claude-sonnet-5
   name: Claude Sonnet 5
   provider: anthropic
@@ -11172,7 +11073,7 @@ models:
   metadata:
     type: model
     created_at: '2026-06-29T00:00:00Z'
-  updated_at: 2026-12-28 03:33:22.858938+00:00
+  updated_at: 2026-12-29 05:02:54.403270+00:00
 - model_id: claude-fable-5
   name: Claude Fable 5
   provider: anthropic
@@ -11188,7 +11089,7 @@ models:
   metadata:
     type: model
     created_at: '2026-06-07T00:00:00Z'
-  updated_at: 2026-12-28 03:33:22.858946+00:00
+  updated_at: 2026-12-29 05:02:54.403277+00:00
 - model_id: claude-opus-4-8
   name: Claude Opus 4.8
   provider: anthropic
@@ -11204,7 +11105,7 @@ models:
   metadata:
     type: model
     created_at: '2026-05-28T00:00:00Z'
-  updated_at: 2026-12-28 03:33:22.858950+00:00
+  updated_at: 2026-12-29 05:02:54.403282+00:00
 - model_id: claude-opus-4-7
   name: Claude Opus 4.7
   provider: anthropic
@@ -11220,7 +11121,7 @@ models:
   metadata:
     type: model
     created_at: '2026-04-14T00:00:00Z'
-  updated_at: 2026-12-28 03:33:22.858955+00:00
+  updated_at: 2026-12-29 05:02:54.403286+00:00
 - model_id: claude-sonnet-4-6
   name: Claude Sonnet 4.6
   provider: anthropic
@@ -11236,7 +11137,7 @@ models:
   metadata:
     type: model
     created_at: '2026-02-17T00:00:00Z'
-  updated_at: 2026-12-28 03:33:22.858962+00:00
+  updated_at: 2026-12-29 05:02:54.403290+00:00
 - model_id: claude-opus-4-6
   name: Claude Opus 4.6
   provider: anthropic
@@ -11252,7 +11153,7 @@ models:
   metadata:
     type: model
     created_at: '2026-02-04T00:00:00Z'
-  updated_at: 2026-12-28 03:33:22.858966+00:00
+  updated_at: 2026-12-29 05:02:54.403294+00:00
 - model_id: claude-opus-4-5-20251101
   name: Claude Opus 4.5
   provider: anthropic
@@ -11268,7 +11169,7 @@ models:
   metadata:
     type: model
     created_at: '2025-11-24T00:00:00Z'
-  updated_at: 2026-12-28 03:33:22.858970+00:00
+  updated_at: 2026-12-29 05:02:54.403298+00:00
 - model_id: claude-haiku-4-5-20251001
   name: Claude Haiku 4.5
   provider: anthropic
@@ -11284,7 +11185,7 @@ models:
   metadata:
     type: model
     created_at: '2025-10-15T00:00:00Z'
-  updated_at: 2026-12-28 03:33:22.858975+00:00
+  updated_at: 2026-12-29 05:02:54.403301+00:00
 - model_id: gpt-live-1.2
   name: gpt-live-1.2
   provider: openai
@@ -11301,7 +11202,7 @@ models:
     object: model
     created: 1797375733
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570763+00:00
+  updated_at: 2026-12-29 05:02:55.011512+00:00
 - model_id: gpt-6.3-astra
   name: gpt-6.3-astra
   provider: openai
@@ -11318,7 +11219,7 @@ models:
     object: model
     created: 1796595975
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570786+00:00
+  updated_at: 2026-12-29 05:02:55.011534+00:00
 - model_id: gpt-6.3-astra-healthcare
   name: gpt-6.3-astra-healthcare
   provider: openai
@@ -11335,7 +11236,7 @@ models:
     object: model
     created: 1796440342
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570794+00:00
+  updated_at: 2026-12-29 05:02:55.011544+00:00
 - model_id: gpt-6-luna-healthcare
   name: gpt-6-luna-healthcare
   provider: openai
@@ -11352,7 +11253,7 @@ models:
     object: model
     created: 1795119471
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570799+00:00
+  updated_at: 2026-12-29 05:02:55.011549+00:00
 - model_id: gpt-6.1-terra-healthcare
   name: gpt-6.1-terra-healthcare
   provider: openai
@@ -11369,7 +11270,7 @@ models:
     object: model
     created: 1795119466
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570804+00:00
+  updated_at: 2026-12-29 05:02:55.011554+00:00
 - model_id: gpt-live-1.1
   name: gpt-live-1.1
   provider: openai
@@ -11386,7 +11287,7 @@ models:
     object: model
     created: 1794980943
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570810+00:00
+  updated_at: 2026-12-29 05:02:55.011558+00:00
 - model_id: gpt-6.2-sol
   name: gpt-6.2-sol
   provider: openai
@@ -11403,7 +11304,7 @@ models:
     object: model
     created: 1793642820
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570816+00:00
+  updated_at: 2026-12-29 05:02:55.011563+00:00
 - model_id: gpt-6.2-sol-healthcare
   name: gpt-6.2-sol-healthcare
   provider: openai
@@ -11420,7 +11321,7 @@ models:
     object: model
     created: 1793642076
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570826+00:00
+  updated_at: 2026-12-29 05:02:55.011573+00:00
 - model_id: gpt-6.2-astra-healthcare
   name: gpt-6.2-astra-healthcare
   provider: openai
@@ -11437,7 +11338,7 @@ models:
     object: model
     created: 1793430049
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570833+00:00
+  updated_at: 2026-12-29 05:02:55.011579+00:00
 - model_id: gpt-6.2-astra
   name: gpt-6.2-astra
   provider: openai
@@ -11454,7 +11355,7 @@ models:
     object: model
     created: 1793430042
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570839+00:00
+  updated_at: 2026-12-29 05:02:55.011584+00:00
 - model_id: gpt-image-2.6-sunburst
   name: gpt-image-2.6-sunburst
   provider: openai
@@ -11471,7 +11372,7 @@ models:
     object: model
     created: 1793222670
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570845+00:00
+  updated_at: 2026-12-29 05:02:55.011590+00:00
 - model_id: gpt-image-2.6-flare
   name: gpt-image-2.6-flare
   provider: openai
@@ -11488,7 +11389,7 @@ models:
     object: model
     created: 1793222647
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570850+00:00
+  updated_at: 2026-12-29 05:02:55.011596+00:00
 - model_id: gpt-6.1-sol-healthcare
   name: gpt-6.1-sol-healthcare
   provider: openai
@@ -11505,7 +11406,7 @@ models:
     object: model
     created: 1793049919
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570856+00:00
+  updated_at: 2026-12-29 05:02:55.011600+00:00
 - model_id: gpt-6-astra-healthcare
   name: gpt-6-astra-healthcare
   provider: openai
@@ -11522,7 +11423,7 @@ models:
     object: model
     created: 1792179292
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570861+00:00
+  updated_at: 2026-12-29 05:02:55.011605+00:00
 - model_id: gpt-6.1-terra
   name: gpt-6.1-terra
   provider: openai
@@ -11539,7 +11440,7 @@ models:
     object: model
     created: 1791908780
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570871+00:00
+  updated_at: 2026-12-29 05:02:55.011612+00:00
 - model_id: gpt-6.1-sol
   name: gpt-6.1-sol
   provider: openai
@@ -11556,7 +11457,7 @@ models:
     object: model
     created: 1790552874
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570876+00:00
+  updated_at: 2026-12-29 05:02:55.011616+00:00
 - model_id: gpt-6-luna
   name: gpt-6-luna
   provider: openai
@@ -11573,7 +11474,7 @@ models:
     object: model
     created: 1789406102
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570883+00:00
+  updated_at: 2026-12-29 05:02:55.011622+00:00
 - model_id: gpt-6-sol
   name: gpt-6-sol
   provider: openai
@@ -11590,7 +11491,7 @@ models:
     object: model
     created: 1789405937
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570888+00:00
+  updated_at: 2026-12-29 05:02:55.011626+00:00
 - model_id: gpt-live-1
   name: gpt-live-1
   provider: openai
@@ -11607,7 +11508,7 @@ models:
     object: model
     created: 1788889407
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570893+00:00
+  updated_at: 2026-12-29 05:02:55.011631+00:00
 - model_id: gpt-image-2.5-sunburst-2026-09-08
   name: gpt-image-2.5-sunburst-2026-09-08
   provider: openai
@@ -11624,7 +11525,7 @@ models:
     object: model
     created: 1788851010
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570898+00:00
+  updated_at: 2026-12-29 05:02:55.011638+00:00
 - model_id: gpt-image-2.5-flare-2026-09-08
   name: gpt-image-2.5-flare-2026-09-08
   provider: openai
@@ -11641,7 +11542,7 @@ models:
     object: model
     created: 1788851006
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570903+00:00
+  updated_at: 2026-12-29 05:02:55.011643+00:00
 - model_id: gpt-image-2.5-sunburst
   name: gpt-image-2.5-sunburst
   provider: openai
@@ -11658,7 +11559,7 @@ models:
     object: model
     created: 1788563162
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570908+00:00
+  updated_at: 2026-12-29 05:02:55.011647+00:00
 - model_id: gpt-image-2.5-flare
   name: gpt-image-2.5-flare
   provider: openai
@@ -11675,7 +11576,7 @@ models:
     object: model
     created: 1788563147
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570913+00:00
+  updated_at: 2026-12-29 05:02:55.011651+00:00
 - model_id: gpt-6-astra
   name: gpt-6-astra
   provider: openai
@@ -11692,7 +11593,7 @@ models:
     object: model
     created: 1787853604
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570918+00:00
+  updated_at: 2026-12-29 05:02:55.011655+00:00
 - model_id: gpt-live-transcribe
   name: gpt-live-transcribe
   provider: openai
@@ -11709,7 +11610,7 @@ models:
     object: model
     created: 1785168034
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570926+00:00
+  updated_at: 2026-12-29 05:02:55.011660+00:00
 - model_id: gpt-transcribe
   name: gpt-transcribe
   provider: openai
@@ -11726,7 +11627,7 @@ models:
     object: model
     created: 1785168027
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570931+00:00
+  updated_at: 2026-12-29 05:02:55.011664+00:00
 - model_id: gpt-realtime-2.1-mini
   name: gpt-realtime-2.1-mini
   provider: openai
@@ -11743,7 +11644,7 @@ models:
     object: model
     created: 1782254706
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570936+00:00
+  updated_at: 2026-12-29 05:02:55.011669+00:00
 - model_id: gpt-realtime-2.1
   name: gpt-realtime-2.1
   provider: openai
@@ -11760,7 +11661,7 @@ models:
     object: model
     created: 1782254687
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570940+00:00
+  updated_at: 2026-12-29 05:02:55.011674+00:00
 - model_id: gpt-5.6-luna
   name: gpt-5.6-luna
   provider: openai
@@ -11778,7 +11679,7 @@ models:
     object: model
     created: 1782228658
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570945+00:00
+  updated_at: 2026-12-29 05:02:55.011678+00:00
 - model_id: gpt-5.6-terra
   name: gpt-5.6-terra
   provider: openai
@@ -11796,7 +11697,7 @@ models:
     object: model
     created: 1782228459
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570949+00:00
+  updated_at: 2026-12-29 05:02:55.011682+00:00
 - model_id: gpt-5.6-sol
   name: gpt-5.6-sol
   provider: openai
@@ -11814,7 +11715,7 @@ models:
     object: model
     created: 1782228018
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570953+00:00
+  updated_at: 2026-12-29 05:02:55.011685+00:00
 - model_id: gpt-realtime-whisper
   name: gpt-realtime-whisper
   provider: openai
@@ -11831,7 +11732,7 @@ models:
     object: model
     created: 1778012060
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570958+00:00
+  updated_at: 2026-12-29 05:02:55.011690+00:00
 - model_id: gpt-realtime-2
   name: gpt-realtime-2
   provider: openai
@@ -11848,7 +11749,7 @@ models:
     object: model
     created: 1778006032
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570966+00:00
+  updated_at: 2026-12-29 05:02:55.011694+00:00
 - model_id: gpt-realtime-translate
   name: gpt-realtime-translate
   provider: openai
@@ -11865,7 +11766,7 @@ models:
     object: model
     created: 1777950216
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570971+00:00
+  updated_at: 2026-12-29 05:02:55.011699+00:00
 - model_id: chat-latest
   name: chat-latest
   provider: openai
@@ -11882,7 +11783,7 @@ models:
     object: model
     created: 1777704602
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570976+00:00
+  updated_at: 2026-12-29 05:02:55.011703+00:00
 - model_id: gpt-5.5-pro-2026-04-23
   name: gpt-5.5-pro-2026-04-23
   provider: openai
@@ -11900,7 +11801,7 @@ models:
     object: model
     created: 1776894470
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570988+00:00
+  updated_at: 2026-12-29 05:02:55.011707+00:00
 - model_id: gpt-5.5-pro
   name: gpt-5.5-pro
   provider: openai
@@ -11918,7 +11819,7 @@ models:
     object: model
     created: 1776894349
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570992+00:00
+  updated_at: 2026-12-29 05:02:55.011712+00:00
 - model_id: gpt-5.5-2026-04-23
   name: gpt-5.5-2026-04-23
   provider: openai
@@ -11936,7 +11837,7 @@ models:
     object: model
     created: 1776839241
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.570996+00:00
+  updated_at: 2026-12-29 05:02:55.011716+00:00
 - model_id: gpt-5.5
   name: gpt-5.5
   provider: openai
@@ -11954,7 +11855,7 @@ models:
     object: model
     created: 1776824847
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571000+00:00
+  updated_at: 2026-12-29 05:02:55.011720+00:00
 - model_id: gpt-image-2-2026-04-21
   name: gpt-image-2-2026-04-21
   provider: openai
@@ -11971,7 +11872,7 @@ models:
     object: model
     created: 1776399994
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571006+00:00
+  updated_at: 2026-12-29 05:02:55.011726+00:00
 - model_id: gpt-image-2
   name: gpt-image-2
   provider: openai
@@ -11988,7 +11889,7 @@ models:
     object: model
     created: 1776399795
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571011+00:00
+  updated_at: 2026-12-29 05:02:55.011731+00:00
 - model_id: gpt-5.4-mini
   name: gpt-5.4-mini
   provider: openai
@@ -12006,7 +11907,7 @@ models:
     object: model
     created: 1773451123
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571015+00:00
+  updated_at: 2026-12-29 05:02:55.011735+00:00
 - model_id: gpt-5.4-mini-2026-03-17
   name: gpt-5.4-mini-2026-03-17
   provider: openai
@@ -12024,7 +11925,7 @@ models:
     object: model
     created: 1773451076
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571019+00:00
+  updated_at: 2026-12-29 05:02:55.011739+00:00
 - model_id: gpt-5.4-nano
   name: gpt-5.4-nano
   provider: openai
@@ -12042,7 +11943,7 @@ models:
     object: model
     created: 1773450870
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571024+00:00
+  updated_at: 2026-12-29 05:02:55.011743+00:00
 - model_id: gpt-5.4-nano-2026-03-17
   name: gpt-5.4-nano-2026-03-17
   provider: openai
@@ -12060,7 +11961,7 @@ models:
     object: model
     created: 1773450837
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571028+00:00
+  updated_at: 2026-12-29 05:02:55.011747+00:00
 - model_id: gpt-5.4
   name: gpt-5.4
   provider: openai
@@ -12078,7 +11979,7 @@ models:
     object: model
     created: 1772691852
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571033+00:00
+  updated_at: 2026-12-29 05:02:55.011751+00:00
 - model_id: gpt-5.4-pro-2026-03-05
   name: gpt-5.4-pro-2026-03-05
   provider: openai
@@ -12096,7 +11997,7 @@ models:
     object: model
     created: 1772659657
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571037+00:00
+  updated_at: 2026-12-29 05:02:55.011755+00:00
 - model_id: gpt-5.4-pro
   name: gpt-5.4-pro
   provider: openai
@@ -12114,7 +12015,7 @@ models:
     object: model
     created: 1772659601
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571041+00:00
+  updated_at: 2026-12-29 05:02:55.011759+00:00
 - model_id: gpt-5.4-2026-03-05
   name: gpt-5.4-2026-03-05
   provider: openai
@@ -12132,7 +12033,7 @@ models:
     object: model
     created: 1772654062
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571046+00:00
+  updated_at: 2026-12-29 05:02:55.011763+00:00
 - model_id: gpt-audio-1.5
   name: gpt-audio-1.5
   provider: openai
@@ -12149,7 +12050,7 @@ models:
     object: model
     created: 1771550885
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571848+00:00
+  updated_at: 2026-12-29 05:02:55.012509+00:00
 - model_id: gpt-realtime-1.5
   name: gpt-realtime-1.5
   provider: openai
@@ -12166,7 +12067,7 @@ models:
     object: model
     created: 1771461469
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571854+00:00
+  updated_at: 2026-12-29 05:02:55.012515+00:00
 - model_id: gpt-5.3-codex
   name: gpt-5.3-codex
   provider: openai
@@ -12184,7 +12085,7 @@ models:
     object: model
     created: 1770537915
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571859+00:00
+  updated_at: 2026-12-29 05:02:55.012520+00:00
 - model_id: gpt-audio-mini-2025-12-15
   name: gpt-audio-mini-2025-12-15
   provider: openai
@@ -12201,7 +12102,7 @@ models:
     object: model
     created: 1765760008
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571864+00:00
+  updated_at: 2026-12-29 05:02:55.012525+00:00
 - model_id: gpt-realtime-mini-2025-12-15
   name: gpt-realtime-mini-2025-12-15
   provider: openai
@@ -12218,7 +12119,7 @@ models:
     object: model
     created: 1765612007
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571869+00:00
+  updated_at: 2026-12-29 05:02:55.012530+00:00
 - model_id: gpt-4o-mini-tts-2025-12-15
   name: gpt-4o-mini-tts-2025-12-15
   provider: openai
@@ -12235,7 +12136,7 @@ models:
     object: model
     created: 1765610837
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571877+00:00
+  updated_at: 2026-12-29 05:02:55.012534+00:00
 - model_id: gpt-4o-mini-tts-2025-03-20
   name: gpt-4o-mini-tts-2025-03-20
   provider: openai
@@ -12252,7 +12153,7 @@ models:
     object: model
     created: 1765610731
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571881+00:00
+  updated_at: 2026-12-29 05:02:55.012539+00:00
 - model_id: gpt-4o-mini-transcribe-2025-03-20
   name: gpt-4o-mini-transcribe-2025-03-20
   provider: openai
@@ -12269,7 +12170,7 @@ models:
     object: model
     created: 1765610545
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571886+00:00
+  updated_at: 2026-12-29 05:02:55.012543+00:00
 - model_id: gpt-4o-mini-transcribe-2025-12-15
   name: gpt-4o-mini-transcribe-2025-12-15
   provider: openai
@@ -12286,7 +12187,7 @@ models:
     object: model
     created: 1765610407
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571890+00:00
+  updated_at: 2026-12-29 05:02:55.012547+00:00
 - model_id: gpt-5.2-pro
   name: gpt-5.2-pro
   provider: openai
@@ -12304,7 +12205,7 @@ models:
     object: model
     created: 1765343983
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571894+00:00
+  updated_at: 2026-12-29 05:02:55.012554+00:00
 - model_id: gpt-5.2-pro-2025-12-11
   name: gpt-5.2-pro-2025-12-11
   provider: openai
@@ -12322,7 +12223,7 @@ models:
     object: model
     created: 1765343959
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571899+00:00
+  updated_at: 2026-12-29 05:02:55.012558+00:00
 - model_id: gpt-5.2
   name: gpt-5.2
   provider: openai
@@ -12340,7 +12241,7 @@ models:
     object: model
     created: 1765313051
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571903+00:00
+  updated_at: 2026-12-29 05:02:55.012563+00:00
 - model_id: gpt-5.2-2025-12-11
   name: gpt-5.2-2025-12-11
   provider: openai
@@ -12358,7 +12259,7 @@ models:
     object: model
     created: 1765313028
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571908+00:00
+  updated_at: 2026-12-29 05:02:55.012566+00:00
 - model_id: gpt-5.1
   name: gpt-5.1
   provider: openai
@@ -12376,7 +12277,7 @@ models:
     object: model
     created: 1762800673
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571912+00:00
+  updated_at: 2026-12-29 05:02:55.012570+00:00
 - model_id: gpt-5.1-2025-11-13
   name: gpt-5.1-2025-11-13
   provider: openai
@@ -12394,7 +12295,7 @@ models:
     object: model
     created: 1762800353
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571916+00:00
+  updated_at: 2026-12-29 05:02:55.012574+00:00
 - model_id: gpt-5-search-api-2025-10-14
   name: gpt-5-search-api-2025-10-14
   provider: openai
@@ -12412,7 +12313,7 @@ models:
     object: model
     created: 1760043960
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571921+00:00
+  updated_at: 2026-12-29 05:02:55.012578+00:00
 - model_id: gpt-realtime-mini
   name: gpt-realtime-mini
   provider: openai
@@ -12429,7 +12330,7 @@ models:
     object: model
     created: 1759517133
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571926+00:00
+  updated_at: 2026-12-29 05:02:55.012583+00:00
 - model_id: gpt-5-search-api
   name: gpt-5-search-api
   provider: openai
@@ -12447,7 +12348,7 @@ models:
     object: model
     created: 1759514629
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571931+00:00
+  updated_at: 2026-12-29 05:02:55.012588+00:00
 - model_id: gpt-audio-mini
   name: gpt-audio-mini
   provider: openai
@@ -12464,7 +12365,7 @@ models:
     object: model
     created: 1759512027
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571935+00:00
+  updated_at: 2026-12-29 05:02:55.012593+00:00
 - model_id: gpt-audio
   name: gpt-audio
   provider: openai
@@ -12481,7 +12382,7 @@ models:
     object: model
     created: 1756339249
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571940+00:00
+  updated_at: 2026-12-29 05:02:55.012597+00:00
 - model_id: gpt-realtime-2025-08-28
   name: gpt-realtime-2025-08-28
   provider: openai
@@ -12498,7 +12399,7 @@ models:
     object: model
     created: 1756271773
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571945+00:00
+  updated_at: 2026-12-29 05:02:55.012602+00:00
 - model_id: gpt-realtime
   name: gpt-realtime
   provider: openai
@@ -12515,7 +12416,7 @@ models:
     object: model
     created: 1756271701
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571950+00:00
+  updated_at: 2026-12-29 05:02:55.012606+00:00
 - model_id: gpt-audio-2025-08-28
   name: gpt-audio-2025-08-28
   provider: openai
@@ -12532,7 +12433,7 @@ models:
     object: model
     created: 1756256146
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571955+00:00
+  updated_at: 2026-12-29 05:02:55.012611+00:00
 - model_id: gpt-4o-transcribe-diarize
   name: gpt-4o-transcribe-diarize
   provider: openai
@@ -12549,7 +12450,7 @@ models:
     object: model
     created: 1750798887
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571960+00:00
+  updated_at: 2026-12-29 05:02:55.012615+00:00
 - model_id: gpt-4.1-mini
   name: gpt-4.1-mini
   provider: openai
@@ -12572,7 +12473,7 @@ models:
     object: model
     created: 1744318173
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571974+00:00
+  updated_at: 2026-12-29 05:02:55.012628+00:00
 - model_id: gpt-4.1-mini-2025-04-14
   name: gpt-4.1-mini-2025-04-14
   provider: openai
@@ -12589,7 +12490,7 @@ models:
     object: model
     created: 1744317547
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571980+00:00
+  updated_at: 2026-12-29 05:02:55.012633+00:00
 - model_id: gpt-4.1
   name: gpt-4.1
   provider: openai
@@ -12612,7 +12513,7 @@ models:
     object: model
     created: 1744316542
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571988+00:00
+  updated_at: 2026-12-29 05:02:55.012640+00:00
 - model_id: gpt-4.1-2025-04-14
   name: gpt-4.1-2025-04-14
   provider: openai
@@ -12629,7 +12530,7 @@ models:
     object: model
     created: 1744315746
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.571992+00:00
+  updated_at: 2026-12-29 05:02:55.012644+00:00
 - model_id: gpt-4o-mini-tts
   name: gpt-4o-mini-tts
   provider: openai
@@ -12646,7 +12547,7 @@ models:
     object: model
     created: 1742403959
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.572001+00:00
+  updated_at: 2026-12-29 05:02:55.012648+00:00
 - model_id: gpt-4o-mini-transcribe
   name: gpt-4o-mini-transcribe
   provider: openai
@@ -12663,7 +12564,7 @@ models:
     object: model
     created: 1742068596
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.572006+00:00
+  updated_at: 2026-12-29 05:02:55.012653+00:00
 - model_id: gpt-4o-transcribe
   name: gpt-4o-transcribe
   provider: openai
@@ -12680,7 +12581,7 @@ models:
     object: model
     created: 1742068463
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.572010+00:00
+  updated_at: 2026-12-29 05:02:55.012657+00:00
 - model_id: gpt-4o-2024-11-20
   name: gpt-4o-2024-11-20
   provider: openai
@@ -12703,7 +12604,7 @@ models:
     object: model
     created: 1739331543
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.572018+00:00
+  updated_at: 2026-12-29 05:02:55.012665+00:00
 - model_id: omni-moderation-2024-09-26
   name: omni-moderation-2024-09-26
   provider: openai
@@ -12720,7 +12621,7 @@ models:
     object: model
     created: 1732734466
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.572023+00:00
+  updated_at: 2026-12-29 05:02:55.012669+00:00
 - model_id: omni-moderation-latest
   name: omni-moderation-latest
   provider: openai
@@ -12737,7 +12638,7 @@ models:
     object: model
     created: 1731689265
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.572027+00:00
+  updated_at: 2026-12-29 05:02:55.012673+00:00
 - model_id: gpt-4o-2024-08-06
   name: gpt-4o-2024-08-06
   provider: openai
@@ -12760,7 +12661,7 @@ models:
     object: model
     created: 1722814719
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.572034+00:00
+  updated_at: 2026-12-29 05:02:55.012679+00:00
 - model_id: gpt-4o-mini
   name: gpt-4o-mini
   provider: openai
@@ -12783,7 +12684,7 @@ models:
     object: model
     created: 1721172741
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.572040+00:00
+  updated_at: 2026-12-29 05:02:55.012685+00:00
 - model_id: gpt-4o-mini-2024-07-18
   name: gpt-4o-mini-2024-07-18
   provider: openai
@@ -12806,7 +12707,7 @@ models:
     object: model
     created: 1721172717
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.572047+00:00
+  updated_at: 2026-12-29 05:02:55.012691+00:00
 - model_id: gpt-4o
   name: gpt-4o
   provider: openai
@@ -12829,7 +12730,7 @@ models:
     object: model
     created: 1715367049
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.572053+00:00
+  updated_at: 2026-12-29 05:02:55.012697+00:00
 - model_id: text-embedding-3-large
   name: text-embedding-3-large
   provider: openai
@@ -12851,7 +12752,7 @@ models:
     object: model
     created: 1705953180
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.572059+00:00
+  updated_at: 2026-12-29 05:02:55.012704+00:00
 - model_id: text-embedding-3-small
   name: text-embedding-3-small
   provider: openai
@@ -12873,7 +12774,7 @@ models:
     object: model
     created: 1705948997
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.572066+00:00
+  updated_at: 2026-12-29 05:02:55.012710+00:00
 - model_id: tts-1-hd-1106
   name: tts-1-hd-1106
   provider: openai
@@ -12890,7 +12791,7 @@ models:
     object: model
     created: 1699053533
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.572071+00:00
+  updated_at: 2026-12-29 05:02:55.012714+00:00
 - model_id: tts-1-1106
   name: tts-1-1106
   provider: openai
@@ -12907,7 +12808,7 @@ models:
     object: model
     created: 1699053241
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.572077+00:00
+  updated_at: 2026-12-29 05:02:55.012719+00:00
 - model_id: tts-1-hd
   name: tts-1-hd
   provider: openai
@@ -12924,7 +12825,7 @@ models:
     object: model
     created: 1699046015
     owned_by: system
-  updated_at: 2026-12-28 03:33:23.572082+00:00
+  updated_at: 2026-12-29 05:02:55.012723+00:00
 - model_id: tts-1
   name: tts-1
   provider: openai
@@ -12941,7 +12842,7 @@ models:
     object: model
     created: 1681940951
     owned_by: openai-internal
-  updated_at: 2026-12-28 03:33:23.572087+00:00
+  updated_at: 2026-12-29 05:02:55.012728+00:00
 - model_id: whisper-1
   name: whisper-1
   provider: openai
@@ -12958,7 +12859,7 @@ models:
     object: model
     created: 1677532384
     owned_by: openai-internal
-  updated_at: 2026-12-28 03:33:23.572092+00:00
+  updated_at: 2026-12-29 05:02:55.012732+00:00
 - model_id: text-embedding-ada-002
   name: text-embedding-ada-002
   provider: openai
@@ -12980,7 +12881,7 @@ models:
     object: model
     created: 1671217299
     owned_by: openai-internal
-  updated_at: 2026-12-28 03:33:23.572098+00:00
+  updated_at: 2026-12-29 05:02:55.012738+00:00
 - model_id: gemini-2.5-flash-preview-tts
   name: Gemini 2.5 Flash Preview TTS
   provider: google
@@ -13000,7 +12901,7 @@ models:
     - countTokens
     - generateContent
     version: gemini-2.5-flash-exp-tts-2025-05-19
-  updated_at: 2026-12-28 03:33:23.694529+00:00
+  updated_at: 2026-12-29 05:02:55.168627+00:00
 - model_id: gemini-2.5-pro-preview-tts
   name: Gemini 2.5 Pro Preview TTS
   provider: google
@@ -13021,7 +12922,7 @@ models:
     - generateContent
     - batchGenerateContent
     version: gemini-2.5-pro-preview-tts-2025-05-19
-  updated_at: 2026-12-28 03:33:23.694551+00:00
+  updated_at: 2026-12-29 05:02:55.168648+00:00
 - model_id: gemma-4-26b-a4b-it
   name: Gemma 4 26B A4B IT
   provider: google
@@ -13041,7 +12942,7 @@ models:
     - generateContent
     - countTokens
     version: '001'
-  updated_at: 2026-12-28 03:33:23.694558+00:00
+  updated_at: 2026-12-29 05:02:55.168653+00:00
 - model_id: gemma-4-31b-it
   name: Gemma 4 31B IT
   provider: google
@@ -13061,7 +12962,7 @@ models:
     - generateContent
     - countTokens
     version: '001'
-  updated_at: 2026-12-28 03:33:23.694564+00:00
+  updated_at: 2026-12-29 05:02:55.168658+00:00
 - model_id: gemini-flash-latest
   name: Gemini Flash Latest
   provider: google
@@ -13083,7 +12984,7 @@ models:
     - createCachedContent
     - batchGenerateContent
     version: Gemini Flash Latest
-  updated_at: 2026-12-28 03:33:23.694570+00:00
+  updated_at: 2026-12-29 05:02:55.168663+00:00
 - model_id: gemini-flash-lite-latest
   name: Gemini Flash-Lite Latest
   provider: google
@@ -13105,7 +13006,7 @@ models:
     - createCachedContent
     - batchGenerateContent
     version: Gemini Flash-Lite Latest
-  updated_at: 2026-12-28 03:33:23.694575+00:00
+  updated_at: 2026-12-29 05:02:55.168667+00:00
 - model_id: gemini-pro-latest
   name: Gemini Pro Latest
   provider: google
@@ -13127,7 +13028,7 @@ models:
     - createCachedContent
     - batchGenerateContent
     version: Gemini Pro Latest
-  updated_at: 2026-12-28 03:33:23.694580+00:00
+  updated_at: 2026-12-29 05:02:55.168671+00:00
 - model_id: gemini-2.5-pro
   name: Gemini 2.5 Pro
   provider: google
@@ -13157,7 +13058,7 @@ models:
     - createCachedContent
     - batchGenerateContent
     version: '2.5'
-  updated_at: 2026-12-28 03:33:23.694598+00:00
+  updated_at: 2026-12-29 05:02:55.168688+00:00
 - model_id: gemini-2.5-flash
   name: Gemini 2.5 Flash
   provider: google
@@ -13188,7 +13089,7 @@ models:
     - createCachedContent
     - batchGenerateContent
     version: '001'
-  updated_at: 2026-12-28 03:33:23.694608+00:00
+  updated_at: 2026-12-29 05:02:55.168696+00:00
 - model_id: gemini-2.5-flash-lite
   name: Gemini 2.5 Flash-Lite
   provider: google
@@ -13210,7 +13111,7 @@ models:
     - createCachedContent
     - batchGenerateContent
     version: '001'
-  updated_at: 2026-12-28 03:33:23.694614+00:00
+  updated_at: 2026-12-29 05:02:55.168702+00:00
 - model_id: gemini-2.5-flash-image
   name: Nano Banana
   provider: google
@@ -13231,7 +13132,7 @@ models:
     - countTokens
     - batchGenerateContent
     version: '2.0'
-  updated_at: 2026-12-28 03:33:23.694620+00:00
+  updated_at: 2026-12-29 05:02:55.168707+00:00
 - model_id: gemini-3-flash-preview
   name: Gemini 3 Flash Preview
   provider: google
@@ -13253,7 +13154,7 @@ models:
     - createCachedContent
     - batchGenerateContent
     version: 3-flash-preview-12-2025
-  updated_at: 2026-12-28 03:33:23.694625+00:00
+  updated_at: 2026-12-29 05:02:55.168712+00:00
 - model_id: gemini-3.1-pro-preview
   name: Gemini 3.1 Pro Preview
   provider: google
@@ -13275,7 +13176,7 @@ models:
     - createCachedContent
     - batchGenerateContent
     version: 3.1-pro-preview-01-2026
-  updated_at: 2026-12-28 03:33:23.694630+00:00
+  updated_at: 2026-12-29 05:02:55.168717+00:00
 - model_id: gemini-3.1-pro-preview-customtools
   name: Gemini 3.1 Pro Preview Custom Tools
   provider: google
@@ -13297,7 +13198,7 @@ models:
     - createCachedContent
     - batchGenerateContent
     version: 3.1-pro-preview-01-2026
-  updated_at: 2026-12-28 03:33:23.694635+00:00
+  updated_at: 2026-12-29 05:02:55.168721+00:00
 - model_id: gemini-3.1-flash-lite-preview
   name: Gemini 3.1 Flash Lite Preview
   provider: google
@@ -13319,7 +13220,7 @@ models:
     - createCachedContent
     - batchGenerateContent
     version: 3.1-flash-lite-preview-03-2026
-  updated_at: 2026-12-28 03:33:23.694640+00:00
+  updated_at: 2026-12-29 05:02:55.168725+00:00
 - model_id: gemini-3.1-flash-lite
   name: Gemini 3.1 Flash Lite
   provider: google
@@ -13341,7 +13242,7 @@ models:
     - createCachedContent
     - batchGenerateContent
     version: 3.1-flash-lite-05-2026
-  updated_at: 2026-12-28 03:33:23.694645+00:00
+  updated_at: 2026-12-29 05:02:55.168729+00:00
 - model_id: gemini-3-pro-image-preview
   name: Nano Banana Pro
   provider: google
@@ -13362,7 +13263,7 @@ models:
     - countTokens
     - batchGenerateContent
     version: '3.0'
-  updated_at: 2026-12-28 03:33:23.694651+00:00
+  updated_at: 2026-12-29 05:02:55.168733+00:00
 - model_id: gemini-3-pro-image
   name: Nano Banana Pro
   provider: google
@@ -13383,7 +13284,7 @@ models:
     - countTokens
     - batchGenerateContent
     version: '3.0'
-  updated_at: 2026-12-28 03:33:23.694655+00:00
+  updated_at: 2026-12-29 05:02:55.168738+00:00
 - model_id: nano-banana-pro-preview
   name: Nano Banana Pro
   provider: google
@@ -13404,7 +13305,7 @@ models:
     - countTokens
     - batchGenerateContent
     version: '3.0'
-  updated_at: 2026-12-28 03:33:23.694661+00:00
+  updated_at: 2026-12-29 05:02:55.168742+00:00
 - model_id: gemini-3.1-flash-image-preview
   name: Nano Banana 2
   provider: google
@@ -13425,7 +13326,7 @@ models:
     - countTokens
     - batchGenerateContent
     version: '3.0'
-  updated_at: 2026-12-28 03:33:23.694665+00:00
+  updated_at: 2026-12-29 05:02:55.168746+00:00
 - model_id: gemini-3.1-flash-image
   name: Nano Banana 2
   provider: google
@@ -13446,7 +13347,7 @@ models:
     - countTokens
     - batchGenerateContent
     version: '3.0'
-  updated_at: 2026-12-28 03:33:23.694670+00:00
+  updated_at: 2026-12-29 05:02:55.168750+00:00
 - model_id: gemini-3.1-flash-lite-image
   name: Nano Banana 2 Lite
   provider: google
@@ -13467,7 +13368,7 @@ models:
     - countTokens
     - batchGenerateContent
     version: '3.0'
-  updated_at: 2026-12-28 03:33:23.694675+00:00
+  updated_at: 2026-12-29 05:02:55.168754+00:00
 - model_id: gemini-nano-banana-2.1
   name: Nano Banana 2.1
   provider: google
@@ -13488,7 +13389,7 @@ models:
     - countTokens
     - batchGenerateContent
     version: '3.0'
-  updated_at: 2026-12-28 03:33:23.694679+00:00
+  updated_at: 2026-12-29 05:02:55.168770+00:00
 - model_id: gemini-nano-banana-3
   name: Nano Banana 3
   provider: google
@@ -13509,7 +13410,7 @@ models:
     - countTokens
     - batchGenerateContent
     version: '3.0'
-  updated_at: 2026-12-28 03:33:23.694684+00:00
+  updated_at: 2026-12-29 05:02:55.168775+00:00
 - model_id: gemini-3.5-flash
   name: Gemini 3.5 Flash
   provider: google
@@ -13531,7 +13432,7 @@ models:
     - createCachedContent
     - batchGenerateContent
     version: 3.5-flash-05-2026
-  updated_at: 2026-12-28 03:33:23.694689+00:00
+  updated_at: 2026-12-29 05:02:55.168779+00:00
 - model_id: gemini-3.5-flash-lite
   name: Gemini 3.5 Flash Lite
   provider: google
@@ -13553,7 +13454,7 @@ models:
     - createCachedContent
     - batchGenerateContent
     version: 3.5-flash-lite-07-2026
-  updated_at: 2026-12-28 03:33:23.694694+00:00
+  updated_at: 2026-12-29 05:02:55.168789+00:00
 - model_id: gemini-omni-flash-preview
   name: Gemini Omni Flash Preview
   provider: google
@@ -13573,7 +13474,7 @@ models:
     - generateContent
     - countTokens
     version: '001'
-  updated_at: 2026-12-28 03:33:23.694698+00:00
+  updated_at: 2026-12-29 05:02:55.168792+00:00
 - model_id: gemini-omni-1.1-flash
   name: Gemini Omni 1.1 Flash
   provider: google
@@ -13593,7 +13494,7 @@ models:
     - generateContent
     - countTokens
     version: '001'
-  updated_at: 2026-12-28 03:33:23.694703+00:00
+  updated_at: 2026-12-29 05:02:55.168797+00:00
 - model_id: gemini-omni-1.2-flash
   name: Gemini Omni 1.2 Flash
   provider: google
@@ -13613,7 +13514,7 @@ models:
     - generateContent
     - countTokens
     version: '001'
-  updated_at: 2026-12-28 03:33:23.694708+00:00
+  updated_at: 2026-12-29 05:02:55.168801+00:00
 - model_id: gemini-3.5-transcribe
   name: Gemini 3.5 Transcribe
   provider: google
@@ -13633,7 +13534,7 @@ models:
     - generateContent
     - countTokens
     version: 3.5-transcribe-08-2026
-  updated_at: 2026-12-28 03:33:23.694806+00:00
+  updated_at: 2026-12-29 05:02:55.168900+00:00
 - model_id: gemini-3.6-flash
   name: Gemini 3.6 Flash
   provider: google
@@ -13655,7 +13556,7 @@ models:
     - createCachedContent
     - batchGenerateContent
     version: 3.6-flash-07-2026
-  updated_at: 2026-12-28 03:33:23.694812+00:00
+  updated_at: 2026-12-29 05:02:55.168905+00:00
 - model_id: gemini-3.7-flash
   name: Gemini 3.7 Flash
   provider: google
@@ -13677,7 +13578,7 @@ models:
     - createCachedContent
     - batchGenerateContent
     version: 3.7-flash-08-2026
-  updated_at: 2026-12-28 03:33:23.694816+00:00
+  updated_at: 2026-12-29 05:02:55.168909+00:00
 - model_id: gemini-3.8-flash
   name: Gemini 3.8 Flash
   provider: google
@@ -13699,7 +13600,7 @@ models:
     - createCachedContent
     - batchGenerateContent
     version: '3.0'
-  updated_at: 2026-12-28 03:33:23.694820+00:00
+  updated_at: 2026-12-29 05:02:55.168914+00:00
 - model_id: gemini-4-argon
   name: Gemini 4 Argon
   provider: google
@@ -13720,7 +13621,7 @@ models:
     - countTokens
     - batchGenerateContent
     version: '3.0'
-  updated_at: 2026-12-28 03:33:23.694826+00:00
+  updated_at: 2026-12-29 05:02:55.168919+00:00
 - model_id: gemini-4-carbon
   name: Gemini 4 Carbon
   provider: google
@@ -13741,7 +13642,7 @@ models:
     - countTokens
     - batchGenerateContent
     version: '3.0'
-  updated_at: 2026-12-28 03:33:23.694830+00:00
+  updated_at: 2026-12-29 05:02:55.168922+00:00
 - model_id: gemini-4-hydrogen
   name: Gemini 4 Hydrogen
   provider: google
@@ -13762,7 +13663,7 @@ models:
     - countTokens
     - batchGenerateContent
     version: '3.0'
-  updated_at: 2026-12-28 03:33:23.694834+00:00
+  updated_at: 2026-12-29 05:02:55.168926+00:00
 - model_id: gemini-4-neon
   name: Gemini 4 Neon
   provider: google
@@ -13783,7 +13684,7 @@ models:
     - countTokens
     - batchGenerateContent
     version: '3.0'
-  updated_at: 2026-12-28 03:33:23.694839+00:00
+  updated_at: 2026-12-29 05:02:55.168930+00:00
 - model_id: gemini-helium
   name: Gemini Helium
   provider: google
@@ -13804,7 +13705,7 @@ models:
     - countTokens
     - batchGenerateContent
     version: '3.0'
-  updated_at: 2026-12-28 03:33:23.694843+00:00
+  updated_at: 2026-12-29 05:02:55.168935+00:00
 - model_id: gemini-4-helium
   name: Gemini 4 Helium
   provider: google
@@ -13825,7 +13726,7 @@ models:
     - countTokens
     - batchGenerateContent
     version: '3.0'
-  updated_at: 2026-12-28 03:33:23.694848+00:00
+  updated_at: 2026-12-29 05:02:55.168939+00:00
 - model_id: lyria-3-clip-preview
   name: Lyria 3 Clip Preview
   provider: google
@@ -13845,7 +13746,7 @@ models:
     - generateContent
     - countTokens
     version: lyria-3-clip-preview
-  updated_at: 2026-12-28 03:33:23.694852+00:00
+  updated_at: 2026-12-29 05:02:55.168943+00:00
 - model_id: lyria-3-pro-preview
   name: Lyria 3 Pro Preview
   provider: google
@@ -13865,7 +13766,7 @@ models:
     - generateContent
     - countTokens
     version: lyria-3-pro-preview
-  updated_at: 2026-12-28 03:33:23.694856+00:00
+  updated_at: 2026-12-29 05:02:55.168948+00:00
 - model_id: lyria-3.5
   name: Lyria 3.5
   provider: google
@@ -13885,7 +13786,7 @@ models:
     - generateContent
     - countTokens
     version: '3.5'
-  updated_at: 2026-12-28 03:33:23.694861+00:00
+  updated_at: 2026-12-29 05:02:55.168952+00:00
 - model_id: lyria-4
   name: Lyria 4
   provider: google
@@ -13905,7 +13806,7 @@ models:
     - generateContent
     - countTokens
     version: '4.0'
-  updated_at: 2026-12-28 03:33:23.694865+00:00
+  updated_at: 2026-12-29 05:02:55.168956+00:00
 - model_id: gemini-3.1-flash-tts-preview
   name: Gemini 3.1 Flash TTS Preview
   provider: google
@@ -13926,7 +13827,7 @@ models:
     - countTokens
     - batchGenerateContent
     version: 3.1-flash-tts-preview
-  updated_at: 2026-12-28 03:33:23.694870+00:00
+  updated_at: 2026-12-29 05:02:55.168959+00:00
 - model_id: gemini-3.8-flash-tts
   name: Gemini 3.8 Flash TTS
   provider: google
@@ -13947,7 +13848,7 @@ models:
     - countTokens
     - batchGenerateContent
     version: 3.8-flash-tts
-  updated_at: 2026-12-28 03:33:23.694874+00:00
+  updated_at: 2026-12-29 05:02:55.168963+00:00
 - model_id: gemini-3.8-flash-lite-tts
   name: Gemini 3.8 Flash Lite TTS
   provider: google
@@ -13968,7 +13869,7 @@ models:
     - countTokens
     - batchGenerateContent
     version: 3.8-flash-lite-tts
-  updated_at: 2026-12-28 03:33:23.694879+00:00
+  updated_at: 2026-12-29 05:02:55.168967+00:00
 - model_id: gemini-robotics-er-2-preview
   name: Gemini Robotics-ER 2 Preview
   provider: google
@@ -13990,7 +13891,7 @@ models:
     - createCachedContent
     - batchGenerateContent
     version: 2-preview
-  updated_at: 2026-12-28 03:33:23.694884+00:00
+  updated_at: 2026-12-29 05:02:55.168971+00:00
 - model_id: gemini-2.5-computer-use-preview-10-2025
   name: Gemini 2.5 Computer Use Preview 10-2025
   provider: google
@@ -14010,7 +13911,7 @@ models:
     - generateContent
     - countTokens
     version: Gemini 2.5 Computer Use Preview 10-2025
-  updated_at: 2026-12-28 03:33:23.694889+00:00
+  updated_at: 2026-12-29 05:02:55.168975+00:00
 - model_id: gemini-transcribe-1
   name: Gemini Transcribe 1
   provider: google
@@ -14030,7 +13931,7 @@ models:
     - generateContent
     - countTokens
     version: gemini-transcribe-1
-  updated_at: 2026-12-28 03:33:23.694893+00:00
+  updated_at: 2026-12-29 05:02:55.168978+00:00
 - model_id: antigravity-preview-05-2026
   name: Antigravity Agent Preview
   provider: google
@@ -14050,7 +13951,7 @@ models:
     - generateContent
     - countTokens
     version: '0.1'
-  updated_at: 2026-12-28 03:33:23.694898+00:00
+  updated_at: 2026-12-29 05:02:55.168982+00:00
 - model_id: antigravity-preview-09-2026
   name: Antigravity Agent Preview
   provider: google
@@ -14070,7 +13971,7 @@ models:
     - generateContent
     - countTokens
     version: '0.1'
-  updated_at: 2026-12-28 03:33:23.774442+00:00
+  updated_at: 2026-12-29 05:02:55.275513+00:00
 - model_id: antigravity-preview-latest
   name: Antigravity Agent Preview Latest
   provider: google
@@ -14090,7 +13991,7 @@ models:
     - generateContent
     - countTokens
     version: Antigravity Agent Preview Latest
-  updated_at: 2026-12-28 03:33:23.774461+00:00
+  updated_at: 2026-12-29 05:02:55.275535+00:00
 - model_id: deep-research-max-preview-04-2026
   name: Deep Research Max Preview (Apr-21-2026)
   provider: google
@@ -14110,7 +14011,7 @@ models:
     - generateContent
     - countTokens
     version: deepthink-exp-05-20
-  updated_at: 2026-12-28 03:33:23.774466+00:00
+  updated_at: 2026-12-29 05:02:55.275540+00:00
 - model_id: deep-research-preview-04-2026
   name: Deep Research Preview (Apr-21-2026)
   provider: google
@@ -14130,7 +14031,7 @@ models:
     - generateContent
     - countTokens
     version: deepthink-exp-05-20
-  updated_at: 2026-12-28 03:33:23.774471+00:00
+  updated_at: 2026-12-29 05:02:55.275544+00:00
 - model_id: gemini-embedding-001
   name: Gemini Embedding 001
   provider: google
@@ -14152,7 +14053,7 @@ models:
     - countTokens
     - asyncBatchEmbedContent
     version: '001'
-  updated_at: 2026-12-28 03:33:23.774476+00:00
+  updated_at: 2026-12-29 05:02:55.275549+00:00
 - model_id: gemini-embedding-2-preview
   name: Gemini Embedding 2 Preview
   provider: google
@@ -14174,7 +14075,7 @@ models:
     - countTokens
     - asyncBatchEmbedContent
     version: '2'
-  updated_at: 2026-12-28 03:33:23.774480+00:00
+  updated_at: 2026-12-29 05:02:55.275554+00:00
 - model_id: gemini-embedding-2
   name: Gemini Embedding 2
   provider: google
@@ -14196,7 +14097,7 @@ models:
     - countTokens
     - asyncBatchEmbedContent
     version: '2'
-  updated_at: 2026-12-28 03:33:23.774484+00:00
+  updated_at: 2026-12-29 05:02:55.275558+00:00
 - model_id: aqa
   name: Model that performs Attributed Question Answering.
   provider: google
@@ -14216,7 +14117,7 @@ models:
     supported_methods:
     - generateAnswer
     version: '001'
-  updated_at: 2026-12-28 03:33:23.774488+00:00
+  updated_at: 2026-12-29 05:02:55.275562+00:00
 - model_id: gemini-3.5-transcribe-live
   name: Gemini 3.5 Transcribe Live
   provider: google
@@ -14235,7 +14136,7 @@ models:
     supported_methods:
     - bidiGenerateContent
     version: 3.5-transcribe-live-08-2026
-  updated_at: 2026-12-28 03:33:23.774493+00:00
+  updated_at: 2026-12-29 05:02:55.275566+00:00
 - model_id: gemini-2.5-flash-native-audio-latest
   name: Gemini 2.5 Flash Native Audio Latest
   provider: google
@@ -14255,7 +14156,7 @@ models:
     - countTokens
     - bidiGenerateContent
     version: Gemini 2.5 Flash Native Audio Latest
-  updated_at: 2026-12-28 03:33:23.774497+00:00
+  updated_at: 2026-12-29 05:02:55.275570+00:00
 - model_id: gemini-2.5-flash-native-audio-preview-09-2025
   name: Gemini 2.5 Flash Native Audio Preview 09-2025
   provider: google
@@ -14275,7 +14176,7 @@ models:
     - countTokens
     - bidiGenerateContent
     version: gemini-2.5-flash-preview-native-audio-dialog-2025-05-19
-  updated_at: 2026-12-28 03:33:23.774502+00:00
+  updated_at: 2026-12-29 05:02:55.275574+00:00
 - model_id: gemini-2.5-flash-native-audio-preview-12-2025
   name: Gemini 2.5 Flash Native Audio Preview 12-2025
   provider: google
@@ -14295,7 +14196,7 @@ models:
     - countTokens
     - bidiGenerateContent
     version: 12-2025
-  updated_at: 2026-12-28 03:33:23.774506+00:00
+  updated_at: 2026-12-29 05:02:55.275578+00:00
 - model_id: gemini-3.1-flash-live-preview
   name: Gemini 3.1 Flash Live Preview
   provider: google
@@ -14314,7 +14215,7 @@ models:
     supported_methods:
     - bidiGenerateContent
     version: 3.1-flash-live-03-2026
-  updated_at: 2026-12-28 03:33:23.774511+00:00
+  updated_at: 2026-12-29 05:02:55.275583+00:00
 - model_id: gemini-3.8-live
   name: Gemini 3.8 Live
   provider: google
@@ -14333,7 +14234,7 @@ models:
     supported_methods:
     - bidiGenerateContent
     version: 3.1-flash-live-03-2026
-  updated_at: 2026-12-28 03:33:23.774516+00:00
+  updated_at: 2026-12-29 05:02:55.275587+00:00
 - model_id: gemini-3.8-live-extended-thinking
   name: Gemini 3.8 Live Extended Thinking
   provider: google
@@ -14352,7 +14253,7 @@ models:
     supported_methods:
     - bidiGenerateContent
     version: 3.1-flash-live-03-2026
-  updated_at: 2026-12-28 03:33:23.774521+00:00
+  updated_at: 2026-12-29 05:02:55.275591+00:00
 - model_id: gemini-4-live
   name: Gemini 4 Live
   provider: google
@@ -14371,7 +14272,7 @@ models:
     supported_methods:
     - bidiGenerateContent
     version: 3.1-flash-live-03-2026
-  updated_at: 2026-12-28 03:33:23.774526+00:00
+  updated_at: 2026-12-29 05:02:55.275596+00:00
 - model_id: gemini-live-1
   name: Gemini Live 1
   provider: google
@@ -14389,7 +14290,7 @@ models:
     output_token_limit: 65536
     supported_methods: []
     version: gemini-live-1
-  updated_at: 2026-12-28 03:33:23.774531+00:00
+  updated_at: 2026-12-29 05:02:55.275600+00:00
 - model_id: gemini-live-duplex-1
   name: Gemini Live Duplex 1
   provider: google
@@ -14407,7 +14308,7 @@ models:
     output_token_limit: 65536
     supported_methods: []
     version: gemini-live-duplex-1
-  updated_at: 2026-12-28 03:33:23.774535+00:00
+  updated_at: 2026-12-29 05:02:55.275604+00:00
 - model_id: genie-4
   name: Genie 4
   provider: google
@@ -14425,7 +14326,7 @@ models:
     output_token_limit: 65536
     supported_methods: []
     version: '001'
-  updated_at: 2026-12-28 03:33:23.774540+00:00
+  updated_at: 2026-12-29 05:02:55.275608+00:00
 - model_id: gemini-robotics-er-2-streaming-preview
   name: Gemini Robotics-ER 2 Streaming Preview
   provider: google
@@ -14444,7 +14345,7 @@ models:
     supported_methods:
     - bidiGenerateContent
     version: 2-streaming-preview
-  updated_at: 2026-12-28 03:33:23.774546+00:00
+  updated_at: 2026-12-29 05:02:55.275612+00:00
 - model_id: gemini-3.5-live-translate-preview
   name: Gemini 3.5 Live Translate Preview
   provider: google
@@ -14463,7 +14364,7 @@ models:
     supported_methods:
     - bidiGenerateContent
     version: 3.5-live-translate-06-2026
-  updated_at: 2026-12-28 03:33:23.774551+00:00
+  updated_at: 2026-12-29 05:02:55.275617+00:00
 - model_id: gemini-4-live-translate
   name: Gemini 4 Live Translate
   provider: google
@@ -14482,7 +14383,7 @@ models:
     supported_methods:
     - bidiGenerateContent
     version: gemini-4-live-translate
-  updated_at: 2026-12-28 03:33:23.774555+00:00
+  updated_at: 2026-12-29 05:02:55.275621+00:00
 - model_id: gemini-transcribe-live-1
   name: Gemini Transcribe Live 1
   provider: google
@@ -14501,7 +14402,7 @@ models:
     supported_methods:
     - bidiGenerateContent
     version: gemini-transcribe-live-1
-  updated_at: 2026-12-28 03:33:23.774560+00:00
+  updated_at: 2026-12-29 05:02:55.275625+00:00
 - model_id: gemini-decision-1
   name: Gemini Decision 1
   provider: google
@@ -14520,7 +14421,7 @@ models:
     supported_methods:
     - createDecision
     version: gemini-decision-1
-  updated_at: 2026-12-28 03:33:23.774564+00:00
+  updated_at: 2026-12-29 05:02:55.275629+00:00
 - model_id: gemini-decision-2
   name: Gemini Decision 2
   provider: google
@@ -14539,22 +14440,22 @@ models:
     supported_methods:
     - createDecision
     version: gemini-decision-2
-  updated_at: 2026-12-28 03:33:23.774569+00:00
+  updated_at: 2026-12-29 05:02:55.275633+00:00
 providers:
   openrouter:
     name: openrouter
-    model_count: 464
-    last_updated: 2026-12-28 03:33:23.775702+00:00
+    model_count: 460
+    last_updated: 2026-12-29 05:02:55.276569+00:00
   anthropic:
     name: anthropic
     model_count: 16
-    last_updated: 2026-12-28 03:33:23.775736+00:00
+    last_updated: 2026-12-29 05:02:55.276594+00:00
   openai:
     name: openai
     model_count: 95
-    last_updated: 2026-12-28 03:33:23.775900+00:00
+    last_updated: 2026-12-29 05:02:55.276718+00:00
   google:
     name: google
     model_count: 75
-    last_updated: 2026-12-28 03:33:23.776017+00:00
-last_updated: 2026-12-28 03:33:23.776017+00:00
+    last_updated: 2026-12-29 05:02:55.276823+00:00
+last_updated: 2026-12-29 05:02:55.276823+00:00
