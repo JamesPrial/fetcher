@@ -1,6 +1,33 @@
 {
   "models": [
     {
+      "model_id": "river/river-1-base",
+      "name": "River: River-1 Base",
+      "provider": "openrouter",
+      "description": "River-1 Base is a pretrained base model, not a chat or instruction-tuned model. It predicts the continuation of raw text or code, so it won't reliably answer questions or follow...",
+      "context_length": 1048576,
+      "pricing": {
+        "prompt": 5e-07,
+        "completion": 2.5e-06,
+        "image": null,
+        "request": null,
+        "currency": "USD"
+      },
+      "capabilities": {
+        "supports_vision": false,
+        "supports_function_calling": false,
+        "supports_streaming": true,
+        "modalities": [
+          "text",
+          "text->text"
+        ]
+      },
+      "metadata": {
+        "architecture": "Other"
+      },
+      "updated_at": "2027-01-02 03:48:48.622938+00:00"
+    },
+    {
       "model_id": "moonshotai/kimi-k3.2-flash",
       "name": "MoonshotAI: Kimi K3.2 Flash",
       "provider": "openrouter",
@@ -26,7 +53,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394374+00:00"
+      "updated_at": "2027-01-02 03:48:48.622963+00:00"
     },
     {
       "model_id": "tencent/hy4.1-flash",
@@ -53,7 +80,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394397+00:00"
+      "updated_at": "2027-01-02 03:48:48.622972+00:00"
     },
     {
       "model_id": "tencent/hy4.1-flash:tee",
@@ -80,7 +107,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394408+00:00"
+      "updated_at": "2027-01-02 03:48:48.622979+00:00"
     },
     {
       "model_id": "anthropic/claude-opus-5.6",
@@ -108,7 +135,7 @@
       "metadata": {
         "architecture": "Claude"
       },
-      "updated_at": "2027-01-01 04:14:06.394417+00:00"
+      "updated_at": "2027-01-02 03:48:48.622987+00:00"
     },
     {
       "model_id": "anthropic/claude-opus-5.6:batch",
@@ -136,7 +163,7 @@
       "metadata": {
         "architecture": "Claude"
       },
-      "updated_at": "2027-01-01 04:14:06.394424+00:00"
+      "updated_at": "2027-01-02 03:48:48.622993+00:00"
     },
     {
       "model_id": "anthropic/claude-sonnet-5.6",
@@ -164,7 +191,7 @@
       "metadata": {
         "architecture": "Claude"
       },
-      "updated_at": "2027-01-01 04:14:06.394429+00:00"
+      "updated_at": "2027-01-02 03:48:48.622999+00:00"
     },
     {
       "model_id": "anthropic/claude-sonnet-5.6:batch",
@@ -192,7 +219,7 @@
       "metadata": {
         "architecture": "Claude"
       },
-      "updated_at": "2027-01-01 04:14:06.394443+00:00"
+      "updated_at": "2027-01-02 03:48:48.623011+00:00"
     },
     {
       "model_id": "subquadratic/subq-savant-1.5",
@@ -220,7 +247,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394453+00:00"
+      "updated_at": "2027-01-02 03:48:48.623039+00:00"
     },
     {
       "model_id": "prime-intellect/intellect-4",
@@ -247,7 +274,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394460+00:00"
+      "updated_at": "2027-01-02 03:48:48.623047+00:00"
     },
     {
       "model_id": "prime-intellect/intellect-4:free",
@@ -274,7 +301,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394466+00:00"
+      "updated_at": "2027-01-02 03:48:48.623055+00:00"
     },
     {
       "model_id": "meta/muse-glimmer-1.5",
@@ -302,7 +329,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394496+00:00"
+      "updated_at": "2027-01-02 03:48:48.623065+00:00"
     },
     {
       "model_id": "meta/muse-glimmer-1.5:tee",
@@ -330,7 +357,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394502+00:00"
+      "updated_at": "2027-01-02 03:48:48.623070+00:00"
     },
     {
       "model_id": "~google/gemini-helium-latest",
@@ -360,7 +387,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.394510+00:00"
+      "updated_at": "2027-01-02 03:48:48.623075+00:00"
     },
     {
       "model_id": "google/gemini-helium",
@@ -390,7 +417,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.394516+00:00"
+      "updated_at": "2027-01-02 03:48:48.623080+00:00"
     },
     {
       "model_id": "google/gemini-helium:batch",
@@ -420,7 +447,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.394521+00:00"
+      "updated_at": "2027-01-02 03:48:48.623086+00:00"
     },
     {
       "model_id": "mistralai/mistral-5-flash",
@@ -447,7 +474,7 @@
       "metadata": {
         "architecture": "Mistral"
       },
-      "updated_at": "2027-01-01 04:14:06.394528+00:00"
+      "updated_at": "2027-01-02 03:48:48.623092+00:00"
     },
     {
       "model_id": "mistralai/mistral-5-nano",
@@ -474,7 +501,7 @@
       "metadata": {
         "architecture": "Mistral"
       },
-      "updated_at": "2027-01-01 04:14:06.394534+00:00"
+      "updated_at": "2027-01-02 03:48:48.623098+00:00"
     },
     {
       "model_id": "nex-agi/nex-ic",
@@ -501,7 +528,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394540+00:00"
+      "updated_at": "2027-01-02 03:48:48.623104+00:00"
     },
     {
       "model_id": "google/lyria-4",
@@ -529,7 +556,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394546+00:00"
+      "updated_at": "2027-01-02 03:48:48.623110+00:00"
     },
     {
       "model_id": "juice/juice-1",
@@ -556,7 +583,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394551+00:00"
+      "updated_at": "2027-01-02 03:48:48.623115+00:00"
     },
     {
       "model_id": "scaledown/toolcall-fast",
@@ -583,7 +610,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394556+00:00"
+      "updated_at": "2027-01-02 03:48:48.623119+00:00"
     },
     {
       "model_id": "deepseek/deepseek-v4.1-flash-1214",
@@ -592,8 +619,8 @@
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "context_length": 1048576,
       "pricing": {
-        "prompt": 2.25e-08,
-        "completion": 9e-08,
+        "prompt": 3e-08,
+        "completion": 1.2e-07,
         "image": null,
         "request": null,
         "currency": "USD"
@@ -610,7 +637,7 @@
       "metadata": {
         "architecture": "DeepSeek"
       },
-      "updated_at": "2027-01-01 04:14:06.394560+00:00"
+      "updated_at": "2027-01-02 03:48:48.623125+00:00"
     },
     {
       "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
@@ -637,7 +664,7 @@
       "metadata": {
         "architecture": "DeepSeek"
       },
-      "updated_at": "2027-01-01 04:14:06.394566+00:00"
+      "updated_at": "2027-01-02 03:48:48.623131+00:00"
     },
     {
       "model_id": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -664,7 +691,7 @@
       "metadata": {
         "architecture": "DeepSeek"
       },
-      "updated_at": "2027-01-01 04:14:06.394573+00:00"
+      "updated_at": "2027-01-02 03:48:48.623135+00:00"
     },
     {
       "model_id": "openai/gpt-6.3-astra",
@@ -693,7 +720,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.394578+00:00"
+      "updated_at": "2027-01-02 03:48:48.623140+00:00"
     },
     {
       "model_id": "openai/gpt-6.3-astra:batch",
@@ -722,7 +749,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.394582+00:00"
+      "updated_at": "2027-01-02 03:48:48.623149+00:00"
     },
     {
       "model_id": "google/gemini-nano-banana-3",
@@ -750,7 +777,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.394590+00:00"
+      "updated_at": "2027-01-02 03:48:48.623155+00:00"
     },
     {
       "model_id": "google/gemini-nano-banana-3:batch",
@@ -778,7 +805,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.394596+00:00"
+      "updated_at": "2027-01-02 03:48:48.623162+00:00"
     },
     {
       "model_id": "meta/muse-ember-1.1",
@@ -808,7 +835,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394602+00:00"
+      "updated_at": "2027-01-02 03:48:48.623167+00:00"
     },
     {
       "model_id": "qwen/qwen4-35b-a3b",
@@ -836,7 +863,7 @@
       "metadata": {
         "architecture": "Qwen"
       },
-      "updated_at": "2027-01-01 04:14:06.394606+00:00"
+      "updated_at": "2027-01-02 03:48:48.623173+00:00"
     },
     {
       "model_id": "qwen/qwen4-35b-a3b:batch",
@@ -864,7 +891,7 @@
       "metadata": {
         "architecture": "Qwen"
       },
-      "updated_at": "2027-01-01 04:14:06.394613+00:00"
+      "updated_at": "2027-01-02 03:48:48.623177+00:00"
     },
     {
       "model_id": "qwen/qwen4-35b-a3b:tee",
@@ -892,7 +919,7 @@
       "metadata": {
         "architecture": "Qwen"
       },
-      "updated_at": "2027-01-01 04:14:06.394618+00:00"
+      "updated_at": "2027-01-02 03:48:48.623181+00:00"
     },
     {
       "model_id": "minimax/minimax-m4",
@@ -920,7 +947,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394622+00:00"
+      "updated_at": "2027-01-02 03:48:48.623186+00:00"
     },
     {
       "model_id": "~recursive/flint-latest:free",
@@ -947,7 +974,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.394626+00:00"
+      "updated_at": "2027-01-02 03:48:48.623193+00:00"
     },
     {
       "model_id": "recursive/flint-v1.1:free",
@@ -974,7 +1001,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394639+00:00"
+      "updated_at": "2027-01-02 03:48:48.623197+00:00"
     },
     {
       "model_id": "z-ai/glm-5.4",
@@ -1002,7 +1029,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394643+00:00"
+      "updated_at": "2027-01-02 03:48:48.623202+00:00"
     },
     {
       "model_id": "z-ai/glm-5.4:tee",
@@ -1030,7 +1057,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394647+00:00"
+      "updated_at": "2027-01-02 03:48:48.623205+00:00"
     },
     {
       "model_id": "amazon/ergo-1.0",
@@ -1057,7 +1084,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394651+00:00"
+      "updated_at": "2027-01-02 03:48:48.623211+00:00"
     },
     {
       "model_id": "amazon/ergo-1.0:batch",
@@ -1066,8 +1093,8 @@
       "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
       "context_length": 1048576,
       "pricing": {
-        "prompt": 4.4e-07,
-        "completion": 1.317e-06,
+        "prompt": 4.09e-07,
+        "completion": 1.226e-06,
         "image": null,
         "request": null,
         "currency": "USD"
@@ -1084,7 +1111,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394657+00:00"
+      "updated_at": "2027-01-02 03:48:48.623217+00:00"
     },
     {
       "model_id": "amazon/ergo-1.0:tee",
@@ -1111,7 +1138,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394661+00:00"
+      "updated_at": "2027-01-02 03:48:48.623222+00:00"
     },
     {
       "model_id": "scaledown/toolcall:free",
@@ -1138,7 +1165,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394666+00:00"
+      "updated_at": "2027-01-02 03:48:48.623226+00:00"
     },
     {
       "model_id": "~google/gemini-carbon-latest",
@@ -1168,7 +1195,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.394671+00:00"
+      "updated_at": "2027-01-02 03:48:48.623232+00:00"
     },
     {
       "model_id": "~google/gemini-neon-latest",
@@ -1198,7 +1225,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.394679+00:00"
+      "updated_at": "2027-01-02 03:48:48.623240+00:00"
     },
     {
       "model_id": "~moonshotai/kimi-pro-latest",
@@ -1226,7 +1253,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.394683+00:00"
+      "updated_at": "2027-01-02 03:48:48.623244+00:00"
     },
     {
       "model_id": "~moonshotai/kimi-pro-latest:tee",
@@ -1254,7 +1281,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.394689+00:00"
+      "updated_at": "2027-01-02 03:48:48.623250+00:00"
     },
     {
       "model_id": "stepfun/step-5",
@@ -1282,7 +1309,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394694+00:00"
+      "updated_at": "2027-01-02 03:48:48.623257+00:00"
     },
     {
       "model_id": "inclusionai/lingsante-3.1-air-vl",
@@ -1309,7 +1336,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394701+00:00"
+      "updated_at": "2027-01-02 03:48:48.623261+00:00"
     },
     {
       "model_id": "inclusionai/ling-3.2-air",
@@ -1336,7 +1363,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394706+00:00"
+      "updated_at": "2027-01-02 03:48:48.623265+00:00"
     },
     {
       "model_id": "upstage/solar-mini-4-5",
@@ -1363,7 +1390,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394711+00:00"
+      "updated_at": "2027-01-02 03:48:48.623270+00:00"
     },
     {
       "model_id": "xiaomi/mimo-v2.6-flash-mopd",
@@ -1392,7 +1419,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394715+00:00"
+      "updated_at": "2027-01-02 03:48:48.623276+00:00"
     },
     {
       "model_id": "thinkingmachines/inkling-2-mini",
@@ -1419,7 +1446,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394720+00:00"
+      "updated_at": "2027-01-02 03:48:48.623282+00:00"
     },
     {
       "model_id": "thinkingmachines/inkling-2-mini:tee",
@@ -1446,7 +1473,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394726+00:00"
+      "updated_at": "2027-01-02 03:48:48.623287+00:00"
     },
     {
       "model_id": "radixark/daisyrose-27b",
@@ -1473,7 +1500,7 @@
       "metadata": {
         "architecture": "Qwen"
       },
-      "updated_at": "2027-01-01 04:14:06.394731+00:00"
+      "updated_at": "2027-01-02 03:48:48.623296+00:00"
     },
     {
       "model_id": "mistralai/pixtral-large-2502",
@@ -1500,7 +1527,7 @@
       "metadata": {
         "architecture": "Mistral"
       },
-      "updated_at": "2027-01-01 04:14:06.394737+00:00"
+      "updated_at": "2027-01-02 03:48:48.623300+00:00"
     },
     {
       "model_id": "google/gemini-4-neon",
@@ -1530,7 +1557,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.394741+00:00"
+      "updated_at": "2027-01-02 03:48:48.623306+00:00"
     },
     {
       "model_id": "google/gemini-4-neon:batch",
@@ -1560,7 +1587,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.394747+00:00"
+      "updated_at": "2027-01-02 03:48:48.623310+00:00"
     },
     {
       "model_id": "openai/gpt-6.2-astra-pro",
@@ -1588,7 +1615,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.394751+00:00"
+      "updated_at": "2027-01-02 03:48:48.623316+00:00"
     },
     {
       "model_id": "openai/gpt-6.2-astra-pro:batch",
@@ -1616,7 +1643,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.394757+00:00"
+      "updated_at": "2027-01-02 03:48:48.623321+00:00"
     },
     {
       "model_id": "openai/gpt-6.2-astra",
@@ -1644,7 +1671,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.394762+00:00"
+      "updated_at": "2027-01-02 03:48:48.623327+00:00"
     },
     {
       "model_id": "openai/gpt-6.2-astra:batch",
@@ -1672,7 +1699,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.394768+00:00"
+      "updated_at": "2027-01-02 03:48:48.623334+00:00"
     },
     {
       "model_id": "openai/gpt-6.2-sol-pro",
@@ -1700,7 +1727,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.394772+00:00"
+      "updated_at": "2027-01-02 03:48:48.623339+00:00"
     },
     {
       "model_id": "openai/gpt-6.2-sol-pro:batch",
@@ -1728,7 +1755,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.394777+00:00"
+      "updated_at": "2027-01-02 03:48:48.623343+00:00"
     },
     {
       "model_id": "openai/gpt-6.2-sol",
@@ -1756,7 +1783,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.394781+00:00"
+      "updated_at": "2027-01-02 03:48:48.623347+00:00"
     },
     {
       "model_id": "openai/gpt-6.2-sol:batch",
@@ -1784,7 +1811,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.394785+00:00"
+      "updated_at": "2027-01-02 03:48:48.623353+00:00"
     },
     {
       "model_id": "tencent/hy4-flash",
@@ -1811,7 +1838,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394793+00:00"
+      "updated_at": "2027-01-02 03:48:48.623360+00:00"
     },
     {
       "model_id": "qwen/qwen4-max",
@@ -1839,7 +1866,7 @@
       "metadata": {
         "architecture": "Qwen"
       },
-      "updated_at": "2027-01-01 04:14:06.394802+00:00"
+      "updated_at": "2027-01-02 03:48:48.623364+00:00"
     },
     {
       "model_id": "inclusionai/ling-3.2-flash",
@@ -1866,7 +1893,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394807+00:00"
+      "updated_at": "2027-01-02 03:48:48.623370+00:00"
     },
     {
       "model_id": "google/gemini-4-hydrogen",
@@ -1896,7 +1923,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.394813+00:00"
+      "updated_at": "2027-01-02 03:48:48.623374+00:00"
     },
     {
       "model_id": "google/gemini-4-hydrogen:batch",
@@ -1926,7 +1953,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.394817+00:00"
+      "updated_at": "2027-01-02 03:48:48.623379+00:00"
     },
     {
       "model_id": "baidu/ernie-5.5-flash-preview",
@@ -1953,7 +1980,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394823+00:00"
+      "updated_at": "2027-01-02 03:48:48.623386+00:00"
     },
     {
       "model_id": "baidu/ernie-light-dt-1.0-intl",
@@ -1980,7 +2007,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394828+00:00"
+      "updated_at": "2027-01-02 03:48:48.623390+00:00"
     },
     {
       "model_id": "google/gemini-4-carbon",
@@ -2010,7 +2037,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.394833+00:00"
+      "updated_at": "2027-01-02 03:48:48.623416+00:00"
     },
     {
       "model_id": "google/gemini-4-carbon:batch",
@@ -2040,7 +2067,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.394838+00:00"
+      "updated_at": "2027-01-02 03:48:48.623422+00:00"
     },
     {
       "model_id": "thinkingmachines/inkling-2-small",
@@ -2067,7 +2094,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394843+00:00"
+      "updated_at": "2027-01-02 03:48:48.623426+00:00"
     },
     {
       "model_id": "thinkingmachines/inkling-2-small:tee",
@@ -2094,7 +2121,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394868+00:00"
+      "updated_at": "2027-01-02 03:48:48.623432+00:00"
     },
     {
       "model_id": "anthropic/claude-fable-5.2",
@@ -2122,7 +2149,7 @@
       "metadata": {
         "architecture": "Claude"
       },
-      "updated_at": "2027-01-01 04:14:06.394874+00:00"
+      "updated_at": "2027-01-02 03:48:48.623437+00:00"
     },
     {
       "model_id": "anthropic/claude-fable-5.2:batch",
@@ -2150,7 +2177,7 @@
       "metadata": {
         "architecture": "Claude"
       },
-      "updated_at": "2027-01-01 04:14:06.394884+00:00"
+      "updated_at": "2027-01-02 03:48:48.623444+00:00"
     },
     {
       "model_id": "meta/muse-ember",
@@ -2180,7 +2207,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394890+00:00"
+      "updated_at": "2027-01-02 03:48:48.623449+00:00"
     },
     {
       "model_id": "liquid/lfm-3-1.7b",
@@ -2207,7 +2234,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394894+00:00"
+      "updated_at": "2027-01-02 03:48:48.623453+00:00"
     },
     {
       "model_id": "liquid/lfm-3-1.7b:free",
@@ -2234,7 +2261,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394898+00:00"
+      "updated_at": "2027-01-02 03:48:48.623457+00:00"
     },
     {
       "model_id": "google/gemini-omni-1.2-flash",
@@ -2263,7 +2290,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.394902+00:00"
+      "updated_at": "2027-01-02 03:48:48.623464+00:00"
     },
     {
       "model_id": "kt/midm-k-3.0-pro",
@@ -2290,7 +2317,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394909+00:00"
+      "updated_at": "2027-01-02 03:48:48.623469+00:00"
     },
     {
       "model_id": "google/gemini-omni-1.1-flash",
@@ -2319,7 +2346,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.394915+00:00"
+      "updated_at": "2027-01-02 03:48:48.623475+00:00"
     },
     {
       "model_id": "ricursiveai/ripple-65b-preview",
@@ -2346,7 +2373,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394920+00:00"
+      "updated_at": "2027-01-02 03:48:48.623481+00:00"
     },
     {
       "model_id": "tencent/hy4",
@@ -2373,7 +2400,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394926+00:00"
+      "updated_at": "2027-01-02 03:48:48.623486+00:00"
     },
     {
       "model_id": "motif-technologies/motif-3",
@@ -2400,7 +2427,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394932+00:00"
+      "updated_at": "2027-01-02 03:48:48.623491+00:00"
     },
     {
       "model_id": "z-ai/glm-5.3-flashx-legal",
@@ -2428,7 +2455,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394935+00:00"
+      "updated_at": "2027-01-02 03:48:48.623495+00:00"
     },
     {
       "model_id": "particle-ai/particle-1",
@@ -2455,7 +2482,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394941+00:00"
+      "updated_at": "2027-01-02 03:48:48.623500+00:00"
     },
     {
       "model_id": "particle-ai/particle-1:free",
@@ -2482,7 +2509,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394946+00:00"
+      "updated_at": "2027-01-02 03:48:48.623506+00:00"
     },
     {
       "model_id": "openai/gpt-6.1-terra-pro",
@@ -2510,7 +2537,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.394952+00:00"
+      "updated_at": "2027-01-02 03:48:48.623510+00:00"
     },
     {
       "model_id": "openai/gpt-6.1-terra-pro:batch",
@@ -2538,7 +2565,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.394956+00:00"
+      "updated_at": "2027-01-02 03:48:48.623514+00:00"
     },
     {
       "model_id": "openai/gpt-6.1-terra",
@@ -2566,7 +2593,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.394960+00:00"
+      "updated_at": "2027-01-02 03:48:48.623523+00:00"
     },
     {
       "model_id": "openai/gpt-6.1-terra:batch",
@@ -2594,7 +2621,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.394967+00:00"
+      "updated_at": "2027-01-02 03:48:48.623527+00:00"
     },
     {
       "model_id": "moonshotai/kimi-k3.1-pro",
@@ -2622,7 +2649,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394971+00:00"
+      "updated_at": "2027-01-02 03:48:48.623537+00:00"
     },
     {
       "model_id": "moonshotai/kimi-k3.1-pro:batch",
@@ -2650,7 +2677,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394977+00:00"
+      "updated_at": "2027-01-02 03:48:48.623542+00:00"
     },
     {
       "model_id": "moonshotai/kimi-k3.1-pro:tee",
@@ -2678,7 +2705,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394981+00:00"
+      "updated_at": "2027-01-02 03:48:48.623547+00:00"
     },
     {
       "model_id": "minimax/minimax-m3.1-flash",
@@ -2706,7 +2733,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.394986+00:00"
+      "updated_at": "2027-01-02 03:48:48.623551+00:00"
     },
     {
       "model_id": "deepseek/deepseek-v4.1-flash-1017",
@@ -2733,7 +2760,7 @@
       "metadata": {
         "architecture": "DeepSeek"
       },
-      "updated_at": "2027-01-01 04:14:06.394992+00:00"
+      "updated_at": "2027-01-02 03:48:48.623555+00:00"
     },
     {
       "model_id": "deepseek/deepseek-v4.1-flash-1017:batch",
@@ -2760,7 +2787,7 @@
       "metadata": {
         "architecture": "DeepSeek"
       },
-      "updated_at": "2027-01-01 04:14:06.394997+00:00"
+      "updated_at": "2027-01-02 03:48:48.623560+00:00"
     },
     {
       "model_id": "deepseek/deepseek-v4.1-flash-1017:tee",
@@ -2787,7 +2814,7 @@
       "metadata": {
         "architecture": "DeepSeek"
       },
-      "updated_at": "2027-01-01 04:14:06.395001+00:00"
+      "updated_at": "2027-01-02 03:48:48.623567+00:00"
     },
     {
       "model_id": "elorian/glimpse",
@@ -2815,7 +2842,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395009+00:00"
+      "updated_at": "2027-01-02 03:48:48.623571+00:00"
     },
     {
       "model_id": "reflection/beam-1.0-501b-a23b",
@@ -2842,7 +2869,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395013+00:00"
+      "updated_at": "2027-01-02 03:48:48.623577+00:00"
     },
     {
       "model_id": "prism-ml/ternary-bonsai-2-9b",
@@ -2869,7 +2896,7 @@
       "metadata": {
         "architecture": "Qwen"
       },
-      "updated_at": "2027-01-01 04:14:06.395018+00:00"
+      "updated_at": "2027-01-02 03:48:48.623581+00:00"
     },
     {
       "model_id": "meta/muse-spark-open",
@@ -2899,7 +2926,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395022+00:00"
+      "updated_at": "2027-01-02 03:48:48.623588+00:00"
     },
     {
       "model_id": "nvidia/nemotron-3.5-super-vl",
@@ -2927,7 +2954,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395029+00:00"
+      "updated_at": "2027-01-02 03:48:48.623594+00:00"
     },
     {
       "model_id": "nvidia/nemotron-3.5-super-vl:free",
@@ -2955,7 +2982,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395033+00:00"
+      "updated_at": "2027-01-02 03:48:48.623600+00:00"
     },
     {
       "model_id": "liquid/lfm-2.5-24b-a2b",
@@ -2982,7 +3009,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395038+00:00"
+      "updated_at": "2027-01-02 03:48:48.623604+00:00"
     },
     {
       "model_id": "google/gemini-4-argon",
@@ -3012,7 +3039,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.395043+00:00"
+      "updated_at": "2027-01-02 03:48:48.623611+00:00"
     },
     {
       "model_id": "google/gemini-4-argon:batch",
@@ -3042,7 +3069,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.395051+00:00"
+      "updated_at": "2027-01-02 03:48:48.623615+00:00"
     },
     {
       "model_id": "scaledown/summarize",
@@ -3070,7 +3097,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395055+00:00"
+      "updated_at": "2027-01-02 03:48:48.623620+00:00"
     },
     {
       "model_id": "scaledown/extract",
@@ -3098,7 +3125,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395059+00:00"
+      "updated_at": "2027-01-02 03:48:48.623625+00:00"
     },
     {
       "model_id": "meta/muse-wonder",
@@ -3128,7 +3155,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395063+00:00"
+      "updated_at": "2027-01-02 03:48:48.623632+00:00"
     },
     {
       "model_id": "anthropic/claude-haiku-5.5",
@@ -3156,7 +3183,7 @@
       "metadata": {
         "architecture": "Claude"
       },
-      "updated_at": "2027-01-01 04:14:06.395070+00:00"
+      "updated_at": "2027-01-02 03:48:48.623638+00:00"
     },
     {
       "model_id": "anthropic/claude-haiku-5.5:batch",
@@ -3184,7 +3211,7 @@
       "metadata": {
         "architecture": "Claude"
       },
-      "updated_at": "2027-01-01 04:14:06.395075+00:00"
+      "updated_at": "2027-01-02 03:48:48.623643+00:00"
     },
     {
       "model_id": "google/gemini-nano-banana-2.1",
@@ -3212,7 +3239,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.395080+00:00"
+      "updated_at": "2027-01-02 03:48:48.623647+00:00"
     },
     {
       "model_id": "google/gemini-nano-banana-2.1:batch",
@@ -3240,7 +3267,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.395087+00:00"
+      "updated_at": "2027-01-02 03:48:48.623654+00:00"
     },
     {
       "model_id": "mistralai/mistral-large-4-0",
@@ -3267,7 +3294,7 @@
       "metadata": {
         "architecture": "Mistral"
       },
-      "updated_at": "2027-01-01 04:14:06.395097+00:00"
+      "updated_at": "2027-01-02 03:48:48.623658+00:00"
     },
     {
       "model_id": "inclusionai/ling-3.1-flash",
@@ -3294,7 +3321,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395101+00:00"
+      "updated_at": "2027-01-02 03:48:48.623664+00:00"
     },
     {
       "model_id": "openai/gpt-6.1-sol-pro",
@@ -3322,7 +3349,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.395109+00:00"
+      "updated_at": "2027-01-02 03:48:48.623668+00:00"
     },
     {
       "model_id": "openai/gpt-6.1-sol-pro:batch",
@@ -3350,7 +3377,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.395114+00:00"
+      "updated_at": "2027-01-02 03:48:48.623674+00:00"
     },
     {
       "model_id": "openai/gpt-6.1-sol",
@@ -3378,7 +3405,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.395121+00:00"
+      "updated_at": "2027-01-02 03:48:48.623678+00:00"
     },
     {
       "model_id": "openai/gpt-6.1-sol:batch",
@@ -3406,7 +3433,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.395125+00:00"
+      "updated_at": "2027-01-02 03:48:48.623683+00:00"
     },
     {
       "model_id": "anthropic/claude-sonnet-5.5",
@@ -3434,7 +3461,7 @@
       "metadata": {
         "architecture": "Claude"
       },
-      "updated_at": "2027-01-01 04:14:06.395129+00:00"
+      "updated_at": "2027-01-02 03:48:48.623691+00:00"
     },
     {
       "model_id": "anthropic/claude-sonnet-5.5:batch",
@@ -3462,7 +3489,7 @@
       "metadata": {
         "architecture": "Claude"
       },
-      "updated_at": "2027-01-01 04:14:06.395136+00:00"
+      "updated_at": "2027-01-02 03:48:48.623699+00:00"
     },
     {
       "model_id": "perceptron/perceptron-mk1.5",
@@ -3491,7 +3518,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395145+00:00"
+      "updated_at": "2027-01-02 03:48:48.623703+00:00"
     },
     {
       "model_id": "fireworks/ember-1",
@@ -3518,7 +3545,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395150+00:00"
+      "updated_at": "2027-01-02 03:48:48.623707+00:00"
     },
     {
       "model_id": "z-ai/glm-5.3-prime",
@@ -3545,7 +3572,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395154+00:00"
+      "updated_at": "2027-01-02 03:48:48.623713+00:00"
     },
     {
       "model_id": "qwen/qwen3.8-max-prime",
@@ -3573,7 +3600,7 @@
       "metadata": {
         "architecture": "Qwen"
       },
-      "updated_at": "2027-01-01 04:14:06.395160+00:00"
+      "updated_at": "2027-01-02 03:48:48.623719+00:00"
     },
     {
       "model_id": "aion-labs/aion-3.5-mini",
@@ -3600,7 +3627,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395165+00:00"
+      "updated_at": "2027-01-02 03:48:48.623723+00:00"
     },
     {
       "model_id": "aion-labs/aion-3.5",
@@ -3627,7 +3654,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395171+00:00"
+      "updated_at": "2027-01-02 03:48:48.623728+00:00"
     },
     {
       "model_id": "cohere/command-a-plus",
@@ -3654,7 +3681,7 @@
       "metadata": {
         "architecture": "Cohere"
       },
-      "updated_at": "2027-01-01 04:14:06.395177+00:00"
+      "updated_at": "2027-01-02 03:48:48.623734+00:00"
     },
     {
       "model_id": "openai/gpt-6-luna-pro",
@@ -3682,7 +3709,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.395184+00:00"
+      "updated_at": "2027-01-02 03:48:48.623747+00:00"
     },
     {
       "model_id": "openai/gpt-6-luna-pro:batch",
@@ -3710,7 +3737,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.395190+00:00"
+      "updated_at": "2027-01-02 03:48:48.623753+00:00"
     },
     {
       "model_id": "openai/gpt-6-luna",
@@ -3738,7 +3765,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.395196+00:00"
+      "updated_at": "2027-01-02 03:48:48.623762+00:00"
     },
     {
       "model_id": "openai/gpt-6-luna:batch",
@@ -3766,7 +3793,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.395201+00:00"
+      "updated_at": "2027-01-02 03:48:48.623789+00:00"
     },
     {
       "model_id": "openai/gpt-6-sol-pro",
@@ -3794,7 +3821,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.395207+00:00"
+      "updated_at": "2027-01-02 03:48:48.623795+00:00"
     },
     {
       "model_id": "openai/gpt-6-sol-pro:batch",
@@ -3822,7 +3849,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.395213+00:00"
+      "updated_at": "2027-01-02 03:48:48.623800+00:00"
     },
     {
       "model_id": "openai/gpt-6-sol",
@@ -3850,7 +3877,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.395239+00:00"
+      "updated_at": "2027-01-02 03:48:48.623804+00:00"
     },
     {
       "model_id": "openai/gpt-6-sol:batch",
@@ -3878,7 +3905,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.395243+00:00"
+      "updated_at": "2027-01-02 03:48:48.623810+00:00"
     },
     {
       "model_id": "anthropic/claude-opus-5.5",
@@ -3906,7 +3933,7 @@
       "metadata": {
         "architecture": "Claude"
       },
-      "updated_at": "2027-01-01 04:14:06.395251+00:00"
+      "updated_at": "2027-01-02 03:48:48.623814+00:00"
     },
     {
       "model_id": "anthropic/claude-opus-5.5:batch",
@@ -3934,7 +3961,7 @@
       "metadata": {
         "architecture": "Claude"
       },
-      "updated_at": "2027-01-01 04:14:06.395257+00:00"
+      "updated_at": "2027-01-02 03:48:48.623820+00:00"
     },
     {
       "model_id": "xiaomi/mimo-v2.6-pro-ultraspeed",
@@ -3963,7 +3990,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395264+00:00"
+      "updated_at": "2027-01-02 03:48:48.623825+00:00"
     },
     {
       "model_id": "xiaomi/mimo-v2.6-flash",
@@ -3992,7 +4019,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395270+00:00"
+      "updated_at": "2027-01-02 03:48:48.623833+00:00"
     },
     {
       "model_id": "xiaomi/mimo-v2.6-pro",
@@ -4021,7 +4048,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395278+00:00"
+      "updated_at": "2027-01-02 03:48:48.623839+00:00"
     },
     {
       "model_id": "x-ai/grok-4.7",
@@ -4049,7 +4076,7 @@
       "metadata": {
         "architecture": "Grok"
       },
-      "updated_at": "2027-01-01 04:14:06.395283+00:00"
+      "updated_at": "2027-01-02 03:48:48.623845+00:00"
     },
     {
       "model_id": "x-ai/grok-4.7:batch",
@@ -4077,7 +4104,7 @@
       "metadata": {
         "architecture": "Grok"
       },
-      "updated_at": "2027-01-01 04:14:06.395287+00:00"
+      "updated_at": "2027-01-02 03:48:48.623849+00:00"
     },
     {
       "model_id": "qwen/qwen3.8-omni-flash",
@@ -4106,7 +4133,7 @@
       "metadata": {
         "architecture": "Qwen"
       },
-      "updated_at": "2027-01-01 04:14:06.395292+00:00"
+      "updated_at": "2027-01-02 03:48:48.623855+00:00"
     },
     {
       "model_id": "prism-ml/ternary-bonsai-2-27b",
@@ -4133,7 +4160,7 @@
       "metadata": {
         "architecture": "Qwen"
       },
-      "updated_at": "2027-01-01 04:14:06.395298+00:00"
+      "updated_at": "2027-01-02 03:48:48.623860+00:00"
     },
     {
       "model_id": "z-ai/glm-5.3-flashx",
@@ -4161,7 +4188,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395305+00:00"
+      "updated_at": "2027-01-02 03:48:48.623867+00:00"
     },
     {
       "model_id": "~deepseek/deepseek-pro-latest",
@@ -4188,7 +4215,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.395312+00:00"
+      "updated_at": "2027-01-02 03:48:48.623872+00:00"
     },
     {
       "model_id": "~deepseek/deepseek-flash-latest",
@@ -4197,8 +4224,8 @@
       "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
       "context_length": 1048576,
       "pricing": {
-        "prompt": 2.25e-08,
-        "completion": 9e-08,
+        "prompt": 3e-08,
+        "completion": 1.2e-07,
         "image": null,
         "request": null,
         "currency": "USD"
@@ -4215,7 +4242,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.395318+00:00"
+      "updated_at": "2027-01-02 03:48:48.623878+00:00"
     },
     {
       "model_id": "~deepseek/deepseek-flash-latest:tee",
@@ -4242,7 +4269,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.395324+00:00"
+      "updated_at": "2027-01-02 03:48:48.623882+00:00"
     },
     {
       "model_id": "inference-net/schematron-v2-turbo",
@@ -4269,7 +4296,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395329+00:00"
+      "updated_at": "2027-01-02 03:48:48.623886+00:00"
     },
     {
       "model_id": "inference-net/schematron-v2-small",
@@ -4296,7 +4323,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395332+00:00"
+      "updated_at": "2027-01-02 03:48:48.623893+00:00"
     },
     {
       "model_id": "~openai/gpt-astra-latest",
@@ -4325,7 +4352,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.395339+00:00"
+      "updated_at": "2027-01-02 03:48:48.623899+00:00"
     },
     {
       "model_id": "~openai/gpt-sol-latest",
@@ -4353,7 +4380,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.395344+00:00"
+      "updated_at": "2027-01-02 03:48:48.623903+00:00"
     },
     {
       "model_id": "~openai/gpt-terra-latest",
@@ -4381,7 +4408,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.395348+00:00"
+      "updated_at": "2027-01-02 03:48:48.623907+00:00"
     },
     {
       "model_id": "~openai/gpt-luna-latest",
@@ -4409,7 +4436,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.395354+00:00"
+      "updated_at": "2027-01-02 03:48:48.623914+00:00"
     },
     {
       "model_id": "sakana/fugu-ultra-v2",
@@ -4437,7 +4464,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395362+00:00"
+      "updated_at": "2027-01-02 03:48:48.623919+00:00"
     },
     {
       "model_id": "sakana/fugu-max",
@@ -4465,7 +4492,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395366+00:00"
+      "updated_at": "2027-01-02 03:48:48.623924+00:00"
     },
     {
       "model_id": "deepseek/deepseek-v4.1-flash",
@@ -4474,8 +4501,8 @@
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
       "context_length": 1048576,
       "pricing": {
-        "prompt": 1.3e-07,
-        "completion": 5.9e-07,
+        "prompt": 5e-08,
+        "completion": 2.4e-07,
         "image": null,
         "request": null,
         "currency": "USD"
@@ -4492,7 +4519,7 @@
       "metadata": {
         "architecture": "DeepSeek"
       },
-      "updated_at": "2027-01-01 04:14:06.395372+00:00"
+      "updated_at": "2027-01-02 03:48:48.623929+00:00"
     },
     {
       "model_id": "deepseek/deepseek-v4.1-flash:batch",
@@ -4519,7 +4546,7 @@
       "metadata": {
         "architecture": "DeepSeek"
       },
-      "updated_at": "2027-01-01 04:14:06.395378+00:00"
+      "updated_at": "2027-01-02 03:48:48.623937+00:00"
     },
     {
       "model_id": "openai/gpt-6-astra",
@@ -4547,7 +4574,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.395386+00:00"
+      "updated_at": "2027-01-02 03:48:48.623942+00:00"
     },
     {
       "model_id": "openai/gpt-6-astra:batch",
@@ -4575,7 +4602,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.395391+00:00"
+      "updated_at": "2027-01-02 03:48:48.623946+00:00"
     },
     {
       "model_id": "openai/gpt-6-astra-pro",
@@ -4603,7 +4630,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.395395+00:00"
+      "updated_at": "2027-01-02 03:48:48.623950+00:00"
     },
     {
       "model_id": "openai/gpt-6-astra-pro:batch",
@@ -4631,7 +4658,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.395401+00:00"
+      "updated_at": "2027-01-02 03:48:48.623960+00:00"
     },
     {
       "model_id": "qwen/qwen3.8-max-0902",
@@ -4659,7 +4686,7 @@
       "metadata": {
         "architecture": "Qwen"
       },
-      "updated_at": "2027-01-01 04:14:06.395409+00:00"
+      "updated_at": "2027-01-02 03:48:48.623964+00:00"
     },
     {
       "model_id": "qwen/qwen3.8-max-0902:batch",
@@ -4687,7 +4714,7 @@
       "metadata": {
         "architecture": "Qwen"
       },
-      "updated_at": "2027-01-01 04:14:06.395414+00:00"
+      "updated_at": "2027-01-02 03:48:48.623969+00:00"
     },
     {
       "model_id": "meta/muse-spark-1.3",
@@ -4716,11 +4743,41 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395419+00:00"
+      "updated_at": "2027-01-02 03:48:48.623973+00:00"
     },
     {
       "model_id": "google/gemini-3.8-flash",
       "name": "Google: Gemini 3.8 Flash",
+      "provider": "openrouter",
+      "description": "Gemini 3.8 Flash is Google's most intelligent Flash model with significant gains from 3.7 Flash across software engineering, agentic tasks, and multi-step reasoning.",
+      "context_length": 1048576,
+      "pricing": {
+        "prompt": 1.5e-06,
+        "completion": 7.5e-06,
+        "image": 1.5e-06,
+        "request": null,
+        "currency": "USD"
+      },
+      "capabilities": {
+        "supports_vision": true,
+        "supports_function_calling": true,
+        "supports_streaming": true,
+        "modalities": [
+          "text",
+          "image",
+          "file",
+          "audio",
+          "video->text"
+        ]
+      },
+      "metadata": {
+        "architecture": "Gemini"
+      },
+      "updated_at": "2027-01-02 03:48:48.623980+00:00"
+    },
+    {
+      "model_id": "google/gemini-3.8-flash:batch",
+      "name": "Google: Gemini 3.8 Flash (batch)",
       "provider": "openrouter",
       "description": "Gemini 3.8 Flash is Google's most intelligent Flash model with significant gains from 3.7 Flash across software engineering, agentic tasks, and multi-step reasoning.",
       "context_length": 1048576,
@@ -4746,37 +4803,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.395424+00:00"
-    },
-    {
-      "model_id": "google/gemini-3.8-flash:batch",
-      "name": "Google: Gemini 3.8 Flash (batch)",
-      "provider": "openrouter",
-      "description": "Gemini 3.8 Flash is Google's most intelligent Flash model with significant gains from 3.7 Flash across software engineering, agentic tasks, and multi-step reasoning.",
-      "context_length": 1048576,
-      "pricing": {
-        "prompt": 3.75e-07,
-        "completion": 1.875e-06,
-        "image": 3.75e-07,
-        "request": null,
-        "currency": "USD"
-      },
-      "capabilities": {
-        "supports_vision": true,
-        "supports_function_calling": true,
-        "supports_streaming": true,
-        "modalities": [
-          "text",
-          "image",
-          "file",
-          "audio",
-          "video->text"
-        ]
-      },
-      "metadata": {
-        "architecture": "Gemini"
-      },
-      "updated_at": "2027-01-01 04:14:06.395438+00:00"
+      "updated_at": "2027-01-02 03:48:48.623985+00:00"
     },
     {
       "model_id": "anthropic/claude-fable-5.1",
@@ -4804,7 +4831,7 @@
       "metadata": {
         "architecture": "Claude"
       },
-      "updated_at": "2027-01-01 04:14:06.395444+00:00"
+      "updated_at": "2027-01-02 03:48:48.623990+00:00"
     },
     {
       "model_id": "anthropic/claude-fable-5.1:batch",
@@ -4832,7 +4859,7 @@
       "metadata": {
         "architecture": "Claude"
       },
-      "updated_at": "2027-01-01 04:14:06.395451+00:00"
+      "updated_at": "2027-01-02 03:48:48.623996+00:00"
     },
     {
       "model_id": "ibm-granite/granite-4.2-8b",
@@ -4859,7 +4886,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395457+00:00"
+      "updated_at": "2027-01-02 03:48:48.624005+00:00"
     },
     {
       "model_id": "~z-ai/glm-flash-latest",
@@ -4887,7 +4914,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.395463+00:00"
+      "updated_at": "2027-01-02 03:48:48.624010+00:00"
     },
     {
       "model_id": "~z-ai/glm-flash-latest:tee",
@@ -4915,7 +4942,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.395468+00:00"
+      "updated_at": "2027-01-02 03:48:48.624016+00:00"
     },
     {
       "model_id": "qwen/qwen3.8-flash",
@@ -4943,7 +4970,7 @@
       "metadata": {
         "architecture": "Qwen"
       },
-      "updated_at": "2027-01-01 04:14:06.395473+00:00"
+      "updated_at": "2027-01-02 03:48:48.624020+00:00"
     },
     {
       "model_id": "z-ai/glm-5.3-flash",
@@ -4971,7 +4998,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395478+00:00"
+      "updated_at": "2027-01-02 03:48:48.624027+00:00"
     },
     {
       "model_id": "z-ai/glm-5.3-flash:batch",
@@ -4999,7 +5026,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395485+00:00"
+      "updated_at": "2027-01-02 03:48:48.624033+00:00"
     },
     {
       "model_id": "z-ai/glm-5.3-flash:tee",
@@ -5027,7 +5054,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395491+00:00"
+      "updated_at": "2027-01-02 03:48:48.624037+00:00"
     },
     {
       "model_id": "deepseek/deepseek-v4-flash-vision-exp",
@@ -5054,7 +5081,7 @@
       "metadata": {
         "architecture": "DeepSeek"
       },
-      "updated_at": "2027-01-01 04:14:06.395496+00:00"
+      "updated_at": "2027-01-02 03:48:48.624041+00:00"
     },
     {
       "model_id": "tencent/hy-mt2-1.8b",
@@ -5081,7 +5108,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395501+00:00"
+      "updated_at": "2027-01-02 03:48:48.624050+00:00"
     },
     {
       "model_id": "tencent/hy-mt2-30b-a3b",
@@ -5108,7 +5135,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395510+00:00"
+      "updated_at": "2027-01-02 03:48:48.624054+00:00"
     },
     {
       "model_id": "~z-ai/glm-latest",
@@ -5136,7 +5163,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.395516+00:00"
+      "updated_at": "2027-01-02 03:48:48.624059+00:00"
     },
     {
       "model_id": "~z-ai/glm-latest:free",
@@ -5163,7 +5190,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.395521+00:00"
+      "updated_at": "2027-01-02 03:48:48.624065+00:00"
     },
     {
       "model_id": "~z-ai/glm-latest:tee",
@@ -5191,7 +5218,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.395527+00:00"
+      "updated_at": "2027-01-02 03:48:48.624070+00:00"
     },
     {
       "model_id": "tencent/hy-mt2-7b",
@@ -5218,7 +5245,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395531+00:00"
+      "updated_at": "2027-01-02 03:48:48.624075+00:00"
     },
     {
       "model_id": "z-ai/glm-5.3",
@@ -5245,7 +5272,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395536+00:00"
+      "updated_at": "2027-01-02 03:48:48.624079+00:00"
     },
     {
       "model_id": "z-ai/glm-5.3:batch",
@@ -5272,7 +5299,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395540+00:00"
+      "updated_at": "2027-01-02 03:48:48.624085+00:00"
     },
     {
       "model_id": "z-ai/glm-5.3:free",
@@ -5299,7 +5326,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395545+00:00"
+      "updated_at": "2027-01-02 03:48:48.624091+00:00"
     },
     {
       "model_id": "z-ai/glm-5.3:tee",
@@ -5326,7 +5353,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395551+00:00"
+      "updated_at": "2027-01-02 03:48:48.624096+00:00"
     },
     {
       "model_id": "qwen/qwen3.8-27b",
@@ -5354,7 +5381,7 @@
       "metadata": {
         "architecture": "Qwen"
       },
-      "updated_at": "2027-01-01 04:14:06.395557+00:00"
+      "updated_at": "2027-01-02 03:48:48.624101+00:00"
     },
     {
       "model_id": "qwen/qwen3.8-27b:batch",
@@ -5382,7 +5409,7 @@
       "metadata": {
         "architecture": "Qwen"
       },
-      "updated_at": "2027-01-01 04:14:06.395563+00:00"
+      "updated_at": "2027-01-02 03:48:48.624106+00:00"
     },
     {
       "model_id": "qwen/qwen3.8-27b:tee",
@@ -5410,11 +5437,41 @@
       "metadata": {
         "architecture": "Qwen"
       },
-      "updated_at": "2027-01-01 04:14:06.395568+00:00"
+      "updated_at": "2027-01-02 03:48:48.624111+00:00"
     },
     {
       "model_id": "google/gemini-3.7-flash",
       "name": "Google: Gemini 3.7 Flash",
+      "provider": "openrouter",
+      "description": "Gemini 3.7 Flash is a multimodal model from Google for fast agentic workflows, coding, and complex multi-step reasoning. It is designed for tasks that require responsive performance and reliable multi-step...",
+      "context_length": 1048576,
+      "pricing": {
+        "prompt": 1.5e-06,
+        "completion": 7.5e-06,
+        "image": 1.5e-06,
+        "request": null,
+        "currency": "USD"
+      },
+      "capabilities": {
+        "supports_vision": true,
+        "supports_function_calling": true,
+        "supports_streaming": true,
+        "modalities": [
+          "text",
+          "image",
+          "file",
+          "audio",
+          "video->text"
+        ]
+      },
+      "metadata": {
+        "architecture": "Gemini"
+      },
+      "updated_at": "2027-01-02 03:48:48.624115+00:00"
+    },
+    {
+      "model_id": "google/gemini-3.7-flash:batch",
+      "name": "Google: Gemini 3.7 Flash (batch)",
       "provider": "openrouter",
       "description": "Gemini 3.7 Flash is a multimodal model from Google for fast agentic workflows, coding, and complex multi-step reasoning. It is designed for tasks that require responsive performance and reliable multi-step...",
       "context_length": 1048576,
@@ -5440,37 +5497,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.395573+00:00"
-    },
-    {
-      "model_id": "google/gemini-3.7-flash:batch",
-      "name": "Google: Gemini 3.7 Flash (batch)",
-      "provider": "openrouter",
-      "description": "Gemini 3.7 Flash is a multimodal model from Google for fast agentic workflows, coding, and complex multi-step reasoning. It is designed for tasks that require responsive performance and reliable multi-step...",
-      "context_length": 1048576,
-      "pricing": {
-        "prompt": 3.75e-07,
-        "completion": 1.875e-06,
-        "image": 3.75e-07,
-        "request": null,
-        "currency": "USD"
-      },
-      "capabilities": {
-        "supports_vision": true,
-        "supports_function_calling": true,
-        "supports_streaming": true,
-        "modalities": [
-          "text",
-          "image",
-          "file",
-          "audio",
-          "video->text"
-        ]
-      },
-      "metadata": {
-        "architecture": "Gemini"
-      },
-      "updated_at": "2027-01-01 04:14:06.395578+00:00"
+      "updated_at": "2027-01-02 03:48:48.624123+00:00"
     },
     {
       "model_id": "bytedance-seed/seed-2-1-turbo",
@@ -5498,7 +5525,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395583+00:00"
+      "updated_at": "2027-01-02 03:48:48.624130+00:00"
     },
     {
       "model_id": "qwen/qwen3.8-2.4t-a95b",
@@ -5525,7 +5552,7 @@
       "metadata": {
         "architecture": "Qwen"
       },
-      "updated_at": "2027-01-01 04:14:06.395589+00:00"
+      "updated_at": "2027-01-02 03:48:48.624135+00:00"
     },
     {
       "model_id": "deepseek/deepseek-v4-pro-0813",
@@ -5552,7 +5579,7 @@
       "metadata": {
         "architecture": "DeepSeek"
       },
-      "updated_at": "2027-01-01 04:14:06.395594+00:00"
+      "updated_at": "2027-01-02 03:48:48.624446+00:00"
     },
     {
       "model_id": "x-ai/grok-4.6",
@@ -5580,7 +5607,7 @@
       "metadata": {
         "architecture": "Grok"
       },
-      "updated_at": "2027-01-01 04:14:06.395603+00:00"
+      "updated_at": "2027-01-02 03:48:48.624452+00:00"
     },
     {
       "model_id": "x-ai/grok-4.6:batch",
@@ -5608,7 +5635,7 @@
       "metadata": {
         "architecture": "Grok"
       },
-      "updated_at": "2027-01-01 04:14:06.395608+00:00"
+      "updated_at": "2027-01-02 03:48:48.624459+00:00"
     },
     {
       "model_id": "nvidia/nemotron-3.5-lightning",
@@ -5635,7 +5662,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395934+00:00"
+      "updated_at": "2027-01-02 03:48:48.624465+00:00"
     },
     {
       "model_id": "nvidia/nemotron-3.5-lightning:free",
@@ -5662,7 +5689,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395942+00:00"
+      "updated_at": "2027-01-02 03:48:48.624469+00:00"
     },
     {
       "model_id": "upstage/solar-pro4",
@@ -5689,7 +5716,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395947+00:00"
+      "updated_at": "2027-01-02 03:48:48.624473+00:00"
     },
     {
       "model_id": "meta/muse-glimmer-30b",
@@ -5716,7 +5743,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395952+00:00"
+      "updated_at": "2027-01-02 03:48:48.624478+00:00"
     },
     {
       "model_id": "meta/muse-glimmer-30b:batch",
@@ -5743,7 +5770,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395957+00:00"
+      "updated_at": "2027-01-02 03:48:48.624482+00:00"
     },
     {
       "model_id": "meta/muse-spark-1.2",
@@ -5772,7 +5799,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395961+00:00"
+      "updated_at": "2027-01-02 03:48:48.624486+00:00"
     },
     {
       "model_id": "~deepseek/deepseek-v4-flash-latest",
@@ -5799,7 +5826,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.395965+00:00"
+      "updated_at": "2027-01-02 03:48:48.624493+00:00"
     },
     {
       "model_id": "deepseek/deepseek-v4-flash-0731",
@@ -5826,7 +5853,7 @@
       "metadata": {
         "architecture": "DeepSeek"
       },
-      "updated_at": "2027-01-01 04:14:06.395972+00:00"
+      "updated_at": "2027-01-02 03:48:48.624500+00:00"
     },
     {
       "model_id": "deepseek/deepseek-v4-flash-0731:batch",
@@ -5853,7 +5880,7 @@
       "metadata": {
         "architecture": "DeepSeek"
       },
-      "updated_at": "2027-01-01 04:14:06.395977+00:00"
+      "updated_at": "2027-01-02 03:48:48.624504+00:00"
     },
     {
       "model_id": "thinkingmachines/inkling-small:batch",
@@ -5881,7 +5908,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.395982+00:00"
+      "updated_at": "2027-01-02 03:48:48.624509+00:00"
     },
     {
       "model_id": "qwen/qwen3.7-flash",
@@ -5909,7 +5936,7 @@
       "metadata": {
         "architecture": "Qwen"
       },
-      "updated_at": "2027-01-01 04:14:06.395987+00:00"
+      "updated_at": "2027-01-02 03:48:48.624513+00:00"
     },
     {
       "model_id": "anthropic/claude-opus-5",
@@ -5937,7 +5964,7 @@
       "metadata": {
         "architecture": "Claude"
       },
-      "updated_at": "2027-01-01 04:14:06.395991+00:00"
+      "updated_at": "2027-01-02 03:48:48.624520+00:00"
     },
     {
       "model_id": "anthropic/claude-opus-5:batch",
@@ -5965,11 +5992,41 @@
       "metadata": {
         "architecture": "Claude"
       },
-      "updated_at": "2027-01-01 04:14:06.395997+00:00"
+      "updated_at": "2027-01-02 03:48:48.624528+00:00"
     },
     {
       "model_id": "google/gemini-3.6-flash",
       "name": "Google: Gemini 3.6 Flash",
+      "provider": "openrouter",
+      "description": "Gemini 3.6 Flash is a high-efficiency model from Google for coding, agentic workflows, and web and app development. It is designed to produce polished outputs with fewer unnecessary edits and...",
+      "context_length": 1048576,
+      "pricing": {
+        "prompt": 1.5e-06,
+        "completion": 7.5e-06,
+        "image": 1.5e-06,
+        "request": null,
+        "currency": "USD"
+      },
+      "capabilities": {
+        "supports_vision": true,
+        "supports_function_calling": true,
+        "supports_streaming": true,
+        "modalities": [
+          "text",
+          "image",
+          "file",
+          "audio",
+          "video->text"
+        ]
+      },
+      "metadata": {
+        "architecture": "Gemini"
+      },
+      "updated_at": "2027-01-02 03:48:48.624533+00:00"
+    },
+    {
+      "model_id": "google/gemini-3.6-flash:batch",
+      "name": "Google: Gemini 3.6 Flash (batch)",
       "provider": "openrouter",
       "description": "Gemini 3.6 Flash is a high-efficiency model from Google for coding, agentic workflows, and web and app development. It is designed to produce polished outputs with fewer unnecessary edits and...",
       "context_length": 1048576,
@@ -5995,37 +6052,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.396004+00:00"
-    },
-    {
-      "model_id": "google/gemini-3.6-flash:batch",
-      "name": "Google: Gemini 3.6 Flash (batch)",
-      "provider": "openrouter",
-      "description": "Gemini 3.6 Flash is a high-efficiency model from Google for coding, agentic workflows, and web and app development. It is designed to produce polished outputs with fewer unnecessary edits and...",
-      "context_length": 1048576,
-      "pricing": {
-        "prompt": 3.75e-07,
-        "completion": 1.875e-06,
-        "image": 3.75e-07,
-        "request": null,
-        "currency": "USD"
-      },
-      "capabilities": {
-        "supports_vision": true,
-        "supports_function_calling": true,
-        "supports_streaming": true,
-        "modalities": [
-          "text",
-          "image",
-          "file",
-          "audio",
-          "video->text"
-        ]
-      },
-      "metadata": {
-        "architecture": "Gemini"
-      },
-      "updated_at": "2027-01-01 04:14:06.396009+00:00"
+      "updated_at": "2027-01-02 03:48:48.624540+00:00"
     },
     {
       "model_id": "google/gemini-3.5-flash-lite",
@@ -6055,7 +6082,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.396016+00:00"
+      "updated_at": "2027-01-02 03:48:48.624545+00:00"
     },
     {
       "model_id": "google/gemini-3.5-flash-lite:batch",
@@ -6085,7 +6112,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.396022+00:00"
+      "updated_at": "2027-01-02 03:48:48.624549+00:00"
     },
     {
       "model_id": "thinkingmachines/inkling",
@@ -6113,7 +6140,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396026+00:00"
+      "updated_at": "2027-01-02 03:48:48.624554+00:00"
     },
     {
       "model_id": "moonshotai/kimi-k3",
@@ -6141,7 +6168,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396030+00:00"
+      "updated_at": "2027-01-02 03:48:48.624561+00:00"
     },
     {
       "model_id": "moonshotai/kimi-k3:batch",
@@ -6169,7 +6196,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396037+00:00"
+      "updated_at": "2027-01-02 03:48:48.624566+00:00"
     },
     {
       "model_id": "meta/muse-spark-1.1",
@@ -6198,7 +6225,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396043+00:00"
+      "updated_at": "2027-01-02 03:48:48.624571+00:00"
     },
     {
       "model_id": "openai/gpt-5.6-luna-pro",
@@ -6226,7 +6253,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396047+00:00"
+      "updated_at": "2027-01-02 03:48:48.624575+00:00"
     },
     {
       "model_id": "openai/gpt-5.6-luna-pro:batch",
@@ -6254,7 +6281,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396052+00:00"
+      "updated_at": "2027-01-02 03:48:48.624581+00:00"
     },
     {
       "model_id": "openai/gpt-5.6-luna",
@@ -6282,7 +6309,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396059+00:00"
+      "updated_at": "2027-01-02 03:48:48.624585+00:00"
     },
     {
       "model_id": "openai/gpt-5.6-luna:batch",
@@ -6310,7 +6337,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396063+00:00"
+      "updated_at": "2027-01-02 03:48:48.624591+00:00"
     },
     {
       "model_id": "openai/gpt-5.6-terra-pro",
@@ -6338,7 +6365,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396069+00:00"
+      "updated_at": "2027-01-02 03:48:48.624595+00:00"
     },
     {
       "model_id": "openai/gpt-5.6-terra-pro:batch",
@@ -6366,7 +6393,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396073+00:00"
+      "updated_at": "2027-01-02 03:48:48.624600+00:00"
     },
     {
       "model_id": "openai/gpt-5.6-terra",
@@ -6394,7 +6421,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396081+00:00"
+      "updated_at": "2027-01-02 03:48:48.624606+00:00"
     },
     {
       "model_id": "openai/gpt-5.6-terra:batch",
@@ -6422,7 +6449,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396086+00:00"
+      "updated_at": "2027-01-02 03:48:48.624611+00:00"
     },
     {
       "model_id": "openai/gpt-5.6-sol-pro",
@@ -6450,7 +6477,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396090+00:00"
+      "updated_at": "2027-01-02 03:48:48.624615+00:00"
     },
     {
       "model_id": "openai/gpt-5.6-sol-pro:batch",
@@ -6478,7 +6505,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396095+00:00"
+      "updated_at": "2027-01-02 03:48:48.624623+00:00"
     },
     {
       "model_id": "openai/gpt-5.6-sol",
@@ -6506,7 +6533,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396102+00:00"
+      "updated_at": "2027-01-02 03:48:48.624627+00:00"
     },
     {
       "model_id": "openai/gpt-5.6-sol:batch",
@@ -6534,7 +6561,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396106+00:00"
+      "updated_at": "2027-01-02 03:48:48.624631+00:00"
     },
     {
       "model_id": "x-ai/grok-4.5",
@@ -6562,7 +6589,7 @@
       "metadata": {
         "architecture": "Grok"
       },
-      "updated_at": "2027-01-01 04:14:06.396112+00:00"
+      "updated_at": "2027-01-02 03:48:48.624635+00:00"
     },
     {
       "model_id": "~x-ai/grok-latest",
@@ -6590,7 +6617,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.396118+00:00"
+      "updated_at": "2027-01-02 03:48:48.624640+00:00"
     },
     {
       "model_id": "aion-labs/aion-3.0-mini",
@@ -6617,7 +6644,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396123+00:00"
+      "updated_at": "2027-01-02 03:48:48.624644+00:00"
     },
     {
       "model_id": "aion-labs/aion-3.0",
@@ -6644,7 +6671,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396127+00:00"
+      "updated_at": "2027-01-02 03:48:48.624653+00:00"
     },
     {
       "model_id": "anthropic/claude-sonnet-5",
@@ -6672,7 +6699,7 @@
       "metadata": {
         "architecture": "Claude"
       },
-      "updated_at": "2027-01-01 04:14:06.396136+00:00"
+      "updated_at": "2027-01-02 03:48:48.624657+00:00"
     },
     {
       "model_id": "google/gemini-3.1-flash-lite-image",
@@ -6700,7 +6727,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.396140+00:00"
+      "updated_at": "2027-01-02 03:48:48.624667+00:00"
     },
     {
       "model_id": "google/gemini-3.1-flash-lite-image:batch",
@@ -6728,7 +6755,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.396149+00:00"
+      "updated_at": "2027-01-02 03:48:48.624671+00:00"
     },
     {
       "model_id": "sakana/fugu-ultra",
@@ -6755,7 +6782,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396153+00:00"
+      "updated_at": "2027-01-02 03:48:48.624675+00:00"
     },
     {
       "model_id": "google/gemini-3.1-flash-image",
@@ -6783,7 +6810,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.396157+00:00"
+      "updated_at": "2027-01-02 03:48:48.624679+00:00"
     },
     {
       "model_id": "google/gemini-3-pro-image",
@@ -6811,7 +6838,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.396161+00:00"
+      "updated_at": "2027-01-02 03:48:48.624686+00:00"
     },
     {
       "model_id": "z-ai/glm-5.2",
@@ -6838,7 +6865,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396168+00:00"
+      "updated_at": "2027-01-02 03:48:48.624691+00:00"
     },
     {
       "model_id": "moonshotai/kimi-k2.7-code",
@@ -6865,7 +6892,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396173+00:00"
+      "updated_at": "2027-01-02 03:48:48.624695+00:00"
     },
     {
       "model_id": "~anthropic/claude-fable-latest",
@@ -6893,7 +6920,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.396177+00:00"
+      "updated_at": "2027-01-02 03:48:48.624702+00:00"
     },
     {
       "model_id": "anthropic/claude-fable-5",
@@ -6921,7 +6948,7 @@
       "metadata": {
         "architecture": "Claude"
       },
-      "updated_at": "2027-01-01 04:14:06.396183+00:00"
+      "updated_at": "2027-01-02 03:48:48.624706+00:00"
     },
     {
       "model_id": "nvidia/nemotron-3-ultra-550b-a55b",
@@ -6948,7 +6975,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396187+00:00"
+      "updated_at": "2027-01-02 03:48:48.624711+00:00"
     },
     {
       "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -6975,7 +7002,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396192+00:00"
+      "updated_at": "2027-01-02 03:48:48.624718+00:00"
     },
     {
       "model_id": "qwen/qwen3.7-plus",
@@ -7002,7 +7029,7 @@
       "metadata": {
         "architecture": "Qwen"
       },
-      "updated_at": "2027-01-01 04:14:06.396197+00:00"
+      "updated_at": "2027-01-02 03:48:48.624723+00:00"
     },
     {
       "model_id": "qwen/qwen3.7-plus:batch",
@@ -7029,7 +7056,7 @@
       "metadata": {
         "architecture": "Qwen"
       },
-      "updated_at": "2027-01-01 04:14:06.396204+00:00"
+      "updated_at": "2027-01-02 03:48:48.624727+00:00"
     },
     {
       "model_id": "minimax/minimax-m3",
@@ -7057,7 +7084,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396208+00:00"
+      "updated_at": "2027-01-02 03:48:48.624731+00:00"
     },
     {
       "model_id": "minimax/minimax-m3:batch",
@@ -7085,7 +7112,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396212+00:00"
+      "updated_at": "2027-01-02 03:48:48.624736+00:00"
     },
     {
       "model_id": "stepfun/step-3.7-flash",
@@ -7113,7 +7140,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396217+00:00"
+      "updated_at": "2027-01-02 03:48:48.624753+00:00"
     },
     {
       "model_id": "anthropic/claude-opus-4.8",
@@ -7141,7 +7168,7 @@
       "metadata": {
         "architecture": "Claude"
       },
-      "updated_at": "2027-01-01 04:14:06.396222+00:00"
+      "updated_at": "2027-01-02 03:48:48.624759+00:00"
     },
     {
       "model_id": "qwen/qwen3.7-max",
@@ -7168,7 +7195,7 @@
       "metadata": {
         "architecture": "Qwen"
       },
-      "updated_at": "2027-01-01 04:14:06.396229+00:00"
+      "updated_at": "2027-01-02 03:48:48.624763+00:00"
     },
     {
       "model_id": "google/gemini-3.5-flash",
@@ -7198,7 +7225,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.396236+00:00"
+      "updated_at": "2027-01-02 03:48:48.624769+00:00"
     },
     {
       "model_id": "google/gemini-3.5-flash:batch",
@@ -7228,7 +7255,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.396240+00:00"
+      "updated_at": "2027-01-02 03:48:48.624775+00:00"
     },
     {
       "model_id": "perceptron/perceptron-mk1",
@@ -7256,7 +7283,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396246+00:00"
+      "updated_at": "2027-01-02 03:48:48.624781+00:00"
     },
     {
       "model_id": "google/gemini-3.1-flash-lite",
@@ -7286,7 +7313,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.396252+00:00"
+      "updated_at": "2027-01-02 03:48:48.624787+00:00"
     },
     {
       "model_id": "google/gemini-3.1-flash-lite:batch",
@@ -7316,7 +7343,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.396257+00:00"
+      "updated_at": "2027-01-02 03:48:48.624793+00:00"
     },
     {
       "model_id": "openai/gpt-chat-latest",
@@ -7344,7 +7371,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396263+00:00"
+      "updated_at": "2027-01-02 03:48:48.624819+00:00"
     },
     {
       "model_id": "x-ai/grok-4.3",
@@ -7372,7 +7399,7 @@
       "metadata": {
         "architecture": "Grok"
       },
-      "updated_at": "2027-01-01 04:14:06.396268+00:00"
+      "updated_at": "2027-01-02 03:48:48.624825+00:00"
     },
     {
       "model_id": "x-ai/grok-4.3:batch",
@@ -7400,7 +7427,7 @@
       "metadata": {
         "architecture": "Grok"
       },
-      "updated_at": "2027-01-01 04:14:06.396274+00:00"
+      "updated_at": "2027-01-02 03:48:48.624830+00:00"
     },
     {
       "model_id": "mistralai/mistral-medium-3-5",
@@ -7428,7 +7455,7 @@
       "metadata": {
         "architecture": "Mistral"
       },
-      "updated_at": "2027-01-01 04:14:06.396298+00:00"
+      "updated_at": "2027-01-02 03:48:48.624834+00:00"
     },
     {
       "model_id": "mistralai/mistral-medium-3-5:batch",
@@ -7456,7 +7483,7 @@
       "metadata": {
         "architecture": "Mistral"
       },
-      "updated_at": "2027-01-01 04:14:06.396302+00:00"
+      "updated_at": "2027-01-02 03:48:48.624840+00:00"
     },
     {
       "model_id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -7485,7 +7512,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396309+00:00"
+      "updated_at": "2027-01-02 03:48:48.624845+00:00"
     },
     {
       "model_id": "~anthropic/claude-haiku-latest",
@@ -7513,7 +7540,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.396316+00:00"
+      "updated_at": "2027-01-02 03:48:48.624849+00:00"
     },
     {
       "model_id": "~openai/gpt-mini-latest",
@@ -7541,7 +7568,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.396320+00:00"
+      "updated_at": "2027-01-02 03:48:48.624853+00:00"
     },
     {
       "model_id": "~google/gemini-pro-latest",
@@ -7571,7 +7598,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.396324+00:00"
+      "updated_at": "2027-01-02 03:48:48.624860+00:00"
     },
     {
       "model_id": "~moonshotai/kimi-latest",
@@ -7599,7 +7626,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.396330+00:00"
+      "updated_at": "2027-01-02 03:48:48.624866+00:00"
     },
     {
       "model_id": "~google/gemini-flash-latest",
@@ -7629,7 +7656,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.396335+00:00"
+      "updated_at": "2027-01-02 03:48:48.624870+00:00"
     },
     {
       "model_id": "~anthropic/claude-sonnet-latest",
@@ -7657,7 +7684,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.396339+00:00"
+      "updated_at": "2027-01-02 03:48:48.624875+00:00"
     },
     {
       "model_id": "qwen/qwen3.5-plus-20260420",
@@ -7685,7 +7712,7 @@
       "metadata": {
         "architecture": "Qwen3"
       },
-      "updated_at": "2027-01-01 04:14:06.396345+00:00"
+      "updated_at": "2027-01-02 03:48:48.624881+00:00"
     },
     {
       "model_id": "qwen/qwen3.6-flash",
@@ -7713,7 +7740,7 @@
       "metadata": {
         "architecture": "Qwen3"
       },
-      "updated_at": "2027-01-01 04:14:06.396350+00:00"
+      "updated_at": "2027-01-02 03:48:48.624885+00:00"
     },
     {
       "model_id": "qwen/qwen3.6-35b-a3b",
@@ -7741,7 +7768,7 @@
       "metadata": {
         "architecture": "Qwen"
       },
-      "updated_at": "2027-01-01 04:14:06.396354+00:00"
+      "updated_at": "2027-01-02 03:48:48.624889+00:00"
     },
     {
       "model_id": "qwen/qwen3.6-27b",
@@ -7769,7 +7796,7 @@
       "metadata": {
         "architecture": "Qwen3"
       },
-      "updated_at": "2027-01-01 04:14:06.396360+00:00"
+      "updated_at": "2027-01-02 03:48:48.624894+00:00"
     },
     {
       "model_id": "qwen/qwen3.6-27b:tee",
@@ -7797,7 +7824,7 @@
       "metadata": {
         "architecture": "Qwen3"
       },
-      "updated_at": "2027-01-01 04:14:06.396368+00:00"
+      "updated_at": "2027-01-02 03:48:48.624900+00:00"
     },
     {
       "model_id": "openai/gpt-5.5-pro",
@@ -7825,7 +7852,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396374+00:00"
+      "updated_at": "2027-01-02 03:48:48.624907+00:00"
     },
     {
       "model_id": "openai/gpt-5.5",
@@ -7853,7 +7880,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396380+00:00"
+      "updated_at": "2027-01-02 03:48:48.624912+00:00"
     },
     {
       "model_id": "deepseek/deepseek-v4-pro",
@@ -7880,7 +7907,7 @@
       "metadata": {
         "architecture": "DeepSeek"
       },
-      "updated_at": "2027-01-01 04:14:06.396385+00:00"
+      "updated_at": "2027-01-02 03:48:48.624919+00:00"
     },
     {
       "model_id": "deepseek/deepseek-v4-flash",
@@ -7907,7 +7934,7 @@
       "metadata": {
         "architecture": "DeepSeek"
       },
-      "updated_at": "2027-01-01 04:14:06.396390+00:00"
+      "updated_at": "2027-01-02 03:48:48.624923+00:00"
     },
     {
       "model_id": "openai/gpt-5.4-image-2",
@@ -7936,7 +7963,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396394+00:00"
+      "updated_at": "2027-01-02 03:48:48.624929+00:00"
     },
     {
       "model_id": "~anthropic/claude-opus-latest",
@@ -7964,7 +7991,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.396400+00:00"
+      "updated_at": "2027-01-02 03:48:48.624933+00:00"
     },
     {
       "model_id": "moonshotai/kimi-k2.6",
@@ -7991,7 +8018,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396405+00:00"
+      "updated_at": "2027-01-02 03:48:48.624940+00:00"
     },
     {
       "model_id": "anthropic/claude-opus-4.7",
@@ -8019,7 +8046,7 @@
       "metadata": {
         "architecture": "Claude"
       },
-      "updated_at": "2027-01-01 04:14:06.396412+00:00"
+      "updated_at": "2027-01-02 03:48:48.624944+00:00"
     },
     {
       "model_id": "z-ai/glm-5.1",
@@ -8028,8 +8055,8 @@
       "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
       "context_length": 204800,
       "pricing": {
-        "prompt": 1.95e-06,
-        "completion": 6.2e-06,
+        "prompt": 1.19e-06,
+        "completion": 3.74e-06,
         "image": null,
         "request": null,
         "currency": "USD"
@@ -8046,7 +8073,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396416+00:00"
+      "updated_at": "2027-01-02 03:48:48.624948+00:00"
     },
     {
       "model_id": "z-ai/glm-5.1:tee",
@@ -8073,7 +8100,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396421+00:00"
+      "updated_at": "2027-01-02 03:48:48.624953+00:00"
     },
     {
       "model_id": "google/gemma-4-26b-a4b-it",
@@ -8082,8 +8109,8 @@
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "context_length": 262144,
       "pricing": {
-        "prompt": 4.55e-08,
-        "completion": 2.21e-07,
+        "prompt": 3.2878e-08,
+        "completion": 1.20553e-07,
         "image": null,
         "request": null,
         "currency": "USD"
@@ -8101,7 +8128,7 @@
       "metadata": {
         "architecture": "Gemma"
       },
-      "updated_at": "2027-01-01 04:14:06.396427+00:00"
+      "updated_at": "2027-01-02 03:48:48.624959+00:00"
     },
     {
       "model_id": "google/gemma-4-26b-a4b-it:free",
@@ -8129,7 +8156,7 @@
       "metadata": {
         "architecture": "Gemma"
       },
-      "updated_at": "2027-01-01 04:14:06.396439+00:00"
+      "updated_at": "2027-01-02 03:48:48.624965+00:00"
     },
     {
       "model_id": "google/gemma-4-26b-a4b-it:tee",
@@ -8157,7 +8184,7 @@
       "metadata": {
         "architecture": "Gemma"
       },
-      "updated_at": "2027-01-01 04:14:06.396443+00:00"
+      "updated_at": "2027-01-02 03:48:48.624970+00:00"
     },
     {
       "model_id": "google/gemma-4-31b-it",
@@ -8166,8 +8193,8 @@
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
       "context_length": 262144,
       "pricing": {
-        "prompt": 7.9e-08,
-        "completion": 1.32e-07,
+        "prompt": 5.9e-08,
+        "completion": 9.8e-08,
         "image": null,
         "request": null,
         "currency": "USD"
@@ -8185,7 +8212,7 @@
       "metadata": {
         "architecture": "Gemma"
       },
-      "updated_at": "2027-01-01 04:14:06.396448+00:00"
+      "updated_at": "2027-01-02 03:48:48.624979+00:00"
     },
     {
       "model_id": "google/gemma-4-31b-it:free",
@@ -8213,7 +8240,7 @@
       "metadata": {
         "architecture": "Gemma"
       },
-      "updated_at": "2027-01-01 04:14:06.396452+00:00"
+      "updated_at": "2027-01-02 03:48:48.624984+00:00"
     },
     {
       "model_id": "google/gemma-4-31b-it:tee",
@@ -8241,7 +8268,7 @@
       "metadata": {
         "architecture": "Gemma"
       },
-      "updated_at": "2027-01-01 04:14:06.396458+00:00"
+      "updated_at": "2027-01-02 03:48:48.624988+00:00"
     },
     {
       "model_id": "qwen/qwen3.6-plus",
@@ -8269,7 +8296,7 @@
       "metadata": {
         "architecture": "Qwen3"
       },
-      "updated_at": "2027-01-01 04:14:06.396462+00:00"
+      "updated_at": "2027-01-02 03:48:48.624992+00:00"
     },
     {
       "model_id": "z-ai/glm-5v-turbo",
@@ -8297,7 +8324,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396467+00:00"
+      "updated_at": "2027-01-02 03:48:48.624997+00:00"
     },
     {
       "model_id": "x-ai/grok-4.20-multi-agent",
@@ -8325,7 +8352,7 @@
       "metadata": {
         "architecture": "Grok"
       },
-      "updated_at": "2027-01-01 04:14:06.396471+00:00"
+      "updated_at": "2027-01-02 03:48:48.625005+00:00"
     },
     {
       "model_id": "x-ai/grok-4.20",
@@ -8353,7 +8380,7 @@
       "metadata": {
         "architecture": "Grok"
       },
-      "updated_at": "2027-01-01 04:14:06.396479+00:00"
+      "updated_at": "2027-01-02 03:48:48.625011+00:00"
     },
     {
       "model_id": "google/lyria-3-pro-preview",
@@ -8381,7 +8408,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396485+00:00"
+      "updated_at": "2027-01-02 03:48:48.625015+00:00"
     },
     {
       "model_id": "google/lyria-3-clip-preview",
@@ -8409,7 +8436,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396491+00:00"
+      "updated_at": "2027-01-02 03:48:48.625019+00:00"
     },
     {
       "model_id": "rekaai/reka-edge",
@@ -8437,7 +8464,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396495+00:00"
+      "updated_at": "2027-01-02 03:48:48.625025+00:00"
     },
     {
       "model_id": "minimax/minimax-m2.7",
@@ -8464,7 +8491,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396501+00:00"
+      "updated_at": "2027-01-02 03:48:48.625030+00:00"
     },
     {
       "model_id": "openai/gpt-5.4-nano",
@@ -8492,7 +8519,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396506+00:00"
+      "updated_at": "2027-01-02 03:48:48.625036+00:00"
     },
     {
       "model_id": "openai/gpt-5.4-mini",
@@ -8520,7 +8547,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396511+00:00"
+      "updated_at": "2027-01-02 03:48:48.625041+00:00"
     },
     {
       "model_id": "mistralai/mistral-small-2603",
@@ -8547,7 +8574,7 @@
       "metadata": {
         "architecture": "Mistral"
       },
-      "updated_at": "2027-01-01 04:14:06.396517+00:00"
+      "updated_at": "2027-01-02 03:48:48.625046+00:00"
     },
     {
       "model_id": "mistralai/mistral-small-2603:batch",
@@ -8574,7 +8601,7 @@
       "metadata": {
         "architecture": "Mistral"
       },
-      "updated_at": "2027-01-01 04:14:06.396522+00:00"
+      "updated_at": "2027-01-02 03:48:48.625050+00:00"
     },
     {
       "model_id": "nvidia/nemotron-3-super-120b-a12b",
@@ -8601,7 +8628,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396526+00:00"
+      "updated_at": "2027-01-02 03:48:48.625054+00:00"
     },
     {
       "model_id": "bytedance-seed/seed-2.0-lite",
@@ -8629,7 +8656,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396530+00:00"
+      "updated_at": "2027-01-02 03:48:48.625060+00:00"
     },
     {
       "model_id": "qwen/qwen3.5-9b",
@@ -8657,7 +8684,7 @@
       "metadata": {
         "architecture": "Qwen3"
       },
-      "updated_at": "2027-01-01 04:14:06.396537+00:00"
+      "updated_at": "2027-01-02 03:48:48.625065+00:00"
     },
     {
       "model_id": "openai/gpt-5.4-pro",
@@ -8685,7 +8712,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396542+00:00"
+      "updated_at": "2027-01-02 03:48:48.625069+00:00"
     },
     {
       "model_id": "openai/gpt-5.4",
@@ -8713,7 +8740,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396546+00:00"
+      "updated_at": "2027-01-02 03:48:48.625073+00:00"
     },
     {
       "model_id": "bytedance-seed/seed-2.0-mini",
@@ -8741,7 +8768,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396550+00:00"
+      "updated_at": "2027-01-02 03:48:48.625078+00:00"
     },
     {
       "model_id": "qwen/qwen3.5-35b-a3b",
@@ -8769,7 +8796,7 @@
       "metadata": {
         "architecture": "Qwen3"
       },
-      "updated_at": "2027-01-01 04:14:06.396557+00:00"
+      "updated_at": "2027-01-02 03:48:48.625085+00:00"
     },
     {
       "model_id": "qwen/qwen3.5-27b",
@@ -8797,7 +8824,7 @@
       "metadata": {
         "architecture": "Qwen3"
       },
-      "updated_at": "2027-01-01 04:14:06.396561+00:00"
+      "updated_at": "2027-01-02 03:48:48.625091+00:00"
     },
     {
       "model_id": "qwen/qwen3.5-27b:tee",
@@ -8825,7 +8852,7 @@
       "metadata": {
         "architecture": "Qwen3"
       },
-      "updated_at": "2027-01-01 04:14:06.396565+00:00"
+      "updated_at": "2027-01-02 03:48:48.625096+00:00"
     },
     {
       "model_id": "qwen/qwen3.5-122b-a10b",
@@ -8853,7 +8880,7 @@
       "metadata": {
         "architecture": "Qwen3"
       },
-      "updated_at": "2027-01-01 04:14:06.396570+00:00"
+      "updated_at": "2027-01-02 03:48:48.625102+00:00"
     },
     {
       "model_id": "qwen/qwen3.5-flash-02-23",
@@ -8881,7 +8908,7 @@
       "metadata": {
         "architecture": "Qwen3"
       },
-      "updated_at": "2027-01-01 04:14:06.396579+00:00"
+      "updated_at": "2027-01-02 03:48:48.625107+00:00"
     },
     {
       "model_id": "google/gemini-3.1-pro-preview-customtools",
@@ -8911,7 +8938,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.396585+00:00"
+      "updated_at": "2027-01-02 03:48:48.625111+00:00"
     },
     {
       "model_id": "openai/gpt-5.3-codex",
@@ -8939,7 +8966,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396591+00:00"
+      "updated_at": "2027-01-02 03:48:48.625115+00:00"
     },
     {
       "model_id": "aion-labs/aion-2.0",
@@ -8966,7 +8993,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396595+00:00"
+      "updated_at": "2027-01-02 03:48:48.625121+00:00"
     },
     {
       "model_id": "google/gemini-3.1-pro-preview",
@@ -8996,7 +9023,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.396602+00:00"
+      "updated_at": "2027-01-02 03:48:48.625128+00:00"
     },
     {
       "model_id": "google/gemini-3.1-pro-preview:batch",
@@ -9026,7 +9053,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.396608+00:00"
+      "updated_at": "2027-01-02 03:48:48.625132+00:00"
     },
     {
       "model_id": "anthropic/claude-sonnet-4.6",
@@ -9054,7 +9081,7 @@
       "metadata": {
         "architecture": "Claude"
       },
-      "updated_at": "2027-01-01 04:14:06.396612+00:00"
+      "updated_at": "2027-01-02 03:48:48.625138+00:00"
     },
     {
       "model_id": "qwen/qwen3.5-plus-02-15",
@@ -9082,7 +9109,7 @@
       "metadata": {
         "architecture": "Qwen3"
       },
-      "updated_at": "2027-01-01 04:14:06.396616+00:00"
+      "updated_at": "2027-01-02 03:48:48.625143+00:00"
     },
     {
       "model_id": "qwen/qwen3.5-397b-a17b",
@@ -9110,7 +9137,7 @@
       "metadata": {
         "architecture": "Qwen3"
       },
-      "updated_at": "2027-01-01 04:14:06.396621+00:00"
+      "updated_at": "2027-01-02 03:48:48.625168+00:00"
     },
     {
       "model_id": "minimax/minimax-m2.5",
@@ -9137,7 +9164,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396625+00:00"
+      "updated_at": "2027-01-02 03:48:48.625172+00:00"
     },
     {
       "model_id": "z-ai/glm-5",
@@ -9164,7 +9191,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396629+00:00"
+      "updated_at": "2027-01-02 03:48:48.625177+00:00"
     },
     {
       "model_id": "anthropic/claude-opus-4.6",
@@ -9192,7 +9219,7 @@
       "metadata": {
         "architecture": "Claude"
       },
-      "updated_at": "2027-01-01 04:14:06.396655+00:00"
+      "updated_at": "2027-01-02 03:48:48.625183+00:00"
     },
     {
       "model_id": "qwen/qwen3-coder-next",
@@ -9219,7 +9246,7 @@
       "metadata": {
         "architecture": "Qwen"
       },
-      "updated_at": "2027-01-01 04:14:06.396662+00:00"
+      "updated_at": "2027-01-02 03:48:48.625188+00:00"
     },
     {
       "model_id": "qwen/qwen3-coder-next:tee",
@@ -9246,7 +9273,7 @@
       "metadata": {
         "architecture": "Qwen"
       },
-      "updated_at": "2027-01-01 04:14:06.396667+00:00"
+      "updated_at": "2027-01-02 03:48:48.625192+00:00"
     },
     {
       "model_id": "moonshotai/kimi-k2.5",
@@ -9273,7 +9300,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396671+00:00"
+      "updated_at": "2027-01-02 03:48:48.625198+00:00"
     },
     {
       "model_id": "writer/palmyra-x5",
@@ -9300,7 +9327,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396675+00:00"
+      "updated_at": "2027-01-02 03:48:48.625203+00:00"
     },
     {
       "model_id": "openai/gpt-audio",
@@ -9328,7 +9355,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396681+00:00"
+      "updated_at": "2027-01-02 03:48:48.625211+00:00"
     },
     {
       "model_id": "openai/gpt-audio-mini",
@@ -9356,7 +9383,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396687+00:00"
+      "updated_at": "2027-01-02 03:48:48.625217+00:00"
     },
     {
       "model_id": "z-ai/glm-4.7-flash",
@@ -9383,7 +9410,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396691+00:00"
+      "updated_at": "2027-01-02 03:48:48.625221+00:00"
     },
     {
       "model_id": "openai/gpt-5.2-codex",
@@ -9410,7 +9437,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396696+00:00"
+      "updated_at": "2027-01-02 03:48:48.625228+00:00"
     },
     {
       "model_id": "z-ai/glm-4.7",
@@ -9437,7 +9464,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396701+00:00"
+      "updated_at": "2027-01-02 03:48:48.625233+00:00"
     },
     {
       "model_id": "google/gemini-3-flash-preview",
@@ -9467,7 +9494,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.396708+00:00"
+      "updated_at": "2027-01-02 03:48:48.625239+00:00"
     },
     {
       "model_id": "google/gemini-3-flash-preview:batch",
@@ -9497,7 +9524,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.396713+00:00"
+      "updated_at": "2027-01-02 03:48:48.625246+00:00"
     },
     {
       "model_id": "openai/gpt-5.2-pro",
@@ -9525,7 +9552,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396719+00:00"
+      "updated_at": "2027-01-02 03:48:48.625250+00:00"
     },
     {
       "model_id": "openai/gpt-5.2",
@@ -9553,7 +9580,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396725+00:00"
+      "updated_at": "2027-01-02 03:48:48.625254+00:00"
     },
     {
       "model_id": "relace/relace-search",
@@ -9580,7 +9607,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396729+00:00"
+      "updated_at": "2027-01-02 03:48:48.625258+00:00"
     },
     {
       "model_id": "z-ai/glm-4.6v",
@@ -9608,7 +9635,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396733+00:00"
+      "updated_at": "2027-01-02 03:48:48.625263+00:00"
     },
     {
       "model_id": "openai/gpt-5.1-codex-max",
@@ -9635,7 +9662,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396738+00:00"
+      "updated_at": "2027-01-02 03:48:48.625267+00:00"
     },
     {
       "model_id": "amazon/nova-2-lite-v1",
@@ -9664,7 +9691,7 @@
       "metadata": {
         "architecture": "Nova"
       },
-      "updated_at": "2027-01-01 04:14:06.396743+00:00"
+      "updated_at": "2027-01-02 03:48:48.625274+00:00"
     },
     {
       "model_id": "mistralai/ministral-14b-2512",
@@ -9691,7 +9718,7 @@
       "metadata": {
         "architecture": "Mistral"
       },
-      "updated_at": "2027-01-01 04:14:06.396749+00:00"
+      "updated_at": "2027-01-02 03:48:48.625279+00:00"
     },
     {
       "model_id": "mistralai/ministral-8b-2512",
@@ -9718,7 +9745,7 @@
       "metadata": {
         "architecture": "Mistral"
       },
-      "updated_at": "2027-01-01 04:14:06.396753+00:00"
+      "updated_at": "2027-01-02 03:48:48.625285+00:00"
     },
     {
       "model_id": "mistralai/ministral-8b-2512:batch",
@@ -9745,7 +9772,7 @@
       "metadata": {
         "architecture": "Mistral"
       },
-      "updated_at": "2027-01-01 04:14:06.396758+00:00"
+      "updated_at": "2027-01-02 03:48:48.625290+00:00"
     },
     {
       "model_id": "mistralai/ministral-3b-2512",
@@ -9772,7 +9799,7 @@
       "metadata": {
         "architecture": "Mistral"
       },
-      "updated_at": "2027-01-01 04:14:06.396764+00:00"
+      "updated_at": "2027-01-02 03:48:48.625294+00:00"
     },
     {
       "model_id": "mistralai/mistral-large-2512",
@@ -9800,7 +9827,7 @@
       "metadata": {
         "architecture": "Mistral"
       },
-      "updated_at": "2027-01-01 04:14:06.396768+00:00"
+      "updated_at": "2027-01-02 03:48:48.625298+00:00"
     },
     {
       "model_id": "mistralai/mistral-large-2512:batch",
@@ -9828,7 +9855,7 @@
       "metadata": {
         "architecture": "Mistral"
       },
-      "updated_at": "2027-01-01 04:14:06.396773+00:00"
+      "updated_at": "2027-01-02 03:48:48.625305+00:00"
     },
     {
       "model_id": "deepseek/deepseek-v3.2",
@@ -9855,7 +9882,7 @@
       "metadata": {
         "architecture": "DeepSeek"
       },
-      "updated_at": "2027-01-01 04:14:06.396780+00:00"
+      "updated_at": "2027-01-02 03:48:48.625309+00:00"
     },
     {
       "model_id": "deepseek/deepseek-v3.2:tee",
@@ -9882,7 +9909,7 @@
       "metadata": {
         "architecture": "DeepSeek"
       },
-      "updated_at": "2027-01-01 04:14:06.396785+00:00"
+      "updated_at": "2027-01-02 03:48:48.625313+00:00"
     },
     {
       "model_id": "anthropic/claude-opus-4.5",
@@ -9910,7 +9937,7 @@
       "metadata": {
         "architecture": "Claude"
       },
-      "updated_at": "2027-01-01 04:14:06.396789+00:00"
+      "updated_at": "2027-01-02 03:48:48.625317+00:00"
     },
     {
       "model_id": "openai/gpt-5.1",
@@ -9938,7 +9965,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396795+00:00"
+      "updated_at": "2027-01-02 03:48:48.625325+00:00"
     },
     {
       "model_id": "openai/gpt-5.1-codex",
@@ -9965,7 +9992,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396803+00:00"
+      "updated_at": "2027-01-02 03:48:48.625330+00:00"
     },
     {
       "model_id": "openai/gpt-5.1-codex-mini",
@@ -9992,7 +10019,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396808+00:00"
+      "updated_at": "2027-01-02 03:48:48.625336+00:00"
     },
     {
       "model_id": "perplexity/sonar-pro-search",
@@ -10019,7 +10046,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396814+00:00"
+      "updated_at": "2027-01-02 03:48:48.625340+00:00"
     },
     {
       "model_id": "mistralai/voxtral-small-24b-2507",
@@ -10047,7 +10074,7 @@
       "metadata": {
         "architecture": "Mistral"
       },
-      "updated_at": "2027-01-01 04:14:06.396818+00:00"
+      "updated_at": "2027-01-02 03:48:48.625346+00:00"
     },
     {
       "model_id": "openai/gpt-oss-safeguard-20b",
@@ -10056,8 +10083,8 @@
       "description": "gpt-oss-safeguard-20b is a safety reasoning model from OpenAI built upon gpt-oss-20b. This open-weight, 21B-parameter Mixture-of-Experts (MoE) model offers lower latency for safety tasks like content classification, LLM filtering, and trust...",
       "context_length": 131072,
       "pricing": {
-        "prompt": 1.7e-07,
-        "completion": 3.6e-07,
+        "prompt": 7e-08,
+        "completion": 2e-07,
         "image": null,
         "request": null,
         "currency": "USD"
@@ -10074,7 +10101,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396823+00:00"
+      "updated_at": "2027-01-02 03:48:48.625349+00:00"
     },
     {
       "model_id": "anthropic/claude-haiku-4.5",
@@ -10102,7 +10129,7 @@
       "metadata": {
         "architecture": "Claude"
       },
-      "updated_at": "2027-01-01 04:14:06.396827+00:00"
+      "updated_at": "2027-01-02 03:48:48.625353+00:00"
     },
     {
       "model_id": "qwen/qwen3-vl-8b-instruct",
@@ -10129,7 +10156,7 @@
       "metadata": {
         "architecture": "Qwen3"
       },
-      "updated_at": "2027-01-01 04:14:06.396833+00:00"
+      "updated_at": "2027-01-02 03:48:48.625359+00:00"
     },
     {
       "model_id": "google/gemini-2.5-flash-image",
@@ -10157,7 +10184,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.396838+00:00"
+      "updated_at": "2027-01-02 03:48:48.625367+00:00"
     },
     {
       "model_id": "qwen/qwen3-vl-30b-a3b-instruct",
@@ -10184,7 +10211,7 @@
       "metadata": {
         "architecture": "Qwen3"
       },
-      "updated_at": "2027-01-01 04:14:06.396846+00:00"
+      "updated_at": "2027-01-02 03:48:48.625371+00:00"
     },
     {
       "model_id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
@@ -10211,7 +10238,7 @@
       "metadata": {
         "architecture": "Qwen3"
       },
-      "updated_at": "2027-01-01 04:14:06.396850+00:00"
+      "updated_at": "2027-01-02 03:48:48.625376+00:00"
     },
     {
       "model_id": "z-ai/glm-4.6",
@@ -10238,7 +10265,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396854+00:00"
+      "updated_at": "2027-01-02 03:48:48.625382+00:00"
     },
     {
       "model_id": "anthropic/claude-sonnet-4.5",
@@ -10266,7 +10293,7 @@
       "metadata": {
         "architecture": "Claude"
       },
-      "updated_at": "2027-01-01 04:14:06.396858+00:00"
+      "updated_at": "2027-01-02 03:48:48.625388+00:00"
     },
     {
       "model_id": "deepseek/deepseek-v3.2-exp",
@@ -10293,7 +10320,7 @@
       "metadata": {
         "architecture": "DeepSeek"
       },
-      "updated_at": "2027-01-01 04:14:06.396864+00:00"
+      "updated_at": "2027-01-02 03:48:48.625392+00:00"
     },
     {
       "model_id": "thedrummer/cydonia-24b-v4.1",
@@ -10320,7 +10347,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396868+00:00"
+      "updated_at": "2027-01-02 03:48:48.625397+00:00"
     },
     {
       "model_id": "relace/relace-apply-3",
@@ -10347,7 +10374,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396875+00:00"
+      "updated_at": "2027-01-02 03:48:48.625402+00:00"
     },
     {
       "model_id": "qwen/qwen3-vl-235b-a22b-instruct",
@@ -10374,7 +10401,7 @@
       "metadata": {
         "architecture": "Qwen3"
       },
-      "updated_at": "2027-01-01 04:14:06.396880+00:00"
+      "updated_at": "2027-01-02 03:48:48.625406+00:00"
     },
     {
       "model_id": "deepseek/deepseek-v3.1-terminus",
@@ -10401,7 +10428,7 @@
       "metadata": {
         "architecture": "DeepSeek"
       },
-      "updated_at": "2027-01-01 04:14:06.396886+00:00"
+      "updated_at": "2027-01-02 03:48:48.625410+00:00"
     },
     {
       "model_id": "qwen/qwen3-coder-flash",
@@ -10428,7 +10455,7 @@
       "metadata": {
         "architecture": "Qwen3"
       },
-      "updated_at": "2027-01-01 04:14:06.396890+00:00"
+      "updated_at": "2027-01-02 03:48:48.625418+00:00"
     },
     {
       "model_id": "qwen/qwen3-next-80b-a3b-instruct",
@@ -10455,7 +10482,7 @@
       "metadata": {
         "architecture": "Qwen3"
       },
-      "updated_at": "2027-01-01 04:14:06.396895+00:00"
+      "updated_at": "2027-01-02 03:48:48.625424+00:00"
     },
     {
       "model_id": "deepseek/deepseek-chat-v3.1",
@@ -10482,7 +10509,7 @@
       "metadata": {
         "architecture": "DeepSeek"
       },
-      "updated_at": "2027-01-01 04:14:06.396900+00:00"
+      "updated_at": "2027-01-02 03:48:48.625429+00:00"
     },
     {
       "model_id": "openai/gpt-5",
@@ -10510,7 +10537,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396906+00:00"
+      "updated_at": "2027-01-02 03:48:48.625436+00:00"
     },
     {
       "model_id": "openai/gpt-5-mini",
@@ -10538,7 +10565,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396912+00:00"
+      "updated_at": "2027-01-02 03:48:48.625440+00:00"
     },
     {
       "model_id": "openai/gpt-5-nano",
@@ -10566,7 +10593,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396916+00:00"
+      "updated_at": "2027-01-02 03:48:48.625445+00:00"
     },
     {
       "model_id": "openai/gpt-oss-120b",
@@ -10593,7 +10620,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396921+00:00"
+      "updated_at": "2027-01-02 03:48:48.625449+00:00"
     },
     {
       "model_id": "openai/gpt-oss-120b:batch",
@@ -10620,7 +10647,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396925+00:00"
+      "updated_at": "2027-01-02 03:48:48.625453+00:00"
     },
     {
       "model_id": "openai/gpt-oss-120b:tee",
@@ -10647,7 +10674,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396929+00:00"
+      "updated_at": "2027-01-02 03:48:48.625458+00:00"
     },
     {
       "model_id": "openai/gpt-oss-20b",
@@ -10674,7 +10701,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396934+00:00"
+      "updated_at": "2027-01-02 03:48:48.625465+00:00"
     },
     {
       "model_id": "openai/gpt-oss-20b:batch",
@@ -10701,7 +10728,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.396941+00:00"
+      "updated_at": "2027-01-02 03:48:48.625471+00:00"
     },
     {
       "model_id": "anthropic/claude-opus-4.1",
@@ -10729,7 +10756,7 @@
       "metadata": {
         "architecture": "Claude"
       },
-      "updated_at": "2027-01-01 04:14:06.396946+00:00"
+      "updated_at": "2027-01-02 03:48:48.625475+00:00"
     },
     {
       "model_id": "qwen/qwen3-coder-30b-a3b-instruct",
@@ -10738,8 +10765,8 @@
       "description": "Qwen3-Coder-30B-A3B-Instruct is a 30.5B parameter Mixture-of-Experts (MoE) model with 128 experts (8 active per forward pass), designed for advanced code generation, repository-scale understanding, and agentic tool use. Built on the...",
       "context_length": 262144,
       "pricing": {
-        "prompt": 7e-08,
-        "completion": 2.8e-07,
+        "prompt": 1.5e-07,
+        "completion": 6e-07,
         "image": null,
         "request": null,
         "currency": "USD"
@@ -10756,7 +10783,7 @@
       "metadata": {
         "architecture": "Qwen3"
       },
-      "updated_at": "2027-01-01 04:14:06.396950+00:00"
+      "updated_at": "2027-01-02 03:48:48.625479+00:00"
     },
     {
       "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
@@ -10783,7 +10810,7 @@
       "metadata": {
         "architecture": "Qwen3"
       },
-      "updated_at": "2027-01-01 04:14:06.396954+00:00"
+      "updated_at": "2027-01-02 03:48:48.625484+00:00"
     },
     {
       "model_id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
@@ -10810,7 +10837,7 @@
       "metadata": {
         "architecture": "Qwen3"
       },
-      "updated_at": "2027-01-01 04:14:06.396961+00:00"
+      "updated_at": "2027-01-02 03:48:48.625491+00:00"
     },
     {
       "model_id": "z-ai/glm-4.5-air",
@@ -10837,7 +10864,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396966+00:00"
+      "updated_at": "2027-01-02 03:48:48.625495+00:00"
     },
     {
       "model_id": "qwen/qwen3-coder",
@@ -10864,7 +10891,7 @@
       "metadata": {
         "architecture": "Qwen3"
       },
-      "updated_at": "2027-01-01 04:14:06.396970+00:00"
+      "updated_at": "2027-01-02 03:48:48.625519+00:00"
     },
     {
       "model_id": "bytedance/ui-tars-1.5-7b",
@@ -10891,7 +10918,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.396974+00:00"
+      "updated_at": "2027-01-02 03:48:48.625526+00:00"
     },
     {
       "model_id": "google/gemini-2.5-flash-lite",
@@ -10921,7 +10948,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.396980+00:00"
+      "updated_at": "2027-01-02 03:48:48.625531+00:00"
     },
     {
       "model_id": "qwen/qwen3-235b-a22b-2507",
@@ -10948,7 +10975,7 @@
       "metadata": {
         "architecture": "Qwen3"
       },
-      "updated_at": "2027-01-01 04:14:06.397004+00:00"
+      "updated_at": "2027-01-02 03:48:48.625536+00:00"
     },
     {
       "model_id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
@@ -10975,7 +11002,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.397009+00:00"
+      "updated_at": "2027-01-02 03:48:48.625541+00:00"
     },
     {
       "model_id": "tngtech/deepseek-r1t2-chimera",
@@ -11002,7 +11029,7 @@
       "metadata": {
         "architecture": "DeepSeek"
       },
-      "updated_at": "2027-01-01 04:14:06.397016+00:00"
+      "updated_at": "2027-01-02 03:48:48.625547+00:00"
     },
     {
       "model_id": "morph/morph-v3-large",
@@ -11029,7 +11056,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.397022+00:00"
+      "updated_at": "2027-01-02 03:48:48.625552+00:00"
     },
     {
       "model_id": "morph/morph-v3-large:batch",
@@ -11056,7 +11083,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.397030+00:00"
+      "updated_at": "2027-01-02 03:48:48.625556+00:00"
     },
     {
       "model_id": "morph/morph-v3-fast",
@@ -11083,7 +11110,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.397034+00:00"
+      "updated_at": "2027-01-02 03:48:48.625561+00:00"
     },
     {
       "model_id": "mistralai/mistral-small-3.2-24b-instruct",
@@ -11110,7 +11137,7 @@
       "metadata": {
         "architecture": "Mistral"
       },
-      "updated_at": "2027-01-01 04:14:06.397038+00:00"
+      "updated_at": "2027-01-02 03:48:48.625567+00:00"
     },
     {
       "model_id": "deepseek/deepseek-r1-0528",
@@ -11137,7 +11164,7 @@
       "metadata": {
         "architecture": "DeepSeek"
       },
-      "updated_at": "2027-01-01 04:14:06.397044+00:00"
+      "updated_at": "2027-01-02 03:48:48.625573+00:00"
     },
     {
       "model_id": "meta-llama/llama-guard-4-12b",
@@ -11164,7 +11191,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.397049+00:00"
+      "updated_at": "2027-01-02 03:48:48.625578+00:00"
     },
     {
       "model_id": "qwen/qwen3-30b-a3b",
@@ -11191,7 +11218,7 @@
       "metadata": {
         "architecture": "Qwen3"
       },
-      "updated_at": "2027-01-01 04:14:06.397054+00:00"
+      "updated_at": "2027-01-02 03:48:48.625583+00:00"
     },
     {
       "model_id": "qwen/qwen3-14b",
@@ -11218,7 +11245,7 @@
       "metadata": {
         "architecture": "Qwen3"
       },
-      "updated_at": "2027-01-01 04:14:06.397059+00:00"
+      "updated_at": "2027-01-02 03:48:48.625587+00:00"
     },
     {
       "model_id": "qwen/qwen3-32b",
@@ -11245,7 +11272,7 @@
       "metadata": {
         "architecture": "Qwen3"
       },
-      "updated_at": "2027-01-01 04:14:06.397064+00:00"
+      "updated_at": "2027-01-02 03:48:48.625592+00:00"
     },
     {
       "model_id": "openai/gpt-4.1",
@@ -11273,7 +11300,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.397071+00:00"
+      "updated_at": "2027-01-02 03:48:48.625596+00:00"
     },
     {
       "model_id": "openai/gpt-4.1-mini",
@@ -11301,7 +11328,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.397077+00:00"
+      "updated_at": "2027-01-02 03:48:48.625603+00:00"
     },
     {
       "model_id": "openai/gpt-4.1-nano",
@@ -11329,7 +11356,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.397083+00:00"
+      "updated_at": "2027-01-02 03:48:48.625607+00:00"
     },
     {
       "model_id": "meta-llama/llama-4-maverick",
@@ -11356,7 +11383,7 @@
       "metadata": {
         "architecture": "Llama4"
       },
-      "updated_at": "2027-01-01 04:14:06.397087+00:00"
+      "updated_at": "2027-01-02 03:48:48.625611+00:00"
     },
     {
       "model_id": "meta-llama/llama-4-scout",
@@ -11383,7 +11410,7 @@
       "metadata": {
         "architecture": "Llama4"
       },
-      "updated_at": "2027-01-01 04:14:06.397091+00:00"
+      "updated_at": "2027-01-02 03:48:48.625616+00:00"
     },
     {
       "model_id": "deepseek/deepseek-chat-v3-0324",
@@ -11410,7 +11437,7 @@
       "metadata": {
         "architecture": "DeepSeek"
       },
-      "updated_at": "2027-01-01 04:14:06.397095+00:00"
+      "updated_at": "2027-01-02 03:48:48.625622+00:00"
     },
     {
       "model_id": "mistralai/mistral-small-3.1-24b-instruct",
@@ -11437,7 +11464,7 @@
       "metadata": {
         "architecture": "Mistral"
       },
-      "updated_at": "2027-01-01 04:14:06.397101+00:00"
+      "updated_at": "2027-01-02 03:48:48.625626+00:00"
     },
     {
       "model_id": "google/gemma-3-4b-it",
@@ -11464,7 +11491,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.397105+00:00"
+      "updated_at": "2027-01-02 03:48:48.625631+00:00"
     },
     {
       "model_id": "google/gemma-3-12b-it",
@@ -11491,7 +11518,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.397112+00:00"
+      "updated_at": "2027-01-02 03:48:48.625636+00:00"
     },
     {
       "model_id": "cohere/command-a",
@@ -11518,7 +11545,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.397116+00:00"
+      "updated_at": "2027-01-02 03:48:48.625644+00:00"
     },
     {
       "model_id": "rekaai/reka-flash-3",
@@ -11545,7 +11572,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.397121+00:00"
+      "updated_at": "2027-01-02 03:48:48.625649+00:00"
     },
     {
       "model_id": "google/gemma-3-27b-it",
@@ -11572,7 +11599,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.397126+00:00"
+      "updated_at": "2027-01-02 03:48:48.625654+00:00"
     },
     {
       "model_id": "thedrummer/skyfall-36b-v2",
@@ -11599,7 +11626,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.397132+00:00"
+      "updated_at": "2027-01-02 03:48:48.625659+00:00"
     },
     {
       "model_id": "perplexity/sonar-reasoning-pro",
@@ -11626,7 +11653,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.397136+00:00"
+      "updated_at": "2027-01-02 03:48:48.625666+00:00"
     },
     {
       "model_id": "perplexity/sonar-pro",
@@ -11653,7 +11680,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.397143+00:00"
+      "updated_at": "2027-01-02 03:48:48.625670+00:00"
     },
     {
       "model_id": "perplexity/sonar-deep-research",
@@ -11680,7 +11707,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.397147+00:00"
+      "updated_at": "2027-01-02 03:48:48.625676+00:00"
     },
     {
       "model_id": "aion-labs/aion-rp-llama-3.1-8b",
@@ -11707,7 +11734,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.397150+00:00"
+      "updated_at": "2027-01-02 03:48:48.625680+00:00"
     },
     {
       "model_id": "qwen/qwen2.5-vl-72b-instruct",
@@ -11734,7 +11761,7 @@
       "metadata": {
         "architecture": "Qwen"
       },
-      "updated_at": "2027-01-01 04:14:06.397156+00:00"
+      "updated_at": "2027-01-02 03:48:48.625686+00:00"
     },
     {
       "model_id": "qwen/qwen-plus",
@@ -11761,7 +11788,7 @@
       "metadata": {
         "architecture": "Qwen"
       },
-      "updated_at": "2027-01-01 04:14:06.397162+00:00"
+      "updated_at": "2027-01-02 03:48:48.625690+00:00"
     },
     {
       "model_id": "mistralai/mistral-small-24b-instruct-2501",
@@ -11788,7 +11815,7 @@
       "metadata": {
         "architecture": "Mistral"
       },
-      "updated_at": "2027-01-01 04:14:06.397166+00:00"
+      "updated_at": "2027-01-02 03:48:48.625696+00:00"
     },
     {
       "model_id": "perplexity/sonar",
@@ -11815,7 +11842,7 @@
       "metadata": {
         "architecture": "Other"
       },
-      "updated_at": "2027-01-01 04:14:06.397172+00:00"
+      "updated_at": "2027-01-02 03:48:48.625700+00:00"
     },
     {
       "model_id": "deepseek/deepseek-chat",
@@ -11842,7 +11869,7 @@
       "metadata": {
         "architecture": "DeepSeek"
       },
-      "updated_at": "2027-01-01 04:14:06.397177+00:00"
+      "updated_at": "2027-01-02 03:48:48.625705+00:00"
     },
     {
       "model_id": "cohere/command-r7b-12-2024",
@@ -11869,7 +11896,7 @@
       "metadata": {
         "architecture": "Cohere"
       },
-      "updated_at": "2027-01-01 04:14:06.397182+00:00"
+      "updated_at": "2027-01-02 03:48:48.625709+00:00"
     },
     {
       "model_id": "meta-llama/llama-3.3-70b-instruct",
@@ -11896,7 +11923,7 @@
       "metadata": {
         "architecture": "Llama3"
       },
-      "updated_at": "2027-01-01 04:14:06.397186+00:00"
+      "updated_at": "2027-01-02 03:48:48.625713+00:00"
     },
     {
       "model_id": "amazon/nova-lite-v1",
@@ -11923,7 +11950,7 @@
       "metadata": {
         "architecture": "Nova"
       },
-      "updated_at": "2027-01-01 04:14:06.397190+00:00"
+      "updated_at": "2027-01-02 03:48:48.625717+00:00"
     },
     {
       "model_id": "amazon/nova-micro-v1",
@@ -11950,7 +11977,7 @@
       "metadata": {
         "architecture": "Nova"
       },
-      "updated_at": "2027-01-01 04:14:06.397194+00:00"
+      "updated_at": "2027-01-02 03:48:48.625725+00:00"
     },
     {
       "model_id": "amazon/nova-pro-v1",
@@ -11977,7 +12004,7 @@
       "metadata": {
         "architecture": "Nova"
       },
-      "updated_at": "2027-01-01 04:14:06.397201+00:00"
+      "updated_at": "2027-01-02 03:48:48.625729+00:00"
     },
     {
       "model_id": "openai/gpt-4o-2024-11-20",
@@ -12005,7 +12032,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.397205+00:00"
+      "updated_at": "2027-01-02 03:48:48.625734+00:00"
     },
     {
       "model_id": "qwen/qwen-2.5-coder-32b-instruct",
@@ -12032,7 +12059,7 @@
       "metadata": {
         "architecture": "Qwen"
       },
-      "updated_at": "2027-01-01 04:14:06.397211+00:00"
+      "updated_at": "2027-01-02 03:48:48.625748+00:00"
     },
     {
       "model_id": "thedrummer/unslopnemo-12b",
@@ -12059,7 +12086,7 @@
       "metadata": {
         "architecture": "Mistral"
       },
-      "updated_at": "2027-01-01 04:14:06.397216+00:00"
+      "updated_at": "2027-01-02 03:48:48.625753+00:00"
     },
     {
       "model_id": "meta-llama/llama-3.2-3b-instruct",
@@ -12086,7 +12113,7 @@
       "metadata": {
         "architecture": "Llama3"
       },
-      "updated_at": "2027-01-01 04:14:06.397220+00:00"
+      "updated_at": "2027-01-02 03:48:48.625760+00:00"
     },
     {
       "model_id": "qwen/qwen-2.5-72b-instruct",
@@ -12113,7 +12140,7 @@
       "metadata": {
         "architecture": "Qwen"
       },
-      "updated_at": "2027-01-01 04:14:06.397226+00:00"
+      "updated_at": "2027-01-02 03:48:48.625765+00:00"
     },
     {
       "model_id": "cohere/command-r-08-2024",
@@ -12140,7 +12167,7 @@
       "metadata": {
         "architecture": "Cohere"
       },
-      "updated_at": "2027-01-01 04:14:06.397232+00:00"
+      "updated_at": "2027-01-02 03:48:48.625771+00:00"
     },
     {
       "model_id": "cohere/command-r-plus-08-2024",
@@ -12167,7 +12194,7 @@
       "metadata": {
         "architecture": "Cohere"
       },
-      "updated_at": "2027-01-01 04:14:06.397241+00:00"
+      "updated_at": "2027-01-02 03:48:48.625775+00:00"
     },
     {
       "model_id": "sao10k/l3-lunaris-8b",
@@ -12194,7 +12221,7 @@
       "metadata": {
         "architecture": "Llama3"
       },
-      "updated_at": "2027-01-01 04:14:06.397246+00:00"
+      "updated_at": "2027-01-02 03:48:48.625778+00:00"
     },
     {
       "model_id": "openai/gpt-4o-2024-08-06",
@@ -12222,7 +12249,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.397250+00:00"
+      "updated_at": "2027-01-02 03:48:48.625782+00:00"
     },
     {
       "model_id": "meta-llama/llama-3.1-70b-instruct",
@@ -12249,7 +12276,7 @@
       "metadata": {
         "architecture": "Llama3"
       },
-      "updated_at": "2027-01-01 04:14:06.397254+00:00"
+      "updated_at": "2027-01-02 03:48:48.625789+00:00"
     },
     {
       "model_id": "meta-llama/llama-3.1-8b-instruct",
@@ -12276,7 +12303,7 @@
       "metadata": {
         "architecture": "Llama3"
       },
-      "updated_at": "2027-01-01 04:14:06.397259+00:00"
+      "updated_at": "2027-01-02 03:48:48.625796+00:00"
     },
     {
       "model_id": "mistralai/mistral-nemo",
@@ -12303,7 +12330,7 @@
       "metadata": {
         "architecture": "Mistral"
       },
-      "updated_at": "2027-01-01 04:14:06.397266+00:00"
+      "updated_at": "2027-01-02 03:48:48.625800+00:00"
     },
     {
       "model_id": "mistralai/mistral-nemo:tee",
@@ -12330,7 +12357,7 @@
       "metadata": {
         "architecture": "Mistral"
       },
-      "updated_at": "2027-01-01 04:14:06.397270+00:00"
+      "updated_at": "2027-01-02 03:48:48.625803+00:00"
     },
     {
       "model_id": "openai/gpt-4o-mini",
@@ -12358,7 +12385,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.397274+00:00"
+      "updated_at": "2027-01-02 03:48:48.625809+00:00"
     },
     {
       "model_id": "openai/gpt-4o-mini-2024-07-18",
@@ -12386,7 +12413,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.397279+00:00"
+      "updated_at": "2027-01-02 03:48:48.625813+00:00"
     },
     {
       "model_id": "google/gemma-2-27b-it",
@@ -12413,7 +12440,7 @@
       "metadata": {
         "architecture": "Gemini"
       },
-      "updated_at": "2027-01-01 04:14:06.397285+00:00"
+      "updated_at": "2027-01-02 03:48:48.625818+00:00"
     },
     {
       "model_id": "openai/gpt-4o",
@@ -12441,7 +12468,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.397290+00:00"
+      "updated_at": "2027-01-02 03:48:48.625823+00:00"
     },
     {
       "model_id": "openai/gpt-4o-2024-05-13",
@@ -12469,7 +12496,7 @@
       "metadata": {
         "architecture": "GPT"
       },
-      "updated_at": "2027-01-01 04:14:06.397296+00:00"
+      "updated_at": "2027-01-02 03:48:48.625829+00:00"
     },
     {
       "model_id": "gryphe/mythomax-l2-13b",
@@ -12496,7 +12523,7 @@
       "metadata": {
         "architecture": "Llama2"
       },
-      "updated_at": "2027-01-01 04:14:06.397301+00:00"
+      "updated_at": "2027-01-02 03:48:48.625835+00:00"
     },
     {
       "model_id": "openrouter/auto",
@@ -12527,7 +12554,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.397308+00:00"
+      "updated_at": "2027-01-02 03:48:48.625844+00:00"
     },
     {
       "model_id": "openrouter/auto-code",
@@ -12558,7 +12585,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.397312+00:00"
+      "updated_at": "2027-01-02 03:48:48.625848+00:00"
     },
     {
       "model_id": "typesafe/jev-router",
@@ -12588,7 +12615,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.397316+00:00"
+      "updated_at": "2027-01-02 03:48:48.625857+00:00"
     },
     {
       "model_id": "nvidia/switchyard",
@@ -12615,7 +12642,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.397322+00:00"
+      "updated_at": "2027-01-02 03:48:48.625883+00:00"
     },
     {
       "model_id": "openrouter/auto-beta",
@@ -12646,7 +12673,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.397327+00:00"
+      "updated_at": "2027-01-02 03:48:48.625888+00:00"
     },
     {
       "model_id": "openrouter/fusion",
@@ -12673,7 +12700,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.397334+00:00"
+      "updated_at": "2027-01-02 03:48:48.625893+00:00"
     },
     {
       "model_id": "openrouter/pareto-code",
@@ -12700,7 +12727,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.397358+00:00"
+      "updated_at": "2027-01-02 03:48:48.625898+00:00"
     },
     {
       "model_id": "openrouter/free",
@@ -12727,7 +12754,7 @@
       "metadata": {
         "architecture": "Router"
       },
-      "updated_at": "2027-01-01 04:14:06.397365+00:00"
+      "updated_at": "2027-01-02 03:48:48.625902+00:00"
     },
     {
       "model_id": "claude-sonnet-5-6",
@@ -12748,7 +12775,7 @@
         "type": "model",
         "created_at": "2026-12-21T00:00:00Z"
       },
-      "updated_at": "2027-01-01 04:14:06.643748+00:00"
+      "updated_at": "2027-01-02 03:48:48.782277+00:00"
     },
     {
       "model_id": "claude-opus-5-6",
@@ -12769,7 +12796,7 @@
         "type": "model",
         "created_at": "2026-12-21T00:00:00Z"
       },
-      "updated_at": "2027-01-01 04:14:06.643766+00:00"
+      "updated_at": "2027-01-02 03:48:48.782294+00:00"
     },
     {
       "model_id": "claude-fable-5-2",
@@ -12790,7 +12817,7 @@
         "type": "model",
         "created_at": "2026-11-09T18:30:00Z"
       },
-      "updated_at": "2027-01-01 04:14:06.643771+00:00"
+      "updated_at": "2027-01-02 03:48:48.782299+00:00"
     },
     {
       "model_id": "claude-haiku-5-5",
@@ -12811,7 +12838,7 @@
         "type": "model",
         "created_at": "2026-10-07T18:00:00Z"
       },
-      "updated_at": "2027-01-01 04:14:06.643775+00:00"
+      "updated_at": "2027-01-02 03:48:48.782303+00:00"
     },
     {
       "model_id": "claude-sonnet-5-5",
@@ -12832,7 +12859,7 @@
         "type": "model",
         "created_at": "2026-09-28T00:00:00Z"
       },
-      "updated_at": "2027-01-01 04:14:06.643779+00:00"
+      "updated_at": "2027-01-02 03:48:48.782306+00:00"
     },
     {
       "model_id": "claude-opus-5-5",
@@ -12853,7 +12880,7 @@
         "type": "model",
         "created_at": "2026-09-21T16:24:00Z"
       },
-      "updated_at": "2027-01-01 04:14:06.643783+00:00"
+      "updated_at": "2027-01-02 03:48:48.782310+00:00"
     },
     {
       "model_id": "claude-fable-5-1",
@@ -12874,7 +12901,7 @@
         "type": "model",
         "created_at": "2026-08-28T00:00:00Z"
       },
-      "updated_at": "2027-01-01 04:14:06.643786+00:00"
+      "updated_at": "2027-01-02 03:48:48.782314+00:00"
     },
     {
       "model_id": "claude-opus-5",
@@ -12895,7 +12922,7 @@
         "type": "model",
         "created_at": "2026-07-24T00:00:00Z"
       },
-      "updated_at": "2027-01-01 04:14:06.643792+00:00"
+      "updated_at": "2027-01-02 03:48:48.782321+00:00"
     },
     {
       "model_id": "claude-sonnet-5",
@@ -12916,7 +12943,7 @@
         "type": "model",
         "created_at": "2026-06-29T00:00:00Z"
       },
-      "updated_at": "2027-01-01 04:14:06.643797+00:00"
+      "updated_at": "2027-01-02 03:48:48.782325+00:00"
     },
     {
       "model_id": "claude-fable-5",
@@ -12937,7 +12964,7 @@
         "type": "model",
         "created_at": "2026-06-07T00:00:00Z"
       },
-      "updated_at": "2027-01-01 04:14:06.643801+00:00"
+      "updated_at": "2027-01-02 03:48:48.782329+00:00"
     },
     {
       "model_id": "claude-opus-4-8",
@@ -12958,7 +12985,7 @@
         "type": "model",
         "created_at": "2026-05-28T00:00:00Z"
       },
-      "updated_at": "2027-01-01 04:14:06.643804+00:00"
+      "updated_at": "2027-01-02 03:48:48.782333+00:00"
     },
     {
       "model_id": "claude-opus-4-7",
@@ -12979,7 +13006,7 @@
         "type": "model",
         "created_at": "2026-04-14T00:00:00Z"
       },
-      "updated_at": "2027-01-01 04:14:06.643807+00:00"
+      "updated_at": "2027-01-02 03:48:48.782341+00:00"
     },
     {
       "model_id": "claude-sonnet-4-6",
@@ -13000,7 +13027,7 @@
         "type": "model",
         "created_at": "2026-02-17T00:00:00Z"
       },
-      "updated_at": "2027-01-01 04:14:06.643814+00:00"
+      "updated_at": "2027-01-02 03:48:48.782345+00:00"
     },
     {
       "model_id": "claude-opus-4-6",
@@ -13021,7 +13048,7 @@
         "type": "model",
         "created_at": "2026-02-04T00:00:00Z"
       },
-      "updated_at": "2027-01-01 04:14:06.643817+00:00"
+      "updated_at": "2027-01-02 03:48:48.782348+00:00"
     },
     {
       "model_id": "claude-opus-4-5-20251101",
@@ -13042,7 +13069,7 @@
         "type": "model",
         "created_at": "2025-11-24T00:00:00Z"
       },
-      "updated_at": "2027-01-01 04:14:06.643822+00:00"
+      "updated_at": "2027-01-02 03:48:48.782352+00:00"
     },
     {
       "model_id": "claude-haiku-4-5-20251001",
@@ -13063,7 +13090,7 @@
         "type": "model",
         "created_at": "2025-10-15T00:00:00Z"
       },
-      "updated_at": "2027-01-01 04:14:06.643825+00:00"
+      "updated_at": "2027-01-02 03:48:48.782355+00:00"
     },
     {
       "model_id": "gpt-live-1.2",
@@ -13085,7 +13112,7 @@
         "created": 1797375733,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.383873+00:00"
+      "updated_at": "2027-01-02 03:48:49.487893+00:00"
     },
     {
       "model_id": "gpt-6.3-astra",
@@ -13107,7 +13134,7 @@
         "created": 1796595975,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.383894+00:00"
+      "updated_at": "2027-01-02 03:48:49.487913+00:00"
     },
     {
       "model_id": "gpt-6.3-astra-healthcare",
@@ -13129,7 +13156,7 @@
         "created": 1796440342,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.383900+00:00"
+      "updated_at": "2027-01-02 03:48:49.487918+00:00"
     },
     {
       "model_id": "gpt-6-luna-healthcare",
@@ -13151,7 +13178,7 @@
         "created": 1795119471,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.383905+00:00"
+      "updated_at": "2027-01-02 03:48:49.487922+00:00"
     },
     {
       "model_id": "gpt-6.1-terra-healthcare",
@@ -13173,7 +13200,7 @@
         "created": 1795119466,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.383909+00:00"
+      "updated_at": "2027-01-02 03:48:49.487930+00:00"
     },
     {
       "model_id": "gpt-live-1.1",
@@ -13195,7 +13222,7 @@
         "created": 1794980943,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.383913+00:00"
+      "updated_at": "2027-01-02 03:48:49.487934+00:00"
     },
     {
       "model_id": "gpt-6.2-sol",
@@ -13217,7 +13244,7 @@
         "created": 1793642820,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.383921+00:00"
+      "updated_at": "2027-01-02 03:48:49.487938+00:00"
     },
     {
       "model_id": "gpt-6.2-sol-healthcare",
@@ -13239,7 +13266,7 @@
         "created": 1793642076,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.383928+00:00"
+      "updated_at": "2027-01-02 03:48:49.487946+00:00"
     },
     {
       "model_id": "gpt-6.2-astra-healthcare",
@@ -13261,7 +13288,7 @@
         "created": 1793430049,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.383933+00:00"
+      "updated_at": "2027-01-02 03:48:49.487951+00:00"
     },
     {
       "model_id": "gpt-6.2-astra",
@@ -13283,7 +13310,7 @@
         "created": 1793430042,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.383937+00:00"
+      "updated_at": "2027-01-02 03:48:49.487955+00:00"
     },
     {
       "model_id": "gpt-image-2.6-sunburst",
@@ -13305,7 +13332,7 @@
         "created": 1793222670,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.383941+00:00"
+      "updated_at": "2027-01-02 03:48:49.487959+00:00"
     },
     {
       "model_id": "gpt-image-2.6-flare",
@@ -13327,7 +13354,7 @@
         "created": 1793222647,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.383945+00:00"
+      "updated_at": "2027-01-02 03:48:49.487963+00:00"
     },
     {
       "model_id": "gpt-6.1-sol-healthcare",
@@ -13349,7 +13376,7 @@
         "created": 1793049919,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.383949+00:00"
+      "updated_at": "2027-01-02 03:48:49.487969+00:00"
     },
     {
       "model_id": "gpt-6-astra-healthcare",
@@ -13371,7 +13398,7 @@
         "created": 1792179292,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.383953+00:00"
+      "updated_at": "2027-01-02 03:48:49.487972+00:00"
     },
     {
       "model_id": "gpt-6.1-terra",
@@ -13393,7 +13420,7 @@
         "created": 1791908780,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.383959+00:00"
+      "updated_at": "2027-01-02 03:48:49.487976+00:00"
     },
     {
       "model_id": "gpt-6.1-sol",
@@ -13415,7 +13442,7 @@
         "created": 1790552874,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.383963+00:00"
+      "updated_at": "2027-01-02 03:48:49.487980+00:00"
     },
     {
       "model_id": "gpt-6-luna",
@@ -13437,7 +13464,7 @@
         "created": 1789406102,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.383967+00:00"
+      "updated_at": "2027-01-02 03:48:49.487983+00:00"
     },
     {
       "model_id": "gpt-6-sol",
@@ -13459,7 +13486,7 @@
         "created": 1789405937,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.383971+00:00"
+      "updated_at": "2027-01-02 03:48:49.487989+00:00"
     },
     {
       "model_id": "gpt-live-1",
@@ -13481,7 +13508,7 @@
         "created": 1788889407,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.383977+00:00"
+      "updated_at": "2027-01-02 03:48:49.487993+00:00"
     },
     {
       "model_id": "gpt-image-2.5-sunburst-2026-09-08",
@@ -13503,7 +13530,7 @@
         "created": 1788851010,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.383981+00:00"
+      "updated_at": "2027-01-02 03:48:49.487998+00:00"
     },
     {
       "model_id": "gpt-image-2.5-flare-2026-09-08",
@@ -13525,7 +13552,7 @@
         "created": 1788851006,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.383986+00:00"
+      "updated_at": "2027-01-02 03:48:49.488002+00:00"
     },
     {
       "model_id": "gpt-image-2.5-sunburst",
@@ -13547,7 +13574,7 @@
         "created": 1788563162,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.383990+00:00"
+      "updated_at": "2027-01-02 03:48:49.488006+00:00"
     },
     {
       "model_id": "gpt-image-2.5-flare",
@@ -13569,7 +13596,7 @@
         "created": 1788563147,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.383993+00:00"
+      "updated_at": "2027-01-02 03:48:49.488009+00:00"
     },
     {
       "model_id": "gpt-6-astra",
@@ -13591,7 +13618,7 @@
         "created": 1787853604,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.383998+00:00"
+      "updated_at": "2027-01-02 03:48:49.488013+00:00"
     },
     {
       "model_id": "gpt-live-transcribe",
@@ -13613,7 +13640,7 @@
         "created": 1785168034,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384001+00:00"
+      "updated_at": "2027-01-02 03:48:49.488016+00:00"
     },
     {
       "model_id": "gpt-transcribe",
@@ -13635,7 +13662,7 @@
         "created": 1785168027,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384005+00:00"
+      "updated_at": "2027-01-02 03:48:49.488019+00:00"
     },
     {
       "model_id": "gpt-realtime-2.1-mini",
@@ -13657,7 +13684,7 @@
         "created": 1782254706,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384009+00:00"
+      "updated_at": "2027-01-02 03:48:49.488023+00:00"
     },
     {
       "model_id": "gpt-realtime-2.1",
@@ -13679,7 +13706,7 @@
         "created": 1782254687,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384012+00:00"
+      "updated_at": "2027-01-02 03:48:49.488026+00:00"
     },
     {
       "model_id": "gpt-5.6-luna",
@@ -13701,7 +13728,7 @@
         "created": 1782228658,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384015+00:00"
+      "updated_at": "2027-01-02 03:48:49.488030+00:00"
     },
     {
       "model_id": "gpt-5.6-terra",
@@ -13723,7 +13750,7 @@
         "created": 1782228459,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384019+00:00"
+      "updated_at": "2027-01-02 03:48:49.488034+00:00"
     },
     {
       "model_id": "gpt-5.6-sol",
@@ -13745,7 +13772,7 @@
         "created": 1782228018,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384022+00:00"
+      "updated_at": "2027-01-02 03:48:49.488037+00:00"
     },
     {
       "model_id": "gpt-realtime-whisper",
@@ -13767,7 +13794,7 @@
         "created": 1778012060,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384026+00:00"
+      "updated_at": "2027-01-02 03:48:49.488040+00:00"
     },
     {
       "model_id": "gpt-realtime-2",
@@ -13789,7 +13816,7 @@
         "created": 1778006032,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384029+00:00"
+      "updated_at": "2027-01-02 03:48:49.488043+00:00"
     },
     {
       "model_id": "gpt-realtime-translate",
@@ -13811,7 +13838,7 @@
         "created": 1777950216,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384033+00:00"
+      "updated_at": "2027-01-02 03:48:49.488047+00:00"
     },
     {
       "model_id": "chat-latest",
@@ -13833,7 +13860,7 @@
         "created": 1777704602,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384037+00:00"
+      "updated_at": "2027-01-02 03:48:49.488050+00:00"
     },
     {
       "model_id": "gpt-5.5-pro-2026-04-23",
@@ -13855,7 +13882,7 @@
         "created": 1776894470,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384040+00:00"
+      "updated_at": "2027-01-02 03:48:49.488053+00:00"
     },
     {
       "model_id": "gpt-5.5-pro",
@@ -13877,7 +13904,7 @@
         "created": 1776894349,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384043+00:00"
+      "updated_at": "2027-01-02 03:48:49.488056+00:00"
     },
     {
       "model_id": "gpt-5.5-2026-04-23",
@@ -13899,7 +13926,7 @@
         "created": 1776839241,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384046+00:00"
+      "updated_at": "2027-01-02 03:48:49.488059+00:00"
     },
     {
       "model_id": "gpt-5.5",
@@ -13921,7 +13948,7 @@
         "created": 1776824847,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384049+00:00"
+      "updated_at": "2027-01-02 03:48:49.488062+00:00"
     },
     {
       "model_id": "gpt-image-2-2026-04-21",
@@ -13943,7 +13970,7 @@
         "created": 1776399994,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384053+00:00"
+      "updated_at": "2027-01-02 03:48:49.488067+00:00"
     },
     {
       "model_id": "gpt-image-2",
@@ -13965,7 +13992,7 @@
         "created": 1776399795,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384058+00:00"
+      "updated_at": "2027-01-02 03:48:49.488071+00:00"
     },
     {
       "model_id": "gpt-5.4-mini",
@@ -13987,7 +14014,7 @@
         "created": 1773451123,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384061+00:00"
+      "updated_at": "2027-01-02 03:48:49.488073+00:00"
     },
     {
       "model_id": "gpt-5.4-mini-2026-03-17",
@@ -14009,7 +14036,7 @@
         "created": 1773451076,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384064+00:00"
+      "updated_at": "2027-01-02 03:48:49.488076+00:00"
     },
     {
       "model_id": "gpt-5.4-nano",
@@ -14031,7 +14058,7 @@
         "created": 1773450870,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384067+00:00"
+      "updated_at": "2027-01-02 03:48:49.488079+00:00"
     },
     {
       "model_id": "gpt-5.4-nano-2026-03-17",
@@ -14053,7 +14080,7 @@
         "created": 1773450837,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384070+00:00"
+      "updated_at": "2027-01-02 03:48:49.488082+00:00"
     },
     {
       "model_id": "gpt-5.4",
@@ -14075,7 +14102,7 @@
         "created": 1772691852,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384073+00:00"
+      "updated_at": "2027-01-02 03:48:49.488085+00:00"
     },
     {
       "model_id": "gpt-5.4-pro-2026-03-05",
@@ -14097,7 +14124,7 @@
         "created": 1772659657,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384076+00:00"
+      "updated_at": "2027-01-02 03:48:49.488088+00:00"
     },
     {
       "model_id": "gpt-5.4-pro",
@@ -14119,7 +14146,7 @@
         "created": 1772659601,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384079+00:00"
+      "updated_at": "2027-01-02 03:48:49.488092+00:00"
     },
     {
       "model_id": "gpt-5.4-2026-03-05",
@@ -14141,7 +14168,7 @@
         "created": 1772654062,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384779+00:00"
+      "updated_at": "2027-01-02 03:48:49.488763+00:00"
     },
     {
       "model_id": "gpt-audio-1.5",
@@ -14163,7 +14190,7 @@
         "created": 1771550885,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384786+00:00"
+      "updated_at": "2027-01-02 03:48:49.488770+00:00"
     },
     {
       "model_id": "gpt-realtime-1.5",
@@ -14185,7 +14212,7 @@
         "created": 1771461469,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384790+00:00"
+      "updated_at": "2027-01-02 03:48:49.488774+00:00"
     },
     {
       "model_id": "gpt-5.3-codex",
@@ -14207,7 +14234,7 @@
         "created": 1770537915,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384794+00:00"
+      "updated_at": "2027-01-02 03:48:49.488778+00:00"
     },
     {
       "model_id": "gpt-audio-mini-2025-12-15",
@@ -14229,7 +14256,7 @@
         "created": 1765760008,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384798+00:00"
+      "updated_at": "2027-01-02 03:48:49.488781+00:00"
     },
     {
       "model_id": "gpt-realtime-mini-2025-12-15",
@@ -14251,7 +14278,7 @@
         "created": 1765612007,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384806+00:00"
+      "updated_at": "2027-01-02 03:48:49.488784+00:00"
     },
     {
       "model_id": "gpt-4o-mini-tts-2025-12-15",
@@ -14273,7 +14300,7 @@
         "created": 1765610837,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384810+00:00"
+      "updated_at": "2027-01-02 03:48:49.488788+00:00"
     },
     {
       "model_id": "gpt-4o-mini-tts-2025-03-20",
@@ -14295,7 +14322,7 @@
         "created": 1765610731,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384813+00:00"
+      "updated_at": "2027-01-02 03:48:49.488790+00:00"
     },
     {
       "model_id": "gpt-4o-mini-transcribe-2025-03-20",
@@ -14317,7 +14344,7 @@
         "created": 1765610545,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384816+00:00"
+      "updated_at": "2027-01-02 03:48:49.488793+00:00"
     },
     {
       "model_id": "gpt-4o-mini-transcribe-2025-12-15",
@@ -14339,7 +14366,7 @@
         "created": 1765610407,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384819+00:00"
+      "updated_at": "2027-01-02 03:48:49.488796+00:00"
     },
     {
       "model_id": "gpt-5.2-pro",
@@ -14361,7 +14388,7 @@
         "created": 1765343983,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384823+00:00"
+      "updated_at": "2027-01-02 03:48:49.488802+00:00"
     },
     {
       "model_id": "gpt-5.2-pro-2025-12-11",
@@ -14383,7 +14410,7 @@
         "created": 1765343959,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384828+00:00"
+      "updated_at": "2027-01-02 03:48:49.488805+00:00"
     },
     {
       "model_id": "gpt-5.2",
@@ -14405,7 +14432,7 @@
         "created": 1765313051,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384831+00:00"
+      "updated_at": "2027-01-02 03:48:49.488808+00:00"
     },
     {
       "model_id": "gpt-5.2-2025-12-11",
@@ -14427,7 +14454,7 @@
         "created": 1765313028,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384835+00:00"
+      "updated_at": "2027-01-02 03:48:49.488811+00:00"
     },
     {
       "model_id": "gpt-5.1",
@@ -14449,7 +14476,7 @@
         "created": 1762800673,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384837+00:00"
+      "updated_at": "2027-01-02 03:48:49.488814+00:00"
     },
     {
       "model_id": "gpt-5.1-2025-11-13",
@@ -14471,7 +14498,7 @@
         "created": 1762800353,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384840+00:00"
+      "updated_at": "2027-01-02 03:48:49.488817+00:00"
     },
     {
       "model_id": "gpt-5-search-api-2025-10-14",
@@ -14493,7 +14520,7 @@
         "created": 1760043960,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384843+00:00"
+      "updated_at": "2027-01-02 03:48:49.488820+00:00"
     },
     {
       "model_id": "gpt-realtime-mini",
@@ -14515,7 +14542,7 @@
         "created": 1759517133,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384847+00:00"
+      "updated_at": "2027-01-02 03:48:49.488823+00:00"
     },
     {
       "model_id": "gpt-5-search-api",
@@ -14537,7 +14564,7 @@
         "created": 1759514629,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384849+00:00"
+      "updated_at": "2027-01-02 03:48:49.488827+00:00"
     },
     {
       "model_id": "gpt-audio-mini",
@@ -14559,7 +14586,7 @@
         "created": 1759512027,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384853+00:00"
+      "updated_at": "2027-01-02 03:48:49.488830+00:00"
     },
     {
       "model_id": "gpt-audio",
@@ -14581,7 +14608,7 @@
         "created": 1756339249,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384856+00:00"
+      "updated_at": "2027-01-02 03:48:49.488833+00:00"
     },
     {
       "model_id": "gpt-realtime-2025-08-28",
@@ -14603,7 +14630,7 @@
         "created": 1756271773,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384859+00:00"
+      "updated_at": "2027-01-02 03:48:49.488837+00:00"
     },
     {
       "model_id": "gpt-realtime",
@@ -14625,7 +14652,7 @@
         "created": 1756271701,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384863+00:00"
+      "updated_at": "2027-01-02 03:48:49.488840+00:00"
     },
     {
       "model_id": "gpt-audio-2025-08-28",
@@ -14647,7 +14674,7 @@
         "created": 1756256146,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384866+00:00"
+      "updated_at": "2027-01-02 03:48:49.488843+00:00"
     },
     {
       "model_id": "gpt-4o-transcribe-diarize",
@@ -14669,7 +14696,7 @@
         "created": 1750798887,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384869+00:00"
+      "updated_at": "2027-01-02 03:48:49.488846+00:00"
     },
     {
       "model_id": "gpt-4.1-mini",
@@ -14698,7 +14725,7 @@
         "created": 1744318173,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384881+00:00"
+      "updated_at": "2027-01-02 03:48:49.488857+00:00"
     },
     {
       "model_id": "gpt-4.1-mini-2025-04-14",
@@ -14720,7 +14747,7 @@
         "created": 1744317547,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384885+00:00"
+      "updated_at": "2027-01-02 03:48:49.488862+00:00"
     },
     {
       "model_id": "gpt-4.1",
@@ -14749,7 +14776,7 @@
         "created": 1744316542,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384890+00:00"
+      "updated_at": "2027-01-02 03:48:49.488867+00:00"
     },
     {
       "model_id": "gpt-4.1-2025-04-14",
@@ -14771,7 +14798,7 @@
         "created": 1744315746,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384894+00:00"
+      "updated_at": "2027-01-02 03:48:49.488870+00:00"
     },
     {
       "model_id": "gpt-4o-mini-tts",
@@ -14793,7 +14820,7 @@
         "created": 1742403959,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384897+00:00"
+      "updated_at": "2027-01-02 03:48:49.488873+00:00"
     },
     {
       "model_id": "gpt-4o-mini-transcribe",
@@ -14815,7 +14842,7 @@
         "created": 1742068596,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384900+00:00"
+      "updated_at": "2027-01-02 03:48:49.488876+00:00"
     },
     {
       "model_id": "gpt-4o-transcribe",
@@ -14837,7 +14864,7 @@
         "created": 1742068463,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384903+00:00"
+      "updated_at": "2027-01-02 03:48:49.488879+00:00"
     },
     {
       "model_id": "gpt-4o-2024-11-20",
@@ -14866,7 +14893,7 @@
         "created": 1739331543,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384908+00:00"
+      "updated_at": "2027-01-02 03:48:49.488884+00:00"
     },
     {
       "model_id": "omni-moderation-2024-09-26",
@@ -14888,7 +14915,7 @@
         "created": 1732734466,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384912+00:00"
+      "updated_at": "2027-01-02 03:48:49.488888+00:00"
     },
     {
       "model_id": "omni-moderation-latest",
@@ -14910,7 +14937,7 @@
         "created": 1731689265,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384916+00:00"
+      "updated_at": "2027-01-02 03:48:49.488892+00:00"
     },
     {
       "model_id": "gpt-4o-2024-08-06",
@@ -14939,7 +14966,7 @@
         "created": 1722814719,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384921+00:00"
+      "updated_at": "2027-01-02 03:48:49.488897+00:00"
     },
     {
       "model_id": "gpt-4o-mini",
@@ -14968,7 +14995,7 @@
         "created": 1721172741,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384927+00:00"
+      "updated_at": "2027-01-02 03:48:49.488902+00:00"
     },
     {
       "model_id": "gpt-4o-mini-2024-07-18",
@@ -14997,7 +15024,7 @@
         "created": 1721172717,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384931+00:00"
+      "updated_at": "2027-01-02 03:48:49.488906+00:00"
     },
     {
       "model_id": "gpt-4o",
@@ -15026,7 +15053,7 @@
         "created": 1715367049,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384936+00:00"
+      "updated_at": "2027-01-02 03:48:49.488911+00:00"
     },
     {
       "model_id": "text-embedding-3-large",
@@ -15054,7 +15081,7 @@
         "created": 1705953180,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384942+00:00"
+      "updated_at": "2027-01-02 03:48:49.488916+00:00"
     },
     {
       "model_id": "text-embedding-3-small",
@@ -15082,7 +15109,7 @@
         "created": 1705948997,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384947+00:00"
+      "updated_at": "2027-01-02 03:48:49.488922+00:00"
     },
     {
       "model_id": "tts-1-hd-1106",
@@ -15104,7 +15131,7 @@
         "created": 1699053533,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384950+00:00"
+      "updated_at": "2027-01-02 03:48:49.488926+00:00"
     },
     {
       "model_id": "tts-1-1106",
@@ -15126,7 +15153,7 @@
         "created": 1699053241,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384954+00:00"
+      "updated_at": "2027-01-02 03:48:49.488930+00:00"
     },
     {
       "model_id": "tts-1-hd",
@@ -15148,7 +15175,7 @@
         "created": 1699046015,
         "owned_by": "system"
       },
-      "updated_at": "2027-01-01 04:14:07.384957+00:00"
+      "updated_at": "2027-01-02 03:48:49.488933+00:00"
     },
     {
       "model_id": "tts-1",
@@ -15170,7 +15197,7 @@
         "created": 1681940951,
         "owned_by": "openai-internal"
       },
-      "updated_at": "2027-01-01 04:14:07.384961+00:00"
+      "updated_at": "2027-01-02 03:48:49.488938+00:00"
     },
     {
       "model_id": "whisper-1",
@@ -15192,7 +15219,7 @@
         "created": 1677532384,
         "owned_by": "openai-internal"
       },
-      "updated_at": "2027-01-01 04:14:07.384965+00:00"
+      "updated_at": "2027-01-02 03:48:49.488941+00:00"
     },
     {
       "model_id": "text-embedding-ada-002",
@@ -15220,7 +15247,7 @@
         "created": 1671217299,
         "owned_by": "openai-internal"
       },
-      "updated_at": "2027-01-01 04:14:07.384969+00:00"
+      "updated_at": "2027-01-02 03:48:49.488945+00:00"
     },
     {
       "model_id": "gemini-2.5-flash-preview-tts",
@@ -15246,7 +15273,7 @@
         ],
         "version": "gemini-2.5-flash-exp-tts-2025-05-19"
       },
-      "updated_at": "2027-01-01 04:14:07.519261+00:00"
+      "updated_at": "2027-01-02 03:48:49.577722+00:00"
     },
     {
       "model_id": "gemini-2.5-pro-preview-tts",
@@ -15273,7 +15300,7 @@
         ],
         "version": "gemini-2.5-pro-preview-tts-2025-05-19"
       },
-      "updated_at": "2027-01-01 04:14:07.519280+00:00"
+      "updated_at": "2027-01-02 03:48:49.577753+00:00"
     },
     {
       "model_id": "gemma-4-26b-a4b-it",
@@ -15299,7 +15326,7 @@
         ],
         "version": "001"
       },
-      "updated_at": "2027-01-01 04:14:07.519285+00:00"
+      "updated_at": "2027-01-02 03:48:49.577758+00:00"
     },
     {
       "model_id": "gemma-4-31b-it",
@@ -15325,7 +15352,7 @@
         ],
         "version": "001"
       },
-      "updated_at": "2027-01-01 04:14:07.519289+00:00"
+      "updated_at": "2027-01-02 03:48:49.577762+00:00"
     },
     {
       "model_id": "gemini-flash-latest",
@@ -15353,7 +15380,7 @@
         ],
         "version": "Gemini Flash Latest"
       },
-      "updated_at": "2027-01-01 04:14:07.519293+00:00"
+      "updated_at": "2027-01-02 03:48:49.577766+00:00"
     },
     {
       "model_id": "gemini-flash-lite-latest",
@@ -15381,7 +15408,7 @@
         ],
         "version": "Gemini Flash-Lite Latest"
       },
-      "updated_at": "2027-01-01 04:14:07.519297+00:00"
+      "updated_at": "2027-01-02 03:48:49.577770+00:00"
     },
     {
       "model_id": "gemini-pro-latest",
@@ -15409,7 +15436,7 @@
         ],
         "version": "Gemini Pro Latest"
       },
-      "updated_at": "2027-01-01 04:14:07.519301+00:00"
+      "updated_at": "2027-01-02 03:48:49.577774+00:00"
     },
     {
       "model_id": "gemini-2.5-pro",
@@ -15446,7 +15473,7 @@
         ],
         "version": "2.5"
       },
-      "updated_at": "2027-01-01 04:14:07.519316+00:00"
+      "updated_at": "2027-01-02 03:48:49.577789+00:00"
     },
     {
       "model_id": "gemini-2.5-flash",
@@ -15483,7 +15510,7 @@
         ],
         "version": "001"
       },
-      "updated_at": "2027-01-01 04:14:07.519323+00:00"
+      "updated_at": "2027-01-02 03:48:49.577797+00:00"
     },
     {
       "model_id": "gemini-2.5-flash-lite",
@@ -15511,7 +15538,7 @@
         ],
         "version": "001"
       },
-      "updated_at": "2027-01-01 04:14:07.519328+00:00"
+      "updated_at": "2027-01-02 03:48:49.577802+00:00"
     },
     {
       "model_id": "gemini-2.5-flash-image",
@@ -15538,7 +15565,7 @@
         ],
         "version": "2.0"
       },
-      "updated_at": "2027-01-01 04:14:07.519332+00:00"
+      "updated_at": "2027-01-02 03:48:49.577806+00:00"
     },
     {
       "model_id": "gemini-3-flash-preview",
@@ -15566,7 +15593,7 @@
         ],
         "version": "3-flash-preview-12-2025"
       },
-      "updated_at": "2027-01-01 04:14:07.519335+00:00"
+      "updated_at": "2027-01-02 03:48:49.577810+00:00"
     },
     {
       "model_id": "gemini-3.1-pro-preview",
@@ -15594,7 +15621,7 @@
         ],
         "version": "3.1-pro-preview-01-2026"
       },
-      "updated_at": "2027-01-01 04:14:07.519339+00:00"
+      "updated_at": "2027-01-02 03:48:49.577813+00:00"
     },
     {
       "model_id": "gemini-3.1-pro-preview-customtools",
@@ -15622,7 +15649,7 @@
         ],
         "version": "3.1-pro-preview-01-2026"
       },
-      "updated_at": "2027-01-01 04:14:07.519342+00:00"
+      "updated_at": "2027-01-02 03:48:49.577817+00:00"
     },
     {
       "model_id": "gemini-3.1-flash-lite-preview",
@@ -15650,7 +15677,7 @@
         ],
         "version": "3.1-flash-lite-preview-03-2026"
       },
-      "updated_at": "2027-01-01 04:14:07.519345+00:00"
+      "updated_at": "2027-01-02 03:48:49.577820+00:00"
     },
     {
       "model_id": "gemini-3.1-flash-lite",
@@ -15678,7 +15705,7 @@
         ],
         "version": "3.1-flash-lite-05-2026"
       },
-      "updated_at": "2027-01-01 04:14:07.519349+00:00"
+      "updated_at": "2027-01-02 03:48:49.577824+00:00"
     },
     {
       "model_id": "gemini-3-pro-image-preview",
@@ -15705,7 +15732,7 @@
         ],
         "version": "3.0"
       },
-      "updated_at": "2027-01-01 04:14:07.519352+00:00"
+      "updated_at": "2027-01-02 03:48:49.577827+00:00"
     },
     {
       "model_id": "gemini-3-pro-image",
@@ -15732,7 +15759,7 @@
         ],
         "version": "3.0"
       },
-      "updated_at": "2027-01-01 04:14:07.519355+00:00"
+      "updated_at": "2027-01-02 03:48:49.577830+00:00"
     },
     {
       "model_id": "nano-banana-pro-preview",
@@ -15759,7 +15786,7 @@
         ],
         "version": "3.0"
       },
-      "updated_at": "2027-01-01 04:14:07.519358+00:00"
+      "updated_at": "2027-01-02 03:48:49.577834+00:00"
     },
     {
       "model_id": "gemini-3.1-flash-image-preview",
@@ -15786,7 +15813,7 @@
         ],
         "version": "3.0"
       },
-      "updated_at": "2027-01-01 04:14:07.519362+00:00"
+      "updated_at": "2027-01-02 03:48:49.577838+00:00"
     },
     {
       "model_id": "gemini-3.1-flash-image",
@@ -15813,7 +15840,7 @@
         ],
         "version": "3.0"
       },
-      "updated_at": "2027-01-01 04:14:07.519365+00:00"
+      "updated_at": "2027-01-02 03:48:49.577841+00:00"
     },
     {
       "model_id": "gemini-3.1-flash-lite-image",
@@ -15840,7 +15867,7 @@
         ],
         "version": "3.0"
       },
-      "updated_at": "2027-01-01 04:14:07.519368+00:00"
+      "updated_at": "2027-01-02 03:48:49.577844+00:00"
     },
     {
       "model_id": "gemini-nano-banana-2.1",
@@ -15867,7 +15894,7 @@
         ],
         "version": "3.0"
       },
-      "updated_at": "2027-01-01 04:14:07.519371+00:00"
+      "updated_at": "2027-01-02 03:48:49.577846+00:00"
     },
     {
       "model_id": "gemini-nano-banana-3",
@@ -15894,7 +15921,7 @@
         ],
         "version": "3.0"
       },
-      "updated_at": "2027-01-01 04:14:07.519374+00:00"
+      "updated_at": "2027-01-02 03:48:49.577849+00:00"
     },
     {
       "model_id": "gemini-3.5-flash",
@@ -15922,7 +15949,7 @@
         ],
         "version": "3.5-flash-05-2026"
       },
-      "updated_at": "2027-01-01 04:14:07.519377+00:00"
+      "updated_at": "2027-01-02 03:48:49.577852+00:00"
     },
     {
       "model_id": "gemini-3.5-flash-lite",
@@ -15950,7 +15977,7 @@
         ],
         "version": "3.5-flash-lite-07-2026"
       },
-      "updated_at": "2027-01-01 04:14:07.519380+00:00"
+      "updated_at": "2027-01-02 03:48:49.577855+00:00"
     },
     {
       "model_id": "gemini-omni-flash-preview",
@@ -15976,7 +16003,7 @@
         ],
         "version": "001"
       },
-      "updated_at": "2027-01-01 04:14:07.519383+00:00"
+      "updated_at": "2027-01-02 03:48:49.577859+00:00"
     },
     {
       "model_id": "gemini-omni-1.1-flash",
@@ -16002,7 +16029,7 @@
         ],
         "version": "001"
       },
-      "updated_at": "2027-01-01 04:14:07.519386+00:00"
+      "updated_at": "2027-01-02 03:48:49.577862+00:00"
     },
     {
       "model_id": "gemini-omni-1.2-flash",
@@ -16028,7 +16055,7 @@
         ],
         "version": "001"
       },
-      "updated_at": "2027-01-01 04:14:07.519492+00:00"
+      "updated_at": "2027-01-02 03:48:49.577958+00:00"
     },
     {
       "model_id": "gemini-3.5-transcribe",
@@ -16054,7 +16081,7 @@
         ],
         "version": "3.5-transcribe-08-2026"
       },
-      "updated_at": "2027-01-01 04:14:07.519496+00:00"
+      "updated_at": "2027-01-02 03:48:49.577961+00:00"
     },
     {
       "model_id": "gemini-3.6-flash",
@@ -16082,7 +16109,7 @@
         ],
         "version": "3.6-flash-07-2026"
       },
-      "updated_at": "2027-01-01 04:14:07.519499+00:00"
+      "updated_at": "2027-01-02 03:48:49.577964+00:00"
     },
     {
       "model_id": "gemini-3.7-flash",
@@ -16110,7 +16137,7 @@
         ],
         "version": "3.7-flash-08-2026"
       },
-      "updated_at": "2027-01-01 04:14:07.519502+00:00"
+      "updated_at": "2027-01-02 03:48:49.577967+00:00"
     },
     {
       "model_id": "gemini-3.8-flash",
@@ -16138,7 +16165,7 @@
         ],
         "version": "3.0"
       },
-      "updated_at": "2027-01-01 04:14:07.519505+00:00"
+      "updated_at": "2027-01-02 03:48:49.577970+00:00"
     },
     {
       "model_id": "gemini-4-argon",
@@ -16165,7 +16192,7 @@
         ],
         "version": "3.0"
       },
-      "updated_at": "2027-01-01 04:14:07.519509+00:00"
+      "updated_at": "2027-01-02 03:48:49.577974+00:00"
     },
     {
       "model_id": "gemini-4-carbon",
@@ -16192,7 +16219,7 @@
         ],
         "version": "3.0"
       },
-      "updated_at": "2027-01-01 04:14:07.519512+00:00"
+      "updated_at": "2027-01-02 03:48:49.577977+00:00"
     },
     {
       "model_id": "gemini-4-hydrogen",
@@ -16219,7 +16246,7 @@
         ],
         "version": "3.0"
       },
-      "updated_at": "2027-01-01 04:14:07.519515+00:00"
+      "updated_at": "2027-01-02 03:48:49.577980+00:00"
     },
     {
       "model_id": "gemini-4-neon",
@@ -16246,7 +16273,7 @@
         ],
         "version": "3.0"
       },
-      "updated_at": "2027-01-01 04:14:07.519518+00:00"
+      "updated_at": "2027-01-02 03:48:49.577984+00:00"
     },
     {
       "model_id": "gemini-helium",
@@ -16273,7 +16300,7 @@
         ],
         "version": "3.0"
       },
-      "updated_at": "2027-01-01 04:14:07.519521+00:00"
+      "updated_at": "2027-01-02 03:48:49.577987+00:00"
     },
     {
       "model_id": "gemini-4-helium",
@@ -16300,7 +16327,7 @@
         ],
         "version": "3.0"
       },
-      "updated_at": "2027-01-01 04:14:07.519524+00:00"
+      "updated_at": "2027-01-02 03:48:49.577990+00:00"
     },
     {
       "model_id": "lyria-3-clip-preview",
@@ -16326,7 +16353,7 @@
         ],
         "version": "lyria-3-clip-preview"
       },
-      "updated_at": "2027-01-01 04:14:07.519527+00:00"
+      "updated_at": "2027-01-02 03:48:49.577993+00:00"
     },
     {
       "model_id": "lyria-3-pro-preview",
@@ -16352,7 +16379,7 @@
         ],
         "version": "lyria-3-pro-preview"
       },
-      "updated_at": "2027-01-01 04:14:07.519531+00:00"
+      "updated_at": "2027-01-02 03:48:49.577996+00:00"
     },
     {
       "model_id": "lyria-3.5",
@@ -16378,7 +16405,7 @@
         ],
         "version": "3.5"
       },
-      "updated_at": "2027-01-01 04:14:07.519533+00:00"
+      "updated_at": "2027-01-02 03:48:49.577999+00:00"
     },
     {
       "model_id": "lyria-4",
@@ -16404,7 +16431,7 @@
         ],
         "version": "4.0"
       },
-      "updated_at": "2027-01-01 04:14:07.519536+00:00"
+      "updated_at": "2027-01-02 03:48:49.578003+00:00"
     },
     {
       "model_id": "gemini-3.1-flash-tts-preview",
@@ -16431,7 +16458,7 @@
         ],
         "version": "3.1-flash-tts-preview"
       },
-      "updated_at": "2027-01-01 04:14:07.519540+00:00"
+      "updated_at": "2027-01-02 03:48:49.578006+00:00"
     },
     {
       "model_id": "gemini-3.8-flash-tts",
@@ -16458,7 +16485,7 @@
         ],
         "version": "3.8-flash-tts"
       },
-      "updated_at": "2027-01-01 04:14:07.519542+00:00"
+      "updated_at": "2027-01-02 03:48:49.578009+00:00"
     },
     {
       "model_id": "gemini-3.8-flash-lite-tts",
@@ -16485,7 +16512,7 @@
         ],
         "version": "3.8-flash-lite-tts"
       },
-      "updated_at": "2027-01-01 04:14:07.519545+00:00"
+      "updated_at": "2027-01-02 03:48:49.578012+00:00"
     },
     {
       "model_id": "gemini-robotics-er-2-preview",
@@ -16513,7 +16540,7 @@
         ],
         "version": "2-preview"
       },
-      "updated_at": "2027-01-01 04:14:07.519549+00:00"
+      "updated_at": "2027-01-02 03:48:49.578015+00:00"
     },
     {
       "model_id": "gemini-2.5-computer-use-preview-10-2025",
@@ -16539,7 +16566,7 @@
         ],
         "version": "Gemini 2.5 Computer Use Preview 10-2025"
       },
-      "updated_at": "2027-01-01 04:14:07.519552+00:00"
+      "updated_at": "2027-01-02 03:48:49.578018+00:00"
     },
     {
       "model_id": "gemini-transcribe-1",
@@ -16565,7 +16592,7 @@
         ],
         "version": "gemini-transcribe-1"
       },
-      "updated_at": "2027-01-01 04:14:07.519555+00:00"
+      "updated_at": "2027-01-02 03:48:49.578020+00:00"
     },
     {
       "model_id": "antigravity-preview-05-2026",
@@ -16591,7 +16618,7 @@
         ],
         "version": "0.1"
       },
-      "updated_at": "2027-01-01 04:14:07.519558+00:00"
+      "updated_at": "2027-01-02 03:48:49.578023+00:00"
     },
     {
       "model_id": "antigravity-preview-09-2026",
@@ -16617,7 +16644,7 @@
         ],
         "version": "0.1"
       },
-      "updated_at": "2027-01-01 04:14:07.592140+00:00"
+      "updated_at": "2027-01-02 03:48:49.631803+00:00"
     },
     {
       "model_id": "antigravity-preview-latest",
@@ -16643,7 +16670,7 @@
         ],
         "version": "Antigravity Agent Preview Latest"
       },
-      "updated_at": "2027-01-01 04:14:07.592157+00:00"
+      "updated_at": "2027-01-02 03:48:49.631822+00:00"
     },
     {
       "model_id": "deep-research-max-preview-04-2026",
@@ -16669,7 +16696,7 @@
         ],
         "version": "deepthink-exp-05-20"
       },
-      "updated_at": "2027-01-01 04:14:07.592161+00:00"
+      "updated_at": "2027-01-02 03:48:49.631826+00:00"
     },
     {
       "model_id": "deep-research-preview-04-2026",
@@ -16695,7 +16722,7 @@
         ],
         "version": "deepthink-exp-05-20"
       },
-      "updated_at": "2027-01-01 04:14:07.592165+00:00"
+      "updated_at": "2027-01-02 03:48:49.631830+00:00"
     },
     {
       "model_id": "gemini-embedding-001",
@@ -16723,7 +16750,7 @@
         ],
         "version": "001"
       },
-      "updated_at": "2027-01-01 04:14:07.592168+00:00"
+      "updated_at": "2027-01-02 03:48:49.631833+00:00"
     },
     {
       "model_id": "gemini-embedding-2-preview",
@@ -16751,7 +16778,7 @@
         ],
         "version": "2"
       },
-      "updated_at": "2027-01-01 04:14:07.592172+00:00"
+      "updated_at": "2027-01-02 03:48:49.631836+00:00"
     },
     {
       "model_id": "gemini-embedding-2",
@@ -16779,7 +16806,7 @@
         ],
         "version": "2"
       },
-      "updated_at": "2027-01-01 04:14:07.592175+00:00"
+      "updated_at": "2027-01-02 03:48:49.631840+00:00"
     },
     {
       "model_id": "aqa",
@@ -16804,7 +16831,7 @@
         ],
         "version": "001"
       },
-      "updated_at": "2027-01-01 04:14:07.592178+00:00"
+      "updated_at": "2027-01-02 03:48:49.631843+00:00"
     },
     {
       "model_id": "gemini-3.5-transcribe-live",
@@ -16829,7 +16856,7 @@
         ],
         "version": "3.5-transcribe-live-08-2026"
       },
-      "updated_at": "2027-01-01 04:14:07.592182+00:00"
+      "updated_at": "2027-01-02 03:48:49.631846+00:00"
     },
     {
       "model_id": "gemini-2.5-flash-native-audio-latest",
@@ -16855,7 +16882,7 @@
         ],
         "version": "Gemini 2.5 Flash Native Audio Latest"
       },
-      "updated_at": "2027-01-01 04:14:07.592185+00:00"
+      "updated_at": "2027-01-02 03:48:49.631850+00:00"
     },
     {
       "model_id": "gemini-2.5-flash-native-audio-preview-09-2025",
@@ -16881,7 +16908,7 @@
         ],
         "version": "gemini-2.5-flash-preview-native-audio-dialog-2025-05-19"
       },
-      "updated_at": "2027-01-01 04:14:07.592188+00:00"
+      "updated_at": "2027-01-02 03:48:49.631853+00:00"
     },
     {
       "model_id": "gemini-2.5-flash-native-audio-preview-12-2025",
@@ -16907,7 +16934,7 @@
         ],
         "version": "12-2025"
       },
-      "updated_at": "2027-01-01 04:14:07.592191+00:00"
+      "updated_at": "2027-01-02 03:48:49.631856+00:00"
     },
     {
       "model_id": "gemini-3.1-flash-live-preview",
@@ -16932,7 +16959,7 @@
         ],
         "version": "3.1-flash-live-03-2026"
       },
-      "updated_at": "2027-01-01 04:14:07.592194+00:00"
+      "updated_at": "2027-01-02 03:48:49.631860+00:00"
     },
     {
       "model_id": "gemini-3.8-live",
@@ -16957,7 +16984,7 @@
         ],
         "version": "3.1-flash-live-03-2026"
       },
-      "updated_at": "2027-01-01 04:14:07.592197+00:00"
+      "updated_at": "2027-01-02 03:48:49.631863+00:00"
     },
     {
       "model_id": "gemini-3.8-live-extended-thinking",
@@ -16982,7 +17009,7 @@
         ],
         "version": "3.1-flash-live-03-2026"
       },
-      "updated_at": "2027-01-01 04:14:07.592201+00:00"
+      "updated_at": "2027-01-02 03:48:49.631867+00:00"
     },
     {
       "model_id": "gemini-4-live",
@@ -17007,7 +17034,7 @@
         ],
         "version": "3.1-flash-live-03-2026"
       },
-      "updated_at": "2027-01-01 04:14:07.592204+00:00"
+      "updated_at": "2027-01-02 03:48:49.631871+00:00"
     },
     {
       "model_id": "gemini-live-1",
@@ -17030,7 +17057,7 @@
         "supported_methods": [],
         "version": "gemini-live-1"
       },
-      "updated_at": "2027-01-01 04:14:07.592207+00:00"
+      "updated_at": "2027-01-02 03:48:49.631874+00:00"
     },
     {
       "model_id": "gemini-live-duplex-1",
@@ -17053,7 +17080,7 @@
         "supported_methods": [],
         "version": "gemini-live-duplex-1"
       },
-      "updated_at": "2027-01-01 04:14:07.592210+00:00"
+      "updated_at": "2027-01-02 03:48:49.631877+00:00"
     },
     {
       "model_id": "genie-4",
@@ -17076,7 +17103,7 @@
         "supported_methods": [],
         "version": "001"
       },
-      "updated_at": "2027-01-01 04:14:07.592213+00:00"
+      "updated_at": "2027-01-02 03:48:49.631880+00:00"
     },
     {
       "model_id": "gemini-robotics-er-2-streaming-preview",
@@ -17101,7 +17128,7 @@
         ],
         "version": "2-streaming-preview"
       },
-      "updated_at": "2027-01-01 04:14:07.592217+00:00"
+      "updated_at": "2027-01-02 03:48:49.631883+00:00"
     },
     {
       "model_id": "gemini-3.5-live-translate-preview",
@@ -17126,7 +17153,7 @@
         ],
         "version": "3.5-live-translate-06-2026"
       },
-      "updated_at": "2027-01-01 04:14:07.592220+00:00"
+      "updated_at": "2027-01-02 03:48:49.631887+00:00"
     },
     {
       "model_id": "gemini-4-live-translate",
@@ -17151,7 +17178,7 @@
         ],
         "version": "gemini-4-live-translate"
       },
-      "updated_at": "2027-01-01 04:14:07.592223+00:00"
+      "updated_at": "2027-01-02 03:48:49.631890+00:00"
     },
     {
       "model_id": "gemini-transcribe-live-1",
@@ -17176,7 +17203,7 @@
         ],
         "version": "gemini-transcribe-live-1"
       },
-      "updated_at": "2027-01-01 04:14:07.592226+00:00"
+      "updated_at": "2027-01-02 03:48:49.631893+00:00"
     },
     {
       "model_id": "gemini-decision-1",
@@ -17201,7 +17228,7 @@
         ],
         "version": "gemini-decision-1"
       },
-      "updated_at": "2027-01-01 04:14:07.592230+00:00"
+      "updated_at": "2027-01-02 03:48:49.631896+00:00"
     },
     {
       "model_id": "gemini-decision-2",
@@ -17226,30 +17253,30 @@
         ],
         "version": "gemini-decision-2"
       },
-      "updated_at": "2027-01-01 04:14:07.592233+00:00"
+      "updated_at": "2027-01-02 03:48:49.631899+00:00"
     }
   ],
   "providers": {
     "openrouter": {
       "name": "openrouter",
-      "model_count": 458,
-      "last_updated": "2027-01-01 04:14:07.593106+00:00"
+      "model_count": 459,
+      "last_updated": "2027-01-02 03:48:49.632788+00:00"
     },
     "anthropic": {
       "name": "anthropic",
       "model_count": 16,
-      "last_updated": "2027-01-01 04:14:07.593131+00:00"
+      "last_updated": "2027-01-02 03:48:49.632813+00:00"
     },
     "openai": {
       "name": "openai",
       "model_count": 95,
-      "last_updated": "2027-01-01 04:14:07.593250+00:00"
+      "last_updated": "2027-01-02 03:48:49.632936+00:00"
     },
     "google": {
       "name": "google",
       "model_count": 75,
-      "last_updated": "2027-01-01 04:14:07.593336+00:00"
+      "last_updated": "2027-01-02 03:48:49.633025+00:00"
     }
   },
-  "last_updated": "2027-01-01 04:14:07.593337+00:00"
+  "last_updated": "2027-01-02 03:48:49.633026+00:00"
 }
